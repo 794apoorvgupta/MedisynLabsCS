@@ -1,0 +1,3108 @@
+medicine_name	rating	illness	cust_review_benefits_len	cust_review_side_effects_len	cust_review_overall_len	num_side_effects	effectiveness_en	side_effects_en	cust_review_benefits_sentiment_en	cust_review_side_effects_sentiment_en	cust_review_overall_sentiment_en	sent_benefit_pos_side_eff_neg	sent_benefit_pos_overall_neg
+enalapril	4	management of congestive heart failure	182	197	65	11	5	4	1	-1	0	1	0
+ortho-tri-cyclen	1	birth prevention	178	258	62	5	5	2	0	-1	-1	0	0
+ponstel	10	menstrual cramps	254	42	387	2	5	5	1	-1	0	1	0
+prilosec	3	acid reflux	598	111	158	3	2	4	-1	0	0	0	0
+lyrica	2	fibromyalgia	114	150	9	1	2	2	-1	-1	-1	0	0
+propecia	1	hair loss	139	298	19	0	1	2	-1	-1	0	0	0
+vyvanse	9	add	90	146	555	0	5	4	1	-1	1	1	0
+elavil	10	depression	311	5	46	0	4	5	1	0	0	0	0
+xanax	10	panic disorder	447	495	1204	0	5	5	1	1	1	0	0
+claritin	1	allergies	314	198	28	0	1	1	-1	-1	0	0	0
+flagyl	7	bacterial vaginosis	81	50	213	1	4	3	1	0	0	0	0
+dextroamphetamine	8	add	252	203	338	0	5	3	1	-1	1	1	0
+sarafem	8	depression	135	144	201	1	4	4	1	0	0	0	0
+latisse	9	sparse eyelashes	340	172	273	1	4	4	1	0	1	0	0
+aldara	4	skin cancer	203	129	137	1	4	2	0	-1	0	0	0
+effexor-xr	8	anxiety	68	171	350	0	5	5	1	-1	-1	1	1
+neurontin	6	nerve disorder	343	328	228	2	3	5	0	-1	0	0	0
+omnicef	1	sore throat ear infections	41	343	6	3	2	2	0	-1	0	0	0
+klonopin	8	generalized anxiety disorder	203	53	520	1	4	4	1	-1	0	1	0
+dovonex	6	psoriasis	62	136	131	0	3	5	0	0	-1	0	0
+protopic	8	ezcema	57	469	71	5	5	3	1	0	0	0	0
+effexor	9	panic attacks and depression	55	56	269	1	4	4	1	0	0	0	0
+sotret	10	acne	386	1044	150	6	5	3	1	-1	0	1	0
+retin-a-micro	8	anti-aging, acne	215	369	189	5	3	3	0	0	0	0	0
+lamotrigine	9	epilpsy	80	117	187	0	4	4	1	1	1	0	0
+rebif	6	multiple sclerosis	28	31	32	3	4	3	0	-1	0	0	0
+symbicort	10	asthma, emphysema	376	4	104	0	5	5	1	0	0	0	0
+lamictal	8	bipolar disorder and depression	123	436	525	1	4	4	1	1	1	0	0
+lyrica	1	fibromyalgia, failed back syndrome	510	9	24	7	2	2	-1	-1	0	0	0
+doxycycline	8	acne	25	16	62	1	4	4	1	-1	0	1	0
+vyvanse	8	adhd	21	29	394	2	4	4	1	0	1	0	0
+actonel	7	osteoporosis	92	28	512	1	2	4	1	-1	-1	1	1
+provigil	7	fatigue	183	127	426	0	3	4	1	0	0	0	0
+ambien	8	insomnia	35	11	530	1	4	4	1	-1	1	1	0
+wellbutrin	10	depression	257	288	470	0	5	4	1	0	0	0	0
+propecia	8	male pattern baldness	895	772	724	1	3	4	0	-1	1	0	0
+nortriptyline	3	a typical migraines	389	91	53	3	3	2	0	-1	-1	0	0
+imitrex	10	migraine headaches	28	19	239	2	5	4	1	-1	1	1	0
+ativan	9	anxiety	423	363	216	2	4	5	1	-1	0	1	0
+doxycycline	10	severe peridontal disease	392	5	110	0	5	5	1	1	0	0	0
+prozac	7	depression	200	144	195	0	4	4	1	-1	0	1	0
+topamax	6	seizures,migraines,fibro.	120	816	141	6	5	4	0	-1	0	0	0
+oxycodone	7	possible lymphoma/kidney pain	334	186	274	4	4	4	0	-1	-1	0	0
+lamictal	8	seizure disorder	51	26	318	0	5	5	1	1	1	0	0
+oxycontin	7	post surgical pain	25	23	441	2	4	4	0	-1	-1	0	0
+vicodin	8	broken collarbone	26	12	23	1	4	4	1	-1	0	1	0
+accutane	9	acne	177	407	818	3	5	3	1	-1	0	1	0
+zocor	10	high cholestoral	135	78	109	1	5	4	1	0	1	0	0
+aldara	10	basal cell carcinoma	166	167	385	0	4	5	1	0	1	0	0
+ortho-tri-cyclen	10	birth control	40	4	15	0	5	5	1	0	0	0	0
+minocycline	6	treatment of acne	230	39	457	0	2	5	-1	1	-1	0	0
+estrace	10	replacement thearpy	332	260	220	2	5	4	1	0	1	0	0
+meridia	10	over weight	36	51	776	1	5	4	1	-1	1	1	0
+sotret	8	acne	38	224	96	4	5	3	1	-1	0	1	0
+prevacid	10	stomach pain	165	240	416	0	5	5	1	1	1	0	0
+cosopt	9	glaucoma	72	86	160	1	4	4	1	0	0	0	0
+renova	6	sun damage & fine lines	364	180	186	6	3	3	0	-1	0	0	0
+depakote	4	seizure disorder	40	277	275	2	5	2	1	-1	-1	1	1
+tekturna	10	hypertension	385	331	200	1	5	4	1	1	1	0	0
+renova	10	wrinkles	88	74	148	2	5	4	1	0	0	0	0
+zegerid	1	acid reflux	76	154	287	3	3	2	1	-1	-1	1	1
+sular	9	mild depression	311	45	442	0	3	5	0	0	0	0	0
+crestor	10	high cholesterol	229	204	837	0	5	5	1	1	1	0	0
+celexa	6	depression/ anxiety	261	271	29	2	4	3	1	-1	0	1	0
+lexapro	6	depression	587	386	45	0	3	4	1	0	0	0	0
+naproxen	6	auto accident, severe whiplash	34	19	194	0	3	4	1	0	0	0	0
+levoxyl	8	low thyroid levels	24	48	175	1	4	4	1	0	0	0	0
+synthroid	9	hypothyroidism	368	28	236	0	5	5	1	0	0	0	0
+spironolactone	6	acne	56	149	99	4	4	3	0	-1	-1	0	0
+minocycline	10	acne	106	146	337	0	5	5	1	0	1	0	0
+oracea	7	acne	187	115	210	1	4	3	1	0	0	0	0
+paxil	8	depression/anxiety	27	267	95	1	4	4	1	-1	0	1	0
+zantac	10	heratburn	209	44	55	0	5	5	1	1	0	0	0
+fosamax	8	a little bit of osteoporosis in the hips	302	319	345	2	4	5	1	-1	1	1	0
+prevacid	10	gerd	236	127	335	0	5	5	0	0	0	0	0
+tirosint	5	tsh level was low no clinical symtoms	192	4	222	0	2	5	0	1	0	0	0
+cymbalta	2	anxiety/ pain	359	778	38	10	4	2	1	-1	0	1	0
+ambien-cr	8	insomnia	341	445	377	1	4	4	0	-1	0	0	0
+angeliq	7	menopause for 2 years, first hormone pill taken	222	77	24	1	4	5	-1	0	0	0	0
+imitrex	10	migraine headaches	542	56	312	0	5	5	1	1	1	0	0
+prempro	10	migraines	286	78	139	2	5	5	1	-1	0	1	0
+lexapro	5	depression and generalized anxiety	334	1202	790	6	3	3	0	-1	-1	0	0
+latisse	10	sparse eyelashes	347	211	230	1	4	4	1	0	1	0	0
+wellbutrin-xl	8	depression	158	25	366	2	4	4	1	-1	1	1	0
+biaxin	8	pneumonia	220	100	202	3	4	4	0	0	0	0	0
+zantac	10	acid reflux	47	4	446	0	5	5	1	0	1	0	0
+spironolactone	6	facial hair	73	85	349	2	3	4	0	1	0	0	0
+lipitor	3	high colorestoral	105	148	296	0	2	5	0	1	0	0	0
+omnicef	3	sore throat	64	259	189	1	5	1	1	-1	-1	1	1
+tazorac	6	antiaging	201	255	461	4	3	3	1	-1	-1	1	1
+alendronate	10	osteopenia	41	24	227	1	5	4	1	0	0	0	0
+vyvanse	7	fun	196	159	36	5	5	3	0	-1	0	0	0
+claripel-cream	8	discoloration	376	7	27	1	4	3	1	0	0	0	0
+valtrex	9	cold sore/fever blister (herpes-simplex)	1153	42	61	0	4	5	1	1	0	0	0
+femring	10	menopause	109	145	178	2	5	5	1	-1	0	1	0
+neurontin	1	severe neck pain lasting 8-9 mons	1135	43	67	4	1	3	-1	-1	0	0	0
+soma	5	back injury	65	115	239	0	5	3	1	-1	-1	1	1
+lipitor	5	high cholesterol	154	172	365	2	3	3	0	-1	-1	0	0
+tylenol	3	pain	35	85	310	2	3	4	-1	-1	-1	0	0
+ultram	2	ovarian cysts/sciatic nerve	206	443	943	4	3	4	1	-1	-1	1	1
+chantix	5	stop smoking aid	623	719	420	2	4	3	0	0	0	0	0
+ziana	9	acne	221	118	38	2	4	4	1	0	0	0	0
+vivelle-dot	5	surgical menopause	69	184	30	2	4	2	1	-1	0	1	0
+effexor-xr	7	anxiety/ ocpd /depression	291	78	445	1	4	4	1	-1	1	1	0
+ultram-er	1	pain relief  from an infected cat bite wound	164	66	581	0	1	5	-1	1	-1	0	0
+lotrel	7	high blood pressure	175	539	216	2	4	2	1	-1	0	1	0
+viagra	4	erectile disfunction	162	154	127	2	1	3	1	-1	-1	1	1
+seasonale	9	birth control	310	231	85	3	5	4	1	0	1	0	0
+wellbutrin-sr	5	depression	48	73	297	3	3	3	1	-1	0	1	0
+lipitor	1	cholesterol slightly elevated	95	76	780	1	1	2	0	-1	-1	0	0
+allegra	8	hay fever, allergies	213	12	144	0	4	5	1	0	1	0	0
+ambien-cr	7	insomnia	96	205	28	2	5	3	1	-1	0	1	0
+accutane	8	acne	173	607	265	2	5	2	1	-1	0	1	0
+nasonex	10	congestion	234	140	157	0	5	5	1	1	0	0	0
+fortaz	8	uti	126	48	204	1	5	3	0	-1	-1	0	0
+singulair	1	asthma	107	30	421	2	1	2	-1	-1	-1	0	0
+xyrem	9	insomnia	158	255	148	2	5	3	1	-1	1	1	0
+provigil	7	fatigue not being able to get up in am	429	295	221	1	3	4	0	0	0	0	0
+xanax	10	tia's - anxiety	463	179	215	0	5	5	1	0	1	0	0
+lexapro	9	major depression/anxiety	1085	262	363	3	5	4	1	0	1	0	0
+vicodin	7	periodontal surgery	158	90	154	4	4	4	1	-1	0	1	0
+zoloft	6	depression	92	113	392	0	3	5	0	0	0	0	0
+differin	9	acne	363	198	57	1	5	4	1	0	1	0	0
+zyban	9	smoking	417	657	253	3	5	2	1	-1	0	1	0
+anafranil	4	ocd	231	50	213	1	5	3	1	-1	-1	1	1
+nuvaring	10	birth control	344	82	219	1	5	4	1	0	1	0	0
+motrin	8	menstrual cramping	411	341	448	2	4	4	1	-1	1	1	0
+effexor	8	generalized anxiety disorder	244	139	105	0	4	3	1	-1	0	1	0
+serzone	8	generalized anxiety disorder	387	73	75	0	5	5	1	-1	0	1	0
+naprosyn	8	ankylosing spondylitis	226	20	46	0	4	5	1	0	0	0	0
+flomax	8	kidney pain, difficult urination	223	113	241	4	4	3	1	-1	0	1	0
+percocet	7	shoulder pain	254	27	55	2	4	3	0	-1	0	0	0
+propecia	8	hair loss	28	5	92	0	3	5	0	0	1	0	0
+protonix	9	acid reflux	299	189	40	0	5	5	1	0	0	0	0
+mirapex	10	restless leg syndrome	216	117	29	1	5	4	1	-1	0	1	0
+dexamethasone	3	bronchial infection	91	213	281	0	2	5	0	0	0	0	0
+renova	7	acne	27	14	16	2	3	3	0	-1	0	0	0
+toradol	1	for  back pain	73	18	354	1	1	1	-1	-1	-1	0	0
+caduet	3	cholesterol/high blood pressure	49	526	248	8	4	2	1	-1	0	1	0
+diazepam	10	stress	463	45	63	1	5	5	1	0	0	0	0
+celebrex	8	arthritis	440	49	89	0	4	5	0	0	0	0	0
+accutane	10	severe acne	146	141	588	4	5	4	1	-1	1	1	0
+zoloft	9	depression	7	5	160	0	5	4	0	-1	0	0	0
+prevacid	7	acid reflux	256	250	408	2	4	2	1	-1	0	1	0
+actiq	1	chronic pain	346	440	1562	6	5	2	1	-1	-1	1	1
+meridia	10	weight loss	209	136	133	2	5	4	1	0	1	0	0
+mobic	1	back pain	146	121	462	0	1	5	-1	0	-1	0	0
+provigil	10	excessive fatigue	301	188	89	0	5	5	1	0	0	0	0
+ortho-tri-cyclen	10	birth control method	142	146	609	0	5	4	1	0	1	0	0
+tegretol	5	epilepsy	99	121	186	5	5	3	1	-1	0	1	0
+malarone	9	malaria prevention	72	80	209	2	5	3	1	0	0	0	0
+synthroid	10	low under active thyroid	112	328	668	0	5	5	1	1	-1	0	1
+zofran	9	nausea/vomiting	42	15	863	1	5	4	1	0	1	0	0
+elavil	8	fibromyalgia	235	737	260	3	5	3	-1	-1	1	0	0
+tazorac	8	hyperpigmentation, photoaging, mild hormonal acne	448	1264	36	7	5	3	1	1	0	0	0
+topamax	10	tourette syndrome	222	64	186	3	2	2	-1	-1	-1	0	0
+lunesta	1	insomina	4	516	142	4	1	2	0	-1	-1	0	0
+oracea	4	rosacea	12	34	227	3	4	2	1	-1	-1	1	1
+spiriva	9	asthma	470	100	194	1	5	5	-1	1	1	0	0
+prozac	3	depression	95	326	292	4	2	2	1	-1	-1	1	1
+enbrel	9	ankylosing spondylitis	410	127	50	2	5	4	-1	0	0	0	0
+atarax	1	anxiety	77	80	312	3	1	4	1	-1	0	1	0
+pilocarpine	3	high intraocular pressure (glaucoma)	326	242	372	4	4	2	1	-1	0	1	0
+retin-a	6	acne	315	223	127	3	4	3	1	0	0	0	0
+phenergan	9	nausea	162	216	82	2	5	3	1	-1	0	1	0
+enalapril	6	high blood pressure	133	4	401	0	3	5	1	0	0	0	0
+lamictal	10	bipolar disorder	63	85	143	0	5	5	1	1	-1	0	1
+glucophage	7	diabetes	24	35	252	2	3	3	1	-1	-1	1	1
+evista	9	slight loss of calcium in hip area	302	79	158	1	4	4	1	0	-1	0	1
+paxil	6	depression	286	1031	310	3	4	2	1	-1	-1	1	1
+lopressor	8	high blood pressure	54	24	16	2	5	4	1	0	0	0	0
+claritin	9	eczema	636	220	163	1	4	5	1	0	0	0	0
+vivelle-dot	10	menopausal symptoms	301	33	184	0	5	5	1	0	0	0	0
+levoxyl	8	hypothyroidism	54	4	312	0	5	4	0	0	0	0	0
+renova	10	cystic acne on chin and jaw	184	42	141	1	5	4	1	0	1	0	0
+flexeril	5	muscle spasms	133	261	135	2	3	3	1	-1	0	1	0
+cymbalta	8	chronic tension headaches/ mild depression	345	311	87	1	4	4	1	0	0	0	0
+allegra	6	allergies	233	145	66	2	4	4	-1	-1	0	0	0
+effexor-xr	5	depression	119	61	144	3	3	4	1	-1	-1	1	1
+zyban	4	stop smoking	98	171	51	5	3	2	0	-1	-1	0	0
+seroquel-xr	9	bipolar 2	81	25	409	0	4	4	1	-1	1	1	0
+topamax	3	migraines	229	143	539	5	4	3	1	-1	0	1	0
+tazorac	9	acne/anti-agin	139	509	304	2	5	3	1	-1	0	1	0
+biaxin	10	severe sinus infection	86	63	185	1	5	4	1	-1	0	1	0
+abilify	2	depression not resolved with antidepressant drugs	60	754	198	2	4	1	1	-1	-1	1	1
+augmentin	7	sinus infection	272	49	42	0	3	5	0	1	0	0	0
+finacea	8	acne	186	181	48	0	4	5	1	0	0	0	0
+lamictal	10	seizure disorder	56	4	654	0	5	5	1	0	1	0	0
+doxycycline	10	pneumonia	164	328	37	3	5	4	1	0	0	0	0
+flexeril	8	inflamed neck muscles	74	32	209	1	4	4	1	-1	1	1	0
+alprazolam	10	panic disorder, agoraphobia	124	41	2566	1	5	4	1	0	1	0	0
+lexapro	1	depression	20	156	220	4	3	2	0	-1	-1	0	0
+celexa	3	depression and anxiety	14	72	807	4	4	3	1	-1	-1	1	1
+saizen	8	adrenal burnout, chronic fatigue & premature agin	234	191	81	0	4	5	1	0	0	0	0
+clonazepam	9	hyperactive nerves and chronic small seizures	223	12	655	0	4	5	1	0	1	0	0
+propecia	10	hair loss	87	112	115	0	4	4	1	0	1	0	0
+vivelle	6	total hist	53	42	639	2	3	2	1	-1	-1	1	1
+zoloft	8	depression	292	105	63	4	4	4	1	-1	0	1	0
+lexapro	7	depression/anxiety	74	64	371	1	4	3	1	-1	-1	1	1
+retin-a	8	melasma, unevean skin tone, ocasionally pimples	166	119	16	4	4	3	1	0	0	0	0
+lexapro	7	depression	624	293	715	2	3	4	0	-1	0	0	0
+keflex	4	pre-surgery	156	38	134	0	4	3	0	-1	0	0	0
+biaxin	8	major sinus infection	139	82	97	2	5	3	1	-1	0	1	0
+tequin	1	uti	39	4	356	0	1	5	1	0	0	0	0
+zomig	10	migraine	167	44	86	1	5	4	1	0	0	0	0
+paxil	1	depression	63	230	227	5	3	2	0	-1	-1	0	0
+vagifem	8	postmenopausal vaginal atrophy	440	134	90	0	4	4	1	-1	0	1	0
+citalopram	8	depression	99	180	94	1	5	3	1	-1	0	1	0
+ortho-tri-cyclen	5	regulate periods	96	187	211	7	4	2	1	-1	-1	1	1
+levoxyl	8	hypothyroidism	217	270	503	0	4	4	1	0	0	0	0
+citalopram	10	depression	108	49	147	2	5	4	1	-1	1	1	0
+renova	2	aging	41	293	40	5	2	2	0	-1	0	0	0
+prilosec	6	heartburn	194	105	262	4	5	3	1	-1	-1	1	1
+levitra	8	erectile dysfunction	299	15	75	0	3	5	0	0	0	0	0
+neurontin	4	perepheral neuropathy	493	512	332	0	3	3	-1	-1	0	0	0
+lyrica	1	fibromyalgia	5	570	9	0	1	1	0	-1	-1	0	0
+elavil	8	insomnia - early awakening	13	270	330	0	5	3	1	-1	0	1	0
+aloprim	8	gout	353	84	182	0	5	3	1	1	1	0	0
+citalopram	1	depression	55	682	74	1	1	3	-1	-1	0	0	0
+metrogel	4	rosacea	26	29	818	1	3	3	0	0	0	0	0
+wellbutrin-xl	7	depression	269	158	165	2	3	4	1	0	0	0	0
+zyprexa	3	agitation management r/t lewy body syndrome  demen	41	100	274	4	4	2	1	-1	-1	1	1
+methotrexate	7	rhematory arthritis	151	172	25	5	4	3	1	-1	0	1	0
+chantix	9	smoking cessation	79	16	304	2	5	4	1	-1	1	1	0
+prempro	10	menopause	257	4	25	0	5	4	1	1	1	0	0
+provigil	4	anxiety and to avoid feeling misrable	4	63	649	3	3	3	0	-1	-1	0	0
+wellbutrin-xl	9	depression	543	344	477	0	4	4	1	0	0	0	0
+mobic	6	arthritis/knee pain	197	75	272	1	1	4	0	0	0	0	0
+lamisil	10	fungal growth on feet	264	4	246	0	5	5	1	1	1	0	0
+abilify	6	depression	179	12	109	0	4	5	1	0	0	0	0
+ultracet	5	herniated disk in my lower back	12	211	60	2	4	3	0	-1	0	0	0
+valtrex	7	cold sores	117	33	1813	2	3	4	-1	0	-1	0	0
+wellbutrin-sr	10	depression	449	366	327	1	5	5	1	0	0	0	0
+retin-a	3	acne	312	86	450	3	1	2	-1	-1	-1	0	0
+neurontin	6	nerve damage	285	171	83	2	3	3	0	-1	0	0	0
+lorazepam	9	panic attacks	177	83	115	1	5	3	1	-1	1	1	0
+vivelle-dot	9	hysterectomy	320	138	313	0	5	5	1	0	1	0	0
+lexapro	4	depression, lack of motivation	206	346	284	0	3	3	1	-1	0	1	0
+wellbutrin	9	anxiety/ mild depression	106	97	352	1	4	4	1	0	1	0	0
+relafen	5	sciatica	229	168	880	2	2	3	0	-1	-1	0	0
+valium	6	anxiety	357	89	123	1	4	4	1	0	0	0	0
+klonopin	1	tia type seizures, stress	225	1401	891	8	1	3	-1	-1	-1	0	0
+tri-luma	2	dark skin spots on face	197	114	51	2	2	4	-1	0	0	0	0
+provigil	7	fatigue	381	24	342	0	4	5	1	1	0	0	0
+mirapex	10	restless legs syndrome	375	383	356	0	5	5	1	0	1	0	0
+vyvanse	10	add	133	77	138	0	5	4	1	0	1	0	0
+provera	9	irregular menses	223	182	263	2	4	4	1	0	1	0	0
+adipex-p	9	weightloss	331	341	508	4	4	4	1	0	1	0	0
+provigil	1	shift work insomnia	81	90	101	2	1	1	-1	-1	0	0	0
+zoloft	9	depression	99	82	183	0	4	5	1	1	0	0	0
+seroquel	8	bipolar	247	53	50	2	4	4	1	0	1	0	0
+aldara	6	scar revision surgery	167	126	242	4	3	3	0	-1	0	0	0
+xenical	6	weight loss	87	131	183	6	2	4	0	-1	0	0	0
+baclofen	8	insomnia	77	25	225	1	4	4	1	0	0	0	0
+spironolactone	5	acne	47	242	116	1	3	1	1	-1	0	1	0
+wellbutrin	7	depression	119	30	348	2	5	3	1	-1	1	1	0
+crestor	2	high cholesterol and triglycerides (21.1!)	32	362	271	5	4	2	1	-1	-1	1	1
+chantix	10	smoking cessation	66	45	590	1	5	4	1	0	1	0	0
+depo-provera	1	contraception	114	812	220	5	5	1	0	-1	-1	0	0
+flexeril	7	muscle spasms	83	71	57	1	4	2	1	-1	0	1	0
+chantix	2	smoking	189	141	70	2	4	1	0	-1	-1	0	0
+metronidazole	10	tooth abscess	885	52	77	0	5	1	1	0	0	0	0
+dispermox	3	tonsillitis/strep throat	33	109	315	2	4	3	1	-1	-1	1	1
+ambien	7	restless sleep	131	233	112	0	5	5	1	-1	0	1	0
+zoloft	4	anxiety disorder	131	70	73	2	3	3	0	-1	0	0	0
+depo-provera	9	hormonal imbalances and pregnancy prevention	379	384	342	2	5	4	1	0	0	0	0
+doxycycline	6	deep gum pockets	270	222	68	1	3	4	1	1	0	0	0
+solodyn	1	acne	263	460	4	5	1	2	-1	-1	0	0	0
+suboxone	10	opioid addiction	590	420	968	1	5	4	1	0	1	0	0
+effexor-xr	2	clinical depression	107	510	550	6	1	2	-1	-1	-1	0	0
+zmax	10	lingering infection - ear, sinus, throat	334	250	639	0	5	5	0	1	0	0	0
+renova	10	acne	13	4	60	0	5	5	1	0	1	0	0
+metformin	9	metabolic syndrome x	26	219	459	1	4	4	1	1	0	0	0
+prinivil	4	diabetes	150	227	223	4	2	3	1	-1	0	1	0
+neurontin	1	neuropathy back pain	23	643	495	6	1	2	-1	-1	-1	0	0
+valium	9	anxiety	97	43	127	0	4	5	1	1	1	0	0
+vyvanse	7	add	660	323	212	5	5	3	0	0	1	0	0
+paxil-cr	9	obsessive compulsive disorder	203	295	1299	7	5	4	1	0	1	0	0
+ativan	2	sleep problem	174	427	651	1	3	2	0	-1	-1	0	0
+effexor-xr	9	depression	240	132	450	2	4	4	1	-1	1	1	0
+prempro	9	hot flashes	234	46	60	0	4	5	1	0	0	0	0
+darvocet-n	8	pain after surgery	280	184	274	0	4	3	0	-1	0	0	0
+ranitidine	5	rash	205	10	242	0	2	5	0	0	0	0	0
+prevacid	8	pre-barrett (errosion of the esophagus)	341	149	267	1	4	4	1	-1	0	1	0
+amoxil	10	infection from grazing an ankle on coral	668	68	1102	1	3	4	1	0	1	0	0
+septra	8	mrsa skin infection	470	47	217	2	4	4	1	-1	0	1	0
+tamiflu	10	swine flu	458	322	181	0	5	4	1	0	-1	0	1
+risperdal	1	psychosis	45	171	113	4	1	2	-1	-1	0	0	0
+soltamox	5	breast cancer	29	74	292	4	5	3	1	-1	0	1	0
+celebrex	10	arthritis pain	35	6	53	1	5	4	1	-1	0	1	0
+lyrica	8	fibromylgia	33	60	331	1	5	2	0	-1	-1	0	0
+seroquel	8	insomnia	261	10	152	1	4	4	0	0	0	0	0
+zyprexa	3	schizophrenia	199	268	151	1	2	3	-1	-1	-1	0	0
+yasmin	7	contraception	20	318	106	2	5	3	0	1	0	0	0
+lexapro	8	depression/anxiety	107	296	134	2	4	4	1	-1	1	1	0
+celebrex	1	arthritis	204	457	263	1	4	1	1	-1	1	1	0
+levaquin	1	acute sinusitis/bronchitis	157	142	46	2	5	1	1	-1	0	1	0
+xyzal	4	allergies	61	203	57	1	2	2	0	-1	0	0	0
+cleocin	8	acne	63	135	174	1	4	3	0	-1	1	0	0
+claripel-cream	8	pigmentation	77	100	187	5	4	4	0	-1	-1	0	0
+effexor	7	depression	160	91	75	2	3	3	0	-1	0	0	0
+lyrica	8	fibromyalgia	660	27	36	2	4	4	1	-1	0	1	0
+cymbalta	9	sever depression	623	59	22	1	5	5	1	0	0	0	0
+imitrex	10	migraine	168	62	148	1	5	4	1	-1	1	1	0
+voltaren	10	osteo arthritis	169	42	80	0	5	5	1	1	0	0	0
+valtrex	10	genital herpes	1312	61	128	0	5	5	1	1	0	0	0
+zovirax	8	fever blisters	156	15	57	0	4	5	1	1	0	0	0
+cipro	10	urinary tract infection	115	213	7	0	5	5	1	1	0	0	0
+protonix	10	acid reflux	52	28	399	0	5	5	1	1	1	0	0
+retin-a	9	acne	294	302	162	2	4	4	1	0	0	0	0
+relpax	10	migraine headaches	116	297	430	3	5	5	1	0	1	0	0
+follistim	10	infertility	15	105	245	0	5	4	0	0	1	0	0
+effexor	7	depression	280	326	12	3	4	3	1	-1	0	1	0
+lortab	9	pain	243	281	66	1	5	4	1	-1	0	1	0
+climara	8	hot flash sleep problems	400	336	861	1	5	5	1	0	0	0	0
+requip	10	restless leg syndrome	176	160	99	1	5	4	1	1	1	0	0
+accutane	4	acne	642	4	642	0	4	5	-1	1	-1	0	0
+percocet	5	chronic back pain	104	58	149	3	5	2	-1	-1	-1	0	0
+celexa	8	depression, irritability	556	205	49	2	5	3	0	0	0	0	0
+restasis	10	dry eyes	380	32	25	0	5	5	1	1	0	0	0
+levoxyl	9	low thyroid	24	12	298	0	5	5	0	1	1	0	0
+seasonique	6	birth control	37	748	133	10	5	2	-1	-1	0	0	0
+oxycodone	5	post surgery	41	464	49	3	4	3	1	-1	0	1	0
+remeron	2	depression	105	32	187	2	1	2	-1	-1	-1	0	0
+differin	9	acne	176	26	171	2	4	4	1	0	1	0	0
+effexor	2	severe depression	80	389	286	2	1	2	1	-1	-1	1	1
+macrobid	1	uti	13	459	38	5	4	1	1	-1	0	1	0
+buprenorphine	10	major depression	2288	5	176	0	5	5	1	1	0	0	0
+fiorinal	5	tension headaches	55	22	277	0	3	5	1	1	-1	0	1
+doxycycline	4	acne	503	166	116	1	2	4	-1	-1	0	0	0
+propecia	9	hair loss	154	115	187	2	4	4	1	0	0	0	0
+trazodone	10	depression/difficulty sleeping	112	110	58	1	4	4	1	1	0	0	0
+zomig	9	persistant migraines	37	431	623	3	5	4	1	1	1	0	0
+climara	4	menopause, memory loss, night sweats, low libido	81	160	164	3	2	2	0	-1	-1	0	0
+ortho-tri-cyclen	9	pregnancy prevention	387	268	56	1	5	4	1	0	0	0	0
+synthroid	8	hypothyroidism	321	22	423	0	3	5	1	1	1	0	0
+elavil	7	depression/insomnia	329	199	249	3	4	3	1	0	-1	0	1
+xalatan	8	glaucoma	59	50	464	1	4	4	0	0	1	0	0
+motrin	7	prostatitis (chronically)	333	369	452	1	4	4	1	0	0	0	0
+citalopram	4	depression	217	445	116	7	3	3	0	-1	0	0	0
+prozac	7	depression	196	58	146	3	4	3	0	-1	-1	0	0
+renova	7	acne	94	88	125	3	3	2	1	-1	0	1	0
+lexapro	8	depression	343	356	222	3	4	3	0	0	0	0	0
+biaxin	10	asthmatic bronchitis	315	82	43	2	5	4	1	0	0	0	0
+cytomel	10	hypothyroid	292	196	271	3	5	5	0	1	0	0	0
+accutane	10	acne	171	67	244	5	5	4	1	-1	1	1	0
+percocet	6	back pain	36	44	257	3	4	4	0	-1	-1	0	0
+oxazepam	10	anxiety due to relationship stress	419	115	324	1	5	4	1	1	1	0	0
+prinivil	1	hypertension	154	703	319	4	3	1	1	-1	0	1	0
+atenolol	10	hypertension	264	243	93	5	5	4	1	1	0	0	0
+premarin	9	aging	208	154	24	1	5	5	1	1	0	0	0
+norpramin	6	migraine	17	15	84	1	3	4	1	0	1	0	0
+cymbalta	7	depression/anxiety	172	35	164	2	4	4	1	0	1	0	0
+protonix	7	gi irritation	147	114	104	2	4	4	1	-1	0	1	0
+topicort	6	itchy and irritated skin	321	4	109	0	4	5	1	1	0	0	0
+effexor-xr	10	dysthymia	88	74	304	3	5	4	1	0	1	0	0
+lumigan	9	hair growth	56	140	167	1	4	4	0	0	1	0	0
+ambien	7	insomnia	176	75	769	2	3	4	0	-1	-1	0	0
+allegra	8	sinusitis	149	145	421	1	4	4	-1	1	1	0	0
+fluconazole	9	yeast infection	81	5	174	0	4	5	1	0	1	0	0
+metformin	8	infertility	133	65	170	3	5	4	1	-1	0	1	0
+zithromax	10	pneumonia	76	67	391	1	5	4	1	0	0	0	0
+grifulvin-v	10	fungus	96	140	128	0	5	5	1	0	1	0	0
+lumigan	8	longer eyelashes	90	49	465	1	5	4	1	0	1	0	0
+imitrex	10	migraine	76	4	755	0	5	5	0	0	-1	0	0
+vicodin	7	i got my toothpulled	349	449	375	2	4	2	1	-1	0	1	0
+proscar	1	hair loss	213	355	9	2	3	2	-1	-1	0	0	0
+tri-luma	8	acne, melasma	26	39	310	1	4	4	0	0	0	0	0
+triphasil	10	contraception	257	71	33	1	5	5	-1	-1	0	0	0
+cipro	1	possible uti	290	271	286	3	1	1	-1	-1	0	0	0
+celexa	8	depression	542	93	381	4	4	4	1	-1	1	1	0
+risperdal	3	bi-polar mania with anger issues	33	134	397	1	2	2	1	-1	-1	1	1
+clonazepam	10	anxiety insomnia	80	26	771	1	4	5	1	0	1	0	0
+zoloft	7	depresson/anxiety	163	9	308	1	4	4	0	0	-1	0	0
+motrin	9	severe headache	588	293	762	0	4	5	0	1	-1	0	0
+ambien	9	insomnia	33	62	150	1	5	4	1	-1	0	1	0
+provigil	9	fatigue / malaise due to infections	224	115	127	0	5	5	1	0	0	0	0
+voltaren	10	tennis elbow	103	37	164	0	5	5	1	1	0	0	0
+prinivil	9	seizure, hbp, cholesterol	58	75	136	1	5	4	1	0	0	0	0
+metrogel	6	rosecea	349	4	34	0	3	5	1	0	0	0	0
+maxalt	9	migraines	419	423	464	3	5	3	1	1	1	0	0
+naproxen	10	arthritis	553	12	28	0	5	5	1	0	0	0	0
+antivert	10	dizzyness,, vertigo, nausea,	57	324	689	1	5	4	1	1	1	0	0
+tylenol	10	headache	241	76	72	0	5	5	1	0	1	0	0
+xanax	9	anxiety	142	199	218	1	5	4	1	-1	1	1	0
+solodyn	7	rosacea	100	203	93	4	3	4	1	0	0	0	0
+flonase	8	nasal allergy	457	211	83	0	4	5	1	1	0	0	0
+wellbutrin	6	depression	128	346	118	1	4	3	1	-1	0	1	0
+zithromax	8	sinusitis	84	6	90	1	5	4	1	-1	1	1	0
+propecia	8	baldness	168	161	105	1	4	4	1	0	0	0	0
+prozac	8	depression	85	148	332	3	4	4	1	-1	-1	1	1
+allegra	8	hives	25	63	321	2	4	3	1	-1	0	1	0
+fexofenadine	2	allergic rhinitis	91	10	214	1	1	4	-1	-1	-1	0	0
+lunesta	10	ptsd/insomnia	705	108	75	0	5	5	1	1	0	0	0
+tambocor	8	tachycardia	87	24	99	0	5	5	1	1	0	0	0
+lipitor	10	high cholesteral	392	348	454	0	5	5	1	1	1	0	0
+prednisone	5	severe hives angiodema	195	32	327	2	4	2	1	-1	0	1	0
+biaxin	5	sinus infection	149	489	20	5	4	2	0	-1	0	0	0
+flonase	7	congestion	323	312	359	0	3	4	1	0	1	0	0
+ambien	7	insomnia	98	456	134	3	5	2	1	-1	-1	1	1
+propecia	9	hairloss	352	168	159	0	4	5	1	1	1	0	0
+armour-thyroid	10	mild hypothyroidism	157	138	111	2	5	5	0	0	1	0	0
+remeron	3	depression	81	203	248	1	1	1	-1	-1	-1	0	0
+valtrex	10	recurring cold sores	186	40	122	0	5	5	1	1	1	0	0
+valium	9	muscle pain/spasms - legs	222	30	125	1	5	5	1	0	0	0	0
+cymbalta	7	dystimia	328	322	431	6	3	3	1	-1	0	1	0
+prevacid	9	acid reflux	394	291	619	2	4	5	1	0	1	0	0
+sumatriptan	9	migraines	289	62	117	1	5	4	0	-1	1	0	0
+percocet	6	buldging/ruptured disc	377	74	46	2	3	4	1	-1	0	1	0
+pentasa	7	pentasa	200	736	687	6	4	4	1	-1	1	1	0
+cytomel	10	hypothyroidism	570	393	393	0	5	5	1	1	0	0	0
+cipro	7	epidimytis	267	1622	147	13	4	3	0	-1	-1	0	0
+clarithromycin	1	strep throat	46	110	136	4	2	2	1	-1	-1	1	1
+citalopram	10	anxiety disorder	422	25	19	0	5	5	1	0	0	0	0
+prozac	6	depression	112	71	125	0	4	3	1	-1	0	1	0
+prozac	1	pms	186	372	28	2	1	1	-1	-1	0	0	0
+valtrex	7	herpes	65	57	203	0	3	5	0	0	1	0	0
+klonopin	4	anxiety	121	322	125	7	4	2	1	-1	0	1	0
+citalopram	7	depression	197	81	580	3	4	4	1	-1	0	1	0
+zoloft	9	depression	154	75	96	0	5	4	1	0	1	0	0
+chantix	10	smoking	82	152	963	2	5	5	1	0	1	0	0
+zyrtec	10	for allergic condition and there after begning of	311	275	432	1	5	4	1	0	1	0	0
+climara	10	menopausal	303	333	823	4	5	4	1	0	0	0	0
+lyrica	8	fibromyalgia	73	64	235	0	3	3	1	-1	0	1	0
+seroquel	8	bipolar ii	444	133	111	2	5	3	1	-1	0	1	0
+prevacid	10	excess stomach acid.	41	184	340	2	5	5	1	0	0	0	0
+proscar	9	bph	151	15	118	0	5	5	1	1	0	0	0
+seroquel	9	bipolar disorder / insomnia	562	817	409	3	5	3	1	-1	-1	1	1
+danazol	7	ovarian cyst	162	618	165	5	5	2	1	-1	1	1	0
+celexa	8	depression/panic disorder	210	181	118	6	5	3	1	-1	1	1	0
+ditropan	8	incontinence	132	165	335	3	5	4	1	-1	1	1	0
+mobic	3	neck and back pain/  whiplash	292	37	25	0	1	5	-1	1	0	0	0
+tramadol	8	arthritis	249	116	269	1	4	4	1	1	1	0	0
+permapen	1	viral bronchitis	313	111	181	0	1	5	-1	0	-1	0	0
+trimethobenzamide	9	vertigo	110	5	429	0	4	5	1	0	1	0	0
+cymbalta	8	anxiety and depression	164	239	38	3	4	4	0	0	0	0	0
+valtrex	8	cold sores	245	329	381	0	4	5	1	0	0	0	0
+synthroid	3	hypothyroidism after thyroidectomy	92	89	484	5	2	5	0	-1	1	0	0
+tirosint	1	hypothyroidism	34	131	354	3	1	3	-1	-1	-1	0	0
+nystatin	8	yeast diaper rash	275	148	150	1	4	3	1	-1	0	1	0
+prednisone	10	hives	342	56	28	0	5	5	1	1	0	0	0
+zegerid	5	gerd	31	8	220	0	3	4	0	-1	-1	0	0
+paxil	10	depression	265	108	299	0	5	4	1	0	0	0	0
+solodyn	7	acne	194	1005	56	1	5	2	1	0	0	0	0
+imitrex	2	migraines	687	86	48	7	3	2	-1	-1	0	0	0
+xanax	8	anxiety/depression	2287	27	356	2	4	4	0	-1	-1	0	0
+allegra	7	allergies	384	400	565	7	3	4	0	-1	-1	0	0
+wellbutrin-sr	8	adhd	284	24	161	1	4	4	1	-1	1	1	0
+flonase	10	nasal allergies	128	123	172	0	5	5	1	0	0	0	0
+remicade	10	crohn's with fistula in ano	154	161	411	5	5	4	1	-1	1	1	0
+phendimetrazine	10	weight loss	39	191	308	7	5	2	1	-1	0	1	0
+retin-a-micro	10	acne	37	338	81	0	4	4	1	0	0	0	0
+azopt	10	glaucoma	463	56	109	1	5	5	1	-1	1	1	0
+armour-thyroid	10	hypothryroid	56	28	20	0	5	5	1	0	0	0	0
+desyrel	9	poor sleep quality	80	48	384	2	4	4	1	-1	1	1	0
+ambien	9	insomnia	285	157	543	1	5	5	1	0	1	0	0
+niaspan	10	hyperlipidemia	361	286	595	2	5	4	1	0	0	0	0
+ditropan	4	hyperhidrosis	41	100	265	4	2	2	1	-1	-1	1	1
+nasonex	1	swollen passages from allergies	77	312	157	5	4	1	1	-1	0	1	0
+adipex-p	6	weight loss	196	240	417	5	3	3	1	-1	0	1	0
+lyrica	1	fibromyalgia	892	88	264	0	2	2	-1	-1	-1	0	0
+zoloft	1	depression	42	387	41	0	1	1	-1	-1	0	0	0
+propecia	8	hair loss	127	77	226	2	4	4	1	-1	1	1	0
+azelex	2	acne	72	194	370	2	1	2	-1	-1	-1	0	0
+selegiline	10	increase dopmaine levels	91	32	241	0	5	5	1	0	0	0	0
+zantac	5	ulcer	192	532	18	0	2	5	1	0	0	0	0
+retin-a-micro	9	acne	508	579	534	2	4	5	1	0	1	0	0
+seasonique	2	birth control	101	532	14	6	4	2	0	-1	0	0	0
+norvasc	9	high blood pressure	115	172	288	0	4	5	1	0	1	0	0
+wellbutrin	10	depression; intrusive suicidal impulses	623	228	227	0	5	4	1	0	1	0	0
+wellbutrin	10	depression	182	5	178	0	5	5	1	0	1	0	0
+remeron	10	insomnia	602	52	35	0	5	5	1	1	0	0	0
+avita	9	acne	259	75	148	1	4	4	1	0	0	0	0
+accutane	7	acne	24	105	229	4	3	3	0	-1	-1	0	0
+lipitor	10	incontinence	154	4	32	0	5	5	1	0	0	0	0
+differin	10	acne	59	67	171	1	5	4	1	-1	1	1	0
+sulindac	4	baker's cysts behind both knees	441	291	999	1	2	3	1	-1	-1	1	1
+cleocin	1	vaginal bacteria	140	65	72	4	2	2	0	-1	0	0	0
+enbrel	10	ankylosing spondylitis	153	125	125	0	5	5	1	1	1	0	0
+lyrica	6	fibromylgia	114	72	427	5	4	2	1	-1	-1	1	1
+ativan	9	anxiety	42	15	108	1	5	5	1	-1	0	1	0
+valtrex	7	herpes	119	86	97	3	5	3	1	-1	0	1	0
+adderall	8	depression, ptsd fatigue	570	324	109	4	5	3	1	0	0	0	0
+aricept	1	short term memory loss	86	89	205	3	1	2	-1	-1	-1	0	0
+differin	2	acne	43	34	86	0	1	5	0	1	0	0	0
+renova	4	acne, wrinkles	108	63	745	4	2	3	0	-1	-1	0	0
+adipex-p	10	chronic fatigue syndrome	267	90	572	3	5	4	1	0	0	0	0
+retin-a	7	adult acne	119	281	173	3	3	4	1	-1	0	1	0
+singulair	8	chronic cough and allergies	137	4	48	0	4	5	0	0	0	0	0
+lexapro	8	depression	226	140	642	3	4	4	1	-1	1	1	0
+prozac	1	depression	180	99	460	3	3	2	-1	-1	-1	0	0
+mirtazapine	2	clinical depression	75	112	422	3	1	3	1	-1	-1	1	1
+dysport	7	wrinkles	119	243	470	3	3	4	1	-1	0	1	0
+cialis	5	ed	21	251	125	1	5	3	1	-1	1	1	0
+cipro	1	puncture wound	116	507	453	7	5	1	0	-1	-1	0	0
+prozac	8	depression	151	97	125	3	4	3	1	-1	0	1	0
+tarka	9	hypertension	119	186	135	2	5	4	1	0	1	0	0
+lo-ovral	9	acne and contraception	219	89	256	2	5	4	1	-1	1	1	0
+yasmin	8	birth control, menstrual cramps	281	260	233	0	4	4	1	1	1	0	0
+hydrochlorothiazide	9	hypertension	71	41	284	2	4	4	0	-1	1	0	0
+alprazolam	8	anxiety, panic attck, nervousness	66	189	465	0	4	4	1	1	1	0	0
+retin-a	8	skin damage	124	225	184	5	4	4	1	-1	0	1	0
+flonase	8	allergies	74	4	280	0	4	5	0	0	1	0	0
+lexapro	6	peri-menopausal syptoms	143	35	77	0	3	5	1	0	0	0	0
+remicade	5	severe ulcerative colitis	460	617	271	4	4	3	1	1	0	0	0
+prempro	10	hot flashes	313	4	79	0	5	5	1	0	1	0	0
+cymbalta	5	chronic neck/back pain, chronic tension headache	119	144	499	4	4	4	1	-1	0	1	0
+doxycycline	6	rosacea	228	241	174	3	3	4	1	-1	-1	1	1
+avelox	1	bronchitis	124	177	37	0	1	1	0	-1	-1	0	0
+paxil	1	depression	15	299	120	3	1	1	0	-1	-1	0	0
+concerta	8	adhd	424	532	447	3	4	4	1	0	0	0	0
+propecia	6	thinning hair	49	204	437	0	5	3	1	-1	-1	1	1
+zoloft	10	irritability,anxiety	541	617	56	5	5	4	1	0	0	0	0
+amoxil	1	persistent chest infection symptoms	138	35	118	0	1	2	-1	-1	-1	0	0
+finacea	7	acne rosacea	121	167	240	1	3	4	0	0	0	0	0
+ortho-evra	7	birth control	112	334	22	1	5	2	1	-1	0	1	0
+wellbutrin	3	depression	55	279	306	1	1	3	0	-1	-1	0	0
+xenical	7	weight loss	174	12	258	1	4	3	0	0	0	0	0
+singulair	2	allergies	108	327	369	0	4	2	1	-1	-1	1	1
+klonopin	9	anxiety and depression	207	20	521	1	5	4	1	0	1	0	0
+rhinocort	7	allergies	113	54	340	3	3	4	1	-1	1	1	0
+valtrex	8	genital herpes	220	145	750	2	4	4	1	0	1	0	0
+xyrem	9	narcolepsy, fibromyalgia	61	67	867	1	3	3	1	-1	0	1	0
+synthroid	6	thyroid removal	41	11	40	1	3	4	0	0	0	0	0
+atenolol	1	atrial fibrillation	141	190	16	4	1	2	0	-1	0	0	0
+claritin	8	cold	174	66	238	0	5	4	1	-1	0	1	0
+oxybutynin	9	spastic bladder	271	23	27	2	4	4	1	0	0	0	0
+zoloft	5	depression	118	186	52	1	4	4	1	-1	0	1	0
+prozac	10	major depression	759	496	62	3	5	3	1	-1	0	1	0
+relpax	10	migraine relief	75	4	35	0	5	5	1	0	0	0	0
+paxil	8	depression	74	170	174	5	4	4	1	0	1	0	0
+avita	10	hyper pigmentation, wrinkles	353	354	173	6	5	4	1	1	0	0	0
+oxycodone	7	pain	150	47	139	3	5	3	0	-1	0	0	0
+concerta	2	adhd	30	88	285	4	1	3	0	-1	-1	0	0
+ortho-tri-cyclen	3	birth control	62	532	24	6	1	2	1	-1	0	1	0
+fioricet	10	migraines	284	265	307	0	5	5	1	1	1	0	0
+claripel-cream	8	pigmentation	79	41	206	2	4	4	0	-1	-1	0	0
+tramadol	9	ankle sprain	254	296	302	1	5	4	1	-1	1	1	0
+imitrex	9	migraine headaches	316	121	797	3	5	4	1	0	0	0	0
+remeron	10	anxiety, depression, panic attacks	120	191	412	1	5	4	1	0	1	0	0
+strattera	8	adult add	108	249	367	3	4	4	1	0	1	0	0
+vyvanse	10	adult adhd	792	133	110	1	5	4	1	0	0	0	0
+risperdal	8	anxiety	222	186	367	1	4	3	1	-1	1	1	0
+crestor	10	hypercholesterolemia	22	4	125	0	5	5	1	0	1	0	0
+lipitor	10	elevated cholesterol	20	4	4	0	5	5	0	0	0	0	0
+botox	5	for wrinkle (line) reduction	741	136	1851	3	5	2	0	-1	-1	0	0
+cymbalta	10	chronic back pain/depression/anxiety	2134	450	38	0	5	5	1	1	0	0	0
+cipro	1	skin infection	59	29	683	1	1	2	-1	-1	-1	0	0
+armour-thyroid	8	thinning hair	193	68	178	0	4	5	0	0	0	0	0
+lexapro	1	depression	35	402	32	4	1	1	1	-1	-1	1	1
+tetracycline	7	rosacea	228	99	88	0	3	5	0	0	0	0	0
+albuterol	10	asthma	77	12	225	0	5	5	1	0	1	0	0
+cialis	9	erectile disfunction	158	31	185	2	5	4	1	0	1	0	0
+singulair	10	asthma	284	4	17	0	5	5	1	0	0	0	0
+wellbutrin-sr	10	depression	379	171	177	4	5	4	1	-1	0	1	0
+cymbalta	8	depression	221	415	71	3	4	3	1	-1	0	1	0
+lexapro	8	depression	203	235	400	1	5	4	1	-1	1	1	0
+tetracycline	6	acne	352	165	49	2	3	4	0	-1	0	0	0
+trimethoprim	10	bladder infections	249	15	55	0	5	5	1	0	0	0	0
+keppra	5	for epilepsy	1017	282	269	2	3	3	0	-1	0	0	0
+zoloft	5	anxiety/panic attacks	29	56	547	0	3	3	1	-1	0	1	0
+strattera	8	add	210	100	1833	0	4	4	1	-1	0	1	0
+baraclude	10	hepatitis b	293	42	105	0	5	5	1	-1	0	1	0
+zantac	8	hives	115	31	589	0	5	5	1	0	1	0	0
+amitiza	9	ibs	88	228	390	2	4	4	1	-1	1	1	0
+paxil	7	depression	151	126	110	0	4	1	1	1	0	0	0
+wellbutrin-xl	5	depression	59	15	321	2	3	3	1	-1	-1	1	1
+eulexin	10	acne	105	99	603	0	5	5	1	0	1	0	0
+provigil	10	primary hypersomnia	170	84	128	0	5	5	1	1	1	0	0
+neurontin	9	chronic daily headache	104	61	173	2	5	4	1	0	1	0	0
+klaron	8	acne	12	4	28	0	4	5	0	0	0	0	0
+prinivil	10	high blood pressure	161	47	198	0	5	5	1	0	0	0	0
+retin-a-micro	1	acne	337	293	40	6	1	2	-1	-1	0	0	0
+viagra	10	ed	16	14	16	1	5	4	1	0	1	0	0
+keflex	1	shortness of breath, itching all over	115	121	440	3	5	2	0	-1	-1	0	0
+minocycline	5	acne	133	230	36	4	3	4	1	-1	0	1	0
+proscar	8	hair loss	246	431	229	1	5	5	1	-1	0	1	0
+klonopin	7	panic disorder	278	276	261	0	4	3	1	-1	1	1	0
+zoloft	7	depression	355	31	15	1	4	4	1	-1	0	1	0
+retin-a-micro	9	photoaging	307	219	265	3	4	4	1	0	0	0	0
+requip	10	restless leg sydrome	6	15	32	1	5	4	0	0	0	0	0
+wellbutrin	8	depression	151	66	130	2	4	4	1	-1	0	1	0
+motrin	8	sprained ankle	348	346	472	2	3	5	1	1	1	0	0
+accupril	9	hypertension	47	19	262	0	4	5	0	1	0	0	0
+naproxen	10	sciatica pain/bulging discs	114	195	60	0	5	5	-1	1	0	0	0
+prozac	9	depression	496	349	334	5	5	4	1	-1	0	1	0
+remicade	9	crohn's disease	435	23	163	0	4	5	0	1	0	0	0
+plavix	7	after an angiogram	382	118	239	2	4	4	0	-1	1	0	0
+paxil	4	social anxiety	277	311	615	0	5	2	1	-1	-1	1	1
+galzin	7	mucus in stool	196	173	187	0	3	5	0	0	0	0	0
+tylenol	9	headache	16	4	12	0	5	4	0	0	1	0	0
+seroquel	9	severe insomnia	392	123	236	2	5	4	1	0	0	0	0
+ritalin	8	adhd	293	108	315	1	4	5	1	1	1	0	0
+lexapro	6	depression	49	133	219	0	3	4	1	-1	0	1	0
+ultram	8	fibromyalgia	73	71	263	2	4	4	1	-1	1	1	0
+oracea	10	rosacea	107	4	674	0	5	5	1	0	1	0	0
+lexapro	6	depression	235	201	224	0	2	5	-1	1	0	0	0
+retin-a	9	acne	328	33	302	3	5	3	1	-1	1	1	0
+cipro	10	serious food poisoning, uti	425	22	94	0	5	5	1	1	0	0	0
+celebrex	3	knee pain	97	29	1355	1	1	4	-1	0	-1	0	0
+minocycline	10	acne	330	177	221	0	5	5	1	1	0	0	0
+lunesta	3	insomnia	155	834	131	5	2	3	1	-1	0	1	0
+soma	1	migraines/upper back pain	78	819	272	2	2	2	0	-1	-1	0	0
+effexor	8	depression	141	249	599	2	4	4	1	-1	1	1	0
+lithium-carbonate	8	bipolar disorder ii	256	54	310	4	4	4	1	0	1	0	0
+metoclopramide	1	nausea	156	362	424	5	1	2	-1	-1	-1	0	0
+fosamax	2	osteopenia and osteoporosis	87	4	425	0	2	5	0	1	0	0	0
+spironolactone	10	acne	509	383	348	2	5	4	1	0	1	0	0
+wellbutrin-xl	6	low energy and depression	146	54	267	0	3	4	1	-1	0	1	0
+lexapro	9	depression	45	41	19	2	4	4	1	-1	0	1	0
+enbrel	8	psoriasis	130	122	20	1	4	5	1	1	0	0	0
+klonopin	9	anxiety	186	72	13	1	4	4	1	0	0	0	0
+avapro	10	hypertension	274	23	66	0	5	5	1	1	0	0	0
+tirosint	4	mild hypothyroidism	104	365	939	3	2	3	1	-1	-1	1	1
+metformin	9	diabetes	405	516	508	5	5	4	1	0	0	0	0
+differin	5	wrinkles around eyes	78	91	333	1	2	4	0	0	0	0	0
+synthroid	7	hypothyroid	246	214	153	1	3	5	0	-1	0	0	0
+hyzaar	10	high blood pressure	22	38	27	2	5	4	1	-1	0	1	0
+lexapro	8	anxiety and depression	236	201	612	1	5	4	1	1	1	0	0
+ketorolac	7	pain, muscle strain	143	152	108	0	4	5	1	0	0	0	0
+propecia	10	hair loss	444	419	541	0	5	5	1	0	0	0	0
+metrogel	1	rosacea	102	38	99	1	1	3	-1	-1	-1	0	0
+zofran	10	nausea	106	79	274	2	5	5	1	0	1	0	0
+tramadol	1	shingles pain	215	248	102	2	1	1	-1	-1	-1	0	0
+augmentin	10	subungal hematoma	196	132	452	0	5	5	1	1	1	0	0
+paxil	4	bipolar disorder	182	56	85	2	2	3	1	-1	-1	1	1
+elidel	1	atopic dernatitis	51	95	1117	5	1	2	-1	-1	-1	0	0
+adderall	8	add	199	29	165	2	5	3	1	-1	-1	1	1
+meridia	10	over weight	72	29	220	0	5	5	1	1	0	0	0
+imitrex	7	migraine	478	132	153	6	3	3	0	-1	0	0	0
+wellbutrin-xl	10	depression	99	174	155	3	5	4	1	0	1	0	0
+innofem	10	hormone replacement	103	149	187	5	4	5	1	-1	0	1	0
+lamisil	10	ingrown toenails	72	39	932	0	5	5	1	1	1	0	0
+retin-a	5	aging	208	195	156	2	3	5	1	0	0	0	0
+axert	10	migraine	353	156	295	1	5	5	1	1	1	0	0
+prozac	8	depression with anxiety	258	202	94	3	4	3	1	-1	0	1	0
+propecia	6	hairloss	293	149	561	2	3	3	1	0	0	0	0
+ambien-cr	9	to help sleep	360	267	34	1	4	5	0	0	0	0	0
+lamictal	7	epilepsy	70	836	37	6	4	4	1	-1	0	1	0
+vicodin	3	post hemorrhoidectomy	35	25	503	1	5	2	1	-1	-1	1	1
+celebrex	9	achilles tendonitis	111	4	190	0	5	5	1	0	0	0	0
+permapen	10	tooth infection	39	199	249	4	5	1	1	-1	-1	1	1
+effexor	8	anxiety/ depression	171	116	280	4	4	4	1	-1	1	1	0
+seroquel	8	bipolar i	1250	491	1215	2	5	4	1	-1	0	1	0
+prinivil	5	high blood pressure	23	94	232	1	3	4	0	-1	0	0	0
+differin	8	acne	233	122	66	1	4	4	1	0	0	0	0
+imitrex	8	migraines	502	200	254	3	4	4	1	-1	-1	1	1
+prilosec	10	acid reflux	274	280	286	0	5	5	1	1	1	0	0
+fosamax	1	possible osteoporosis	563	260	237	7	1	1	-1	-1	0	0	0
+cialis	10	ed	138	15	116	1	5	4	1	0	0	0	0
+mirtazapine	2	depression, anxiety, ocd, nausea	70	121	242	1	1	4	1	-1	-1	1	1
+propecia	8	hair regrowth	78	429	59	3	4	2	1	-1	0	1	0
+avage	5	dark spots	349	240	270	1	2	3	0	0	0	0	0
+betamethasone	2	trochanteric bursitis	238	710	57	6	1	2	-1	-1	0	0	0
+zyban	2	to quit smoking	248	214	169	2	4	1	0	-1	-1	0	0
+renova	10	for treating wrinkles	546	438	45	4	5	4	1	1	0	0	0
+zocor	3	colestrol	74	59	213	1	4	3	1	-1	0	1	0
+wellbutrin	5	depression	1140	1306	434	2	3	5	1	0	0	0	0
+percocet	8	menstrual migraines	131	166	269	1	5	4	1	1	0	0	0
+seroquel	1	anxiety	5	578	370	2	1	1	0	-1	-1	0	0
+ambien	1	insomnia	4	4	320	0	1	5	0	0	-1	0	0
+flagyl	1	bacterial infectoin	151	202	273	5	3	1	-1	-1	-1	0	0
+ultram	10	arthritis pain	368	102	53	1	5	4	1	0	0	0	0
+levaquin	1	sinus infection	108	109	478	1	1	2	-1	-1	-1	0	0
+aczone	8	acne	109	73	315	1	4	4	1	0	1	0	0
+norvasc	1	high blood pressure	97	950	339	3	5	1	-1	-1	0	0	0
+accutane	2	acne/oily skin	45	9	650	1	1	4	1	0	-1	0	1
+nexium	10	acid reflux	92	68	144	2	5	4	1	0	0	0	0
+advair-diskus	10	asthma	96	74	457	1	5	4	1	0	0	0	0
+valtrex	8	cold sores	170	109	114	2	4	4	1	0	0	0	0
+zithromax	10	sinus infection	172	53	77	0	5	5	1	1	0	0	0
+seroquel	9	insomnia, bipolar	245	206	90	1	5	3	1	1	0	0	0
+cymbalta	7	depression/anxiety	172	35	164	2	4	4	1	0	1	0	0
+tazorac	5	acne	22	61	234	4	3	2	0	-1	0	0	0
+zyprexa	10	schizoaffective disorder	113	46	486	1	5	5	1	0	1	0	0
+celexa	10	stress, feeling overwhelmed	352	172	147	1	5	4	1	1	1	0	0
+methotrexate	7	uveitis, inflmmatory arhtiritis in hands	176	93	150	1	5	3	0	0	0	0	0
+provigil	7	bipolar disorder with severe lows & fatigue,	912	757	1215	4	4	4	1	-1	1	1	0
+levoxyl	9	hypothyroid	292	196	224	2	5	4	1	-1	1	1	0
+tramadol	9	2 compressed discs in neck	155	52	245	0	5	4	1	0	1	0	0
+nuvaring	9	pregnancy prevention, cycle regulation	602	317	122	3	5	4	1	-1	1	1	0
+claritin	5	allegry	23	43	31	2	2	4	0	-1	0	0	0
+prilosec	3	gerd	23	62	473	4	2	3	1	-1	-1	1	1
+nexium	9	gerd with laryngeal spasms	167	216	481	3	5	4	1	0	1	0	0
+synthroid	10	fatique, depression	42	15	378	0	5	5	1	0	1	0	0
+lexapro	10	depression/anxiety	110	120	525	3	5	4	1	0	1	0	0
+avita	8	pigmentatation	275	203	160	2	5	3	1	-1	0	1	0
+soma	9	back pain	375	548	671	3	5	4	1	0	1	0	0
+metronidazole	3	dog bite prophylaxis	114	206	138	6	3	2	0	-1	-1	0	0
+prinivil	10	nocturnal myoclonus (like restless leg syndrome)	316	64	636	0	5	5	1	1	1	0	0
+singulair	8	asthmas/ rhinitis	175	226	102	2	4	3	1	-1	0	1	0
+mobic	1	pain/arthritis	36	22	493	1	2	1	1	-1	-1	1	1
+premarin	10	hormone and for prevention of osteoporosis	182	120	45	0	4	4	1	0	0	0	0
+metformin	10	type 2 diabetes	131	161	302	0	5	5	1	1	1	0	0
+seasonale	4	birth control	21	422	45	5	4	4	0	-1	0	0	0
+augmentin	2	cough	30	132	137	1	1	2	-1	-1	-1	0	0
+botox	10	wrinkles	165	72	155	1	5	5	1	0	1	0	0
+adderall	8	add	48	16	423	0	4	5	1	0	1	0	0
+retin-a	6	acne	315	223	127	2	4	3	1	-1	0	1	0
+wellbutrin-xl	7	major depressive disorder	312	734	80	1	4	3	1	-1	1	1	0
+trazodone	2	fibromyalgia	5	63	530	1	5	2	0	-1	-1	0	0
+neurontin	10	neural pain	342	320	87	2	4	4	1	-1	0	1	0
+xyrem	9	fibromyalgia	696	888	795	10	5	3	1	-1	0	1	0
+advair-hfa	3	asthma	88	609	33	3	3	1	1	-1	0	1	0
+norvasc	9	hypertension	77	298	219	3	4	3	1	-1	0	1	0
+cymbalta	8	nerve damage from brachial plexitus	41	12	588	1	4	4	1	-1	1	1	0
+reglan	10	delayed gastric emptying-nausea	87	249	164	0	5	5	1	0	1	0	0
+metronidazole	8	bacterial growth	88	87	67	1	4	4	0	0	0	0	0
+norvasc	10	hypertension	46	23	35	0	5	5	1	0	0	0	0
+wellbutrin-xl	8	depression	122	136	263	0	4	4	1	1	0	0	0
+innofem	9	menopause symptoms	334	160	221	1	5	5	0	0	1	0	0
+micardis	9	hypertension	121	12	33	0	4	5	1	0	0	0	0
+minocycline	7	rosacea/ acne	21	337	1523	6	5	2	1	-1	1	1	0
+advair-diskus	4	asthma	54	112	164	2	2	3	0	-1	-1	0	0
+ativan	5	unable to sleep because of pain	20	62	462	2	5	2	1	-1	-1	1	1
+levaquin	2	acute sinusitis	15	617	304	2	1	2	-1	-1	-1	0	0
+propecia	8	hair loss, receding hairline	682	265	122	0	4	4	1	0	0	0	0
+naproxen	10	ac joint dislocation	60	27	629	0	5	5	1	1	1	0	0
+clobetasol	7	skin allergy	190	10	98	0	3	5	0	0	0	0	0
+flexeril	9	muslce inflammation	168	240	47	0	5	5	1	0	1	0	0
+retin-a-micro	10	adult acne	174	162	261	2	5	3	1	0	0	0	0
+armour-thyroid	8	thyroid goiter	136	98	100	0	4	3	1	0	0	0	0
+nexium	8	esophogeal strictures	53	4	28	0	4	5	1	1	0	0	0
+atarax	1	hives	44	50	88	3	1	1	-1	-1	-1	0	0
+oxycontin	4	post-surgical pain	156	229	609	3	3	3	1	-1	-1	1	1
+hydrocortisone	10	eczema	137	69	201	0	5	5	1	0	0	0	0
+dispermox	1	abcessed tooth	251	139	222	3	1	2	-1	-1	0	0	0
+topamax	8	nerve pain, fibromyalgia	87	111	382	6	4	3	1	-1	1	1	0
+clindamycin	1	staphf infection	30	698	34	6	4	1	1	-1	0	1	0
+elavil	4	insomnia, migraines	296	302	28	6	3	3	0	-1	0	0	0
+lexapro	1	clinical depression	143	1083	2367	4	1	1	-1	-1	-1	0	0
+citalopram	7	depression	58	173	149	2	4	3	1	-1	1	1	0
+metformin	8	diabetes	173	94	544	2	5	4	1	0	0	0	0
+zyrtec	10	allergic rhinitis	190	63	110	0	5	5	1	1	1	0	0
+prednisone	8	rash on neck that spread to face	317	601	223	9	4	4	1	-1	0	1	0
+lamictal	8	bi-polar 2	566	265	804	0	4	5	0	0	0	0	0
+oxycontin	10	acute and long term chronic and severe back pain	232	97	267	2	5	4	1	0	1	0	0
+seasonique	5	i took seasonique just  to prevent pregnancy	151	212	61	1	3	3	1	-1	0	1	0
+niaspan	9	reduce cholesterol	131	47	293	0	4	5	1	1	1	0	0
+ambien	8	insomnia	48	95	54	1	4	4	0	0	0	0	0
+requip	10	rls	209	243	101	1	5	3	1	-1	0	1	0
+avita	8	acne	196	220	236	1	4	4	1	0	0	0	0
+lexapro	1	anxiety depression	379	281	510	0	1	1	-1	-1	-1	0	0
+effexor-xr	6	chronic depression	187	96	727	1	3	3	1	0	-1	0	1
+prozac	9	depression	435	186	290	2	4	4	1	-1	1	1	0
+effexor	6	depression	319	326	348	1	5	4	1	-1	-1	1	1
+vyvanse	4	sggression, hyperactivity	147	93	205	2	3	2	0	-1	0	0	0
+adipex-p	7	obesity	426	120	142	3	4	4	1	-1	1	1	0
+amoxil	9	strep throat	15	11	4	1	5	4	1	-1	0	1	0
+tazorac	9	acne	247	121	96	2	4	4	0	0	0	0	0
+lipitor	6	high cholesterol	332	377	796	2	2	3	0	-1	0	0	0
+biaxin	8	strep throat	118	77	165	2	4	3	0	-1	0	0	0
+geodon	10	bi-polar disorder	493	51	98	2	5	4	1	0	0	0	0
+catapres	8	high blood pressure	554	326	390	3	2	4	1	1	0	0	0
+premarin-vaginal	10	vaginal dryness/bladder inflamation-irritations	554	12	66	0	5	5	1	1	0	0	0
+diazepam	8	airplane flight anxiety	113	130	128	1	5	4	1	0	0	0	0
+zmax	10	cold / flu	33	133	402	0	5	5	1	1	1	0	0
+nasonex	10	allergies	51	47	214	0	4	5	1	1	1	0	0
+hydrochlorothiazide	6	high blood pressure	57	361	621	5	4	4	0	-1	-1	0	0
+tramadol	3	pain relief (glenohumeral instability correction)	18	73	125	0	5	2	1	-1	-1	1	1
+niacor	10	hypercholesterolemia w/ low ldl	30	26	289	1	5	4	1	0	1	0	0
+zomig	9	migraines-hormonal	342	88	17	2	4	3	1	0	0	0	0
+fosamax-plus-d	10	osteoporosis	555	79	510	0	5	5	1	1	1	0	0
+effexor	9	depression	68	268	599	2	5	4	1	0	1	0	0
+cymbalta	4	depression	183	180	679	3	3	3	1	-1	-1	1	1
+noroxin	1	prostatitis	77	170	110	1	5	1	1	-1	0	1	0
+neurontin	9	sleep disorder	315	14	27	0	4	5	1	-1	0	1	0
+adipex-p	9	overweight, self confidence	480	96	17	4	4	4	1	-1	0	1	0
+meridia	10	overeating, weight gain	578	315	289	3	5	4	1	0	1	0	0
+prozac	9	depression	197	301	158	2	5	3	1	-1	1	1	0
+hytrin	10	high blood presure	209	11	172	0	5	5	1	1	0	0	0
+asacol	3	ulcerative colitis	204	155	201	4	2	3	0	-1	-1	0	0
+alendronate	3	bone density tests showed early osteo.	123	199	128	4	2	3	0	-1	0	0	0
+synthroid	8	hypothyroidism	150	174	707	0	3	4	1	0	-1	0	1
+lamotrigine	10	bipolar 2-extreme moods swings	784	228	33	3	5	4	1	1	0	0	0
+zoloft	8	depression	125	4	156	0	4	5	1	1	1	0	0
+imodium	8	diarrhea	152	38	133	0	4	5	0	1	0	0	0
+premarin	10	hormone replacement	372	16	81	1	5	5	1	-1	1	1	0
+lamisil	5	yeast	259	4	265	0	4	5	-1	0	0	0	0
+flonase	8	nasal polyps	109	77	314	1	5	4	1	0	1	0	0
+botox	10	aging	217	4	233	0	5	5	1	0	1	0	0
+prinivil	1	high blood pressure	67	737	33	5	3	2	0	-1	0	0	0
+chantix	9	smoking	237	100	23	1	4	4	1	0	0	0	0
+tazorac	9	acne, photoaging	533	1039	633	5	4	4	1	0	1	0	0
+botox	10	migraines	320	84	390	1	5	4	1	0	1	0	0
+albuterol	8	asthma	42	18	1229	0	5	4	0	1	1	0	0
+enbrel	9	ankylosing spondylitis	686	20	139	0	5	5	1	0	1	0	0
+neurontin	9	spinal injury	558	545	821	3	5	3	1	-1	1	1	0
+sarafem	10	depression	776	381	201	1	5	4	1	0	0	0	0
+levoxyl	4	hypothyroidism	175	139	611	4	2	2	0	-1	0	0	0
+singulair	1	asthma - repeated chest infections	82	334	112	15	4	2	1	-1	0	1	0
+dilaudid	1	headaches	42	17	536	0	5	1	1	-1	-1	1	1
+flexeril	9	headaches	177	242	28	0	5	3	1	-1	1	1	0
+seroquel	9	insomnia	61	29	363	1	5	4	1	0	1	0	0
+xanax	8	sleeping aid	233	288	244	1	5	3	1	-1	1	1	0
+klonopin	1	panic disorder	4	75	456	2	1	2	0	-1	-1	0	0
+prinivil	7	high blood pressure	411	443	603	5	4	4	1	0	1	0	0
+sarafem	8	depression	365	162	409	2	5	4	1	0	0	0	0
+effexor-xr	7	depression	294	412	49	5	4	2	1	-1	-1	1	1
+effexor	10	recurrent depression	55	5	817	0	5	5	1	0	1	0	0
+malarone	5	anti malarial	20	289	842	2	5	3	1	-1	-1	1	1
+tobramycin	9	pink eye	92	123	86	0	5	5	1	1	1	0	0
+tetracycline	2	acne	68	67	189	3	3	3	1	0	-1	0	1
+ecotrin	10	headache	154	99	61	0	4	5	1	1	0	0	0
+claritin	2	seasonal allergies	90	286	109	1	2	3	1	-1	1	1	0
+tramadol	3	inflamation at the femoral nerve	49	159	210	1	3	3	1	-1	-1	1	1
+chantix	1	quit smoking	13	88	631	5	4	3	0	-1	0	0	0
+spironolactone	8	m to f transformation	146	494	145	1	4	4	1	0	0	0	0
+minocycline	8	acne	340	246	182	3	5	4	1	-1	0	1	0
+avodart	7	hair loss	183	126	134	0	4	4	1	0	0	0	0
+effexor-xr	8	anxiety and depression	168	227	241	5	4	3	1	-1	0	1	0
+remicade	10	ulcerative colitis	53	260	139	5	5	2	1	-1	-1	1	1
+retin-a	4	flat warts	28	22	320	1	3	3	0	-1	0	0	0
+cialis	9	ed	82	94	211	1	4	4	1	0	1	0	0
+yasmin	10	cramps, birth control	347	606	567	2	5	4	1	0	0	0	0
+accutane	9	acne	493	495	854	10	5	3	1	-1	1	1	0
+seroquel	6	ptsd, bi-polar, anxiety	96	545	113	6	3	2	1	-1	0	1	0
+zithromax	10	cystic fibrosis	56	4	625	0	5	5	1	0	1	0	0
+angeliq	9	menopausal symptoms - hot flashes, sleep disturban	166	48	845	0	4	5	1	1	0	0	0
+elavil	9	neck pain	86	87	77	2	5	4	1	0	0	0	0
+effexor-xr	8	depression	489	86	255	3	4	3	1	-1	-1	1	1
+nasonex	10	sinus problems	103	101	54	1	5	4	1	-1	1	1	0
+yasmin	1	controceptive; help with pmsd	65	214	128	1	5	1	0	-1	0	0	0
+coumadin	9	dvt	75	240	767	0	5	4	1	0	0	0	0
+lamisil	1	toenail fungus	409	4	231	0	2	5	0	0	1	0	0
+vagifem	1	vaginal dryness and urinary tract infections	191	651	18	7	5	2	1	-1	0	1	0
+biaxin	1	inner ear infection	92	426	58	3	1	2	-1	-1	-1	0	0
+valtrex	9	cold sores	418	513	774	0	4	4	1	0	1	0	0
+ortho-tri-cyclen-lo	9	contraception	188	175	189	2	5	4	1	0	0	0	0
+voltaren	9	arthritis	58	59	350	1	5	4	1	0	1	0	0
+diclofenac	9	muscular pain - arm	246	94	194	1	4	5	1	0	0	0	0
+accutane	5	cystic acne	128	428	834	6	5	1	1	-1	-1	1	1
+albuterol	8	asthma	40	72	294	1	4	5	0	0	1	0	0
+minocycline	3	acne	310	399	409	2	2	2	0	-1	-1	0	0
+hydrochlorothiazide	9	fluid retention increased bp	121	23	111	1	3	5	1	0	0	0	0
+actonel	6	loss of bone mass	230	307	500	2	3	4	0	0	0	0	0
+wellbutrin-xl	9	depression	80	27	300	2	5	3	1	0	1	0	0
+armour-thyroid	8	hypothyroid	46	10	456	0	3	5	0	0	1	0	0
+depo-provera	10	pregnancy prevention	92	178	353	3	5	3	0	0	1	0	0
+sotret	8	acne	55	159	138	2	5	3	1	1	0	0	0
+elocon	10	eczema	30	17	460	0	5	5	1	0	1	0	0
+flexeril	7	muscle stiffness	95	69	252	0	3	4	0	0	-1	0	0
+atenolol	9	supra ventricular tachycardia	298	434	115	4	4	4	1	0	1	0	0
+ambien	8	insomnia	250	254	329	0	5	4	0	0	0	0	0
+chantix	8	quit smoking	211	103	325	4	5	2	1	-1	1	1	0
+synthroid	10	hypothyroidism	381	4	192	0	5	5	1	0	1	0	0
+diclofenac	2	knee pain/inflamation	159	121	196	0	3	3	0	-1	-1	0	0
+accutane	9	acne	354	323	157	3	5	4	1	-1	0	1	0
+differin	7	acne	123	63	162	1	3	4	1	0	0	0	0
+ultram	1	headaches	381	25	602	1	5	4	1	0	-1	0	1
+soma	2	broken ribs	132	61	433	0	1	3	0	-1	-1	0	0
+doxycycline	8	acne	51	47	179	1	5	4	1	-1	0	1	0
+effexor	1	depression	109	119	301	0	1	1	-1	-1	-1	0	0
+keflex	1	severe upper respitory tract infection	462	522	736	3	2	2	-1	-1	-1	0	0
+zocor	1	high cholesterol	53	346	75	2	1	1	0	-1	0	0	0
+singulair	10	asthma	20	110	194	0	5	5	0	0	1	0	0
+prozac	8	anxiety, hopelessness	220	224	195	0	5	4	1	-1	0	1	0
+differin	7	acne	299	4	72	0	3	5	1	0	0	0	0
+aromasin	8	eostrogen-positive breast cancer	320	352	460	3	5	3	1	-1	1	1	0
+premarin	1	hrt hysterectomy	19	108	809	3	3	1	1	-1	-1	1	1
+accutane	9	acne	37	86	615	4	5	3	1	-1	1	1	0
+topamax	6	migraine prevention	278	155	148	1	3	4	-1	0	0	0	0
+vyvanse	9	refractory depression	374	129	559	4	5	3	1	-1	-1	1	1
+seasonale	7	birth control	36	116	34	1	4	4	1	-1	0	1	0
+lortab	7	sever back pain,	171	363	449	2	3	3	0	-1	0	0	0
+metformin	10	diabetese	337	52	87	0	5	5	1	1	0	0	0
+augmentin	10	subungal hematoma	196	132	452	0	5	5	1	1	1	0	0
+metrogel	7	rosacea	42	16	131	0	3	5	1	1	0	0	0
+norvasc	6	hypertension	23	5	62	1	4	3	1	-1	0	1	0
+tri-luma	3	melasma	378	9	9	0	1	2	-1	-1	-1	0	0
+estrasorb	10	menopause	284	4	51	0	5	5	1	1	0	0	0
+clonazepam	8	anxiety	216	414	189	3	5	3	1	-1	0	1	0
+topamax	10	migraine prevention	68	75	323	2	4	4	1	0	1	0	0
+zyban	4	smoking	56	460	195	0	5	2	1	-1	-1	1	1
+elavil	9	sleep	36	78	241	4	4	4	1	-1	1	1	0
+ortho-tri-cyclen	7	prevent pregnancy	137	70	880	3	5	4	1	-1	0	1	0
+valium	9	anxiety	88	59	542	0	4	4	1	0	1	0	0
+wellbutrin-sr	10	bi-polar	224	250	240	5	5	4	1	-1	0	1	0
+actonel	1	prevent osteoporose	26	280	120	3	1	1	-1	-1	0	0	0
+topamax	7	migraines	154	229	197	4	4	3	1	-1	0	1	0
+chantix	10	smoking cessation	57	76	29	3	5	4	1	0	0	0	0
+metronidazole	1	diarrhea	293	194	224	4	2	1	-1	-1	-1	0	0
+citalopram	10	anxiety, panic attack	245	188	61	1	5	4	1	-1	0	1	0
+propecia	7	thinning hair	126	416	49	2	5	3	1	0	1	0	0
+botox	1	forehead frown lines	77	277	147	2	5	2	0	-1	0	0	0
+zyrtec-d	9	allergies	277	110	101	2	5	4	1	0	0	0	0
+lunesta	9	sleeping problems	109	125	266	0	5	3	1	-1	0	1	0
+symbicort	2	asthma/copd	45	147	230	8	3	2	0	-1	-1	0	0
+keppra	8	seizure disorder	48	9	179	1	4	4	1	-1	1	1	0
+tussionex	8	respiratory infection	66	75	403	2	4	4	1	-1	1	1	0
+concerta	9	add	252	68	557	3	4	4	1	-1	1	1	0
+retin-a-micro	8	acne - blackheads and acne scars	107	153	1253	3	4	3	1	-1	1	1	0
+qvar	10	asthma	299	80	369	0	5	5	1	1	0	0	0
+flexeril	8	muscle spasms (upper back/neck)	440	211	367	1	4	3	1	0	1	0	0
+climara	10	perimenopause	173	316	65	0	5	5	1	0	0	0	0
+humira	5	ra, sj gren syndrome	125	238	115	5	4	2	1	-1	0	1	0
+tri-luma	1	melasma	117	204	1758	5	1	1	-1	-1	-1	0	0
+proquin-xr	3	pneumonia	68	592	133	3	4	3	1	-1	0	1	0
+adipex-p	9	overweight	142	147	169	3	5	4	1	0	0	0	0
+prempro	6	menopausal symptoms, especially night sweats	191	260	152	4	4	3	1	-1	-1	1	1
+adderall	10	add	147	89	66	1	5	4	1	0	0	0	0
+prozac	7	depression	401	35	401	0	4	5	0	1	1	0	0
+lipitor	4	high c	194	159	99	2	2	2	0	-1	0	0	0
+effexor	8	depression	495	164	3855	1	4	4	1	0	1	0	0
+nolvadex	3	breast cancer	53	335	17	8	5	2	0	-1	0	0	0
+levora	7	contraception	29	43	594	1	5	3	1	-1	0	1	0
+plendil	9	hypertention	133	16	251	1	3	4	1	-1	0	1	0
+ultram	5	back pain	244	221	104	1	3	3	0	-1	0	0	0
+naprosyn	8	arthritis	147	4	122	0	3	5	1	0	1	0	0
+tazorac	9	age spots on hand	214	371	579	2	5	3	1	-1	1	1	0
+cymbalta	1	depression pain	4	856	73	10	1	1	0	-1	-1	0	0
+halcion	3	insomnia	32	41	227	0	1	5	0	0	-1	0	0
+effexor-xr	3	depression	60	39	141	3	2	2	0	-1	-1	0	0
+sumatriptan	9	migraine	38	188	135	3	5	4	1	0	0	0	0
+ranitidine	9	gastro esophageal reflux disease (gerd)	377	328	578	1	5	5	1	0	1	0	0
+nexium	10	gerd (gastroesophogeal reflux disease)	461	117	335	2	5	5	1	0	1	0	0
+cleocin	2	infection in mandible	25	33	475	3	4	1	1	-1	-1	1	1
+ativan	5	inability to fall asleep	42	241	237	2	5	4	1	-1	0	1	0
+sonata	8	insomnia	56	89	185	0	5	5	1	0	1	0	0
+aldactone	10	acne	57	43	265	2	5	4	1	0	1	0	0
+acyclovir	10	cold sores	367	65	105	1	4	4	1	0	0	0	0
+nortriptyline	9	severe depression	451	140	491	4	5	4	1	0	1	0	0
+cialis	10	erectile dysfunction	181	70	164	3	5	4	1	0	1	0	0
+clarinex	9	allergy induced asthma	334	48	48	0	5	5	1	0	0	0	0
+augmentin	4	sinusitis	387	377	283	6	4	2	0	-1	-1	0	0
+citalopram	10	depression	110	164	30	1	5	4	1	0	0	0	0
+effexor-xr	7	depression	277	370	506	6	3	4	1	-1	0	1	0
+ambien	4	sleeplessness	75	300	330	1	4	2	1	-1	-1	1	1
+lamictal	8	bi-polar	255	70	25	3	3	4	0	0	0	0	0
+lipitor	7	high cholesterol	153	106	44	1	4	3	1	0	0	0	0
+topamax	9	appetite control	109	165	388	1	4	4	1	0	1	0	0
+albuterol	10	bronchitis	126	212	143	0	5	5	0	1	0	0	0
+doxycycline	5	std clamydia	240	83	92	6	4	2	-1	-1	0	0	0
+wellbutrin-xl	10	anti-depressant	184	48	276	1	5	4	1	-1	1	1	0
+wellbutrin	8	depression	327	314	528	0	4	4	1	0	1	0	0
+acyclovir	9	cold sores/fever blisters	482	90	361	1	5	4	1	-1	0	1	0
+minoxidil	9	hair loss	266	126	150	2	5	4	1	0	0	0	0
+retin-a	7	hyperpigmentation	26	70	115	3	3	2	0	-1	0	0	0
+neurontin	1	genitofemoral nerve damage	160	212	796	10	1	2	-1	-1	-1	0	0
+sotret	10	acne	134	45	407	2	5	3	1	0	1	0	0
+evoclin	5	acne	325	43	84	0	3	5	1	1	0	0	0
+retin-a	8	skin correction	118	251	109	3	4	3	0	-1	0	0	0
+zegerid	1	acid reflux, gerd	23	236	28	1	5	1	0	-1	-1	0	0
+sulfasalazine	8	inflammatory arthritis	81	76	24	1	4	4	1	0	0	0	0
+nolvadex	5	breast cancer	136	94	151	1	5	3	1	-1	1	1	0
+klaron	10	acne	63	16	125	0	5	5	1	1	1	0	0
+accutane	10	acne	286	74	371	2	5	4	1	0	1	0	0
+levoxyl	10	low thyroid production	148	42	232	0	5	5	1	1	1	0	0
+avage	8	to achieve a smoother skin surface	92	211	81	3	5	4	1	-1	0	1	0
+sarafem	3	anxiety	78	7	542	0	1	3	-1	-1	-1	0	0
+remicade	4	rhuematoid arthritis	207	961	970	7	5	2	0	-1	-1	0	0
+prevacid	7	heart burn	273	195	144	0	4	5	1	0	1	0	0
+propecia	7	male pattern baldness	183	207	228	1	3	4	0	0	0	0	0
+byetta	8	type 2 diabetes	105	83	186	2	5	4	1	0	1	0	0
+retin-a-micro	10	sun damage to face	1020	755	1087	1	5	3	0	0	0	0	0
+panixine-disperdose	10	skin infection	494	21	47	0	5	5	1	1	0	0	0
+ultracet	10	fibromyalgia	445	376	249	2	5	5	1	1	1	0	0
+minocycline	3	acne	125	35	181	1	2	4	-1	0	0	0	0
+advair-hfa	7	asthma	121	207	174	0	3	5	1	0	0	0	0
+levoxyl	1	hypothyroidism	447	3	27	0	1	1	-1	0	-1	0	0
+doxycycline	9	cat bite	627	33	82	1	5	4	1	0	0	0	0
+chantix	1	smoking cessation	123	238	7	0	4	2	1	-1	0	1	0
+metrogel	8	roseasa	195	44	100	0	4	5	1	1	0	0	0
+lexapro	5	depression	106	60	152	2	3	2	0	-1	-1	0	0
+vytorin	10	cholesterol	43	4	17	0	5	5	1	1	0	0	0
+asacol	1	ulcerative colitis	50	58	469	4	1	1	-1	-1	-1	0	0
+pristiq	10	add & anxiety	164	168	802	0	5	5	1	-1	1	1	0
+effexor	7	depression	185	104	135	3	3	3	1	-1	0	1	0
+flexeril	8	tension in jaw and bruxism (grinding of teeth)	338	127	528	2	4	4	1	0	1	0	0
+sular	10	high blood pressure	333	15	58	0	5	5	1	1	0	0	0
+effexor-xr	2	depression, axiety	248	447	1492	3	5	3	1	-1	-1	1	1
+ambien	9	insomnia	124	247	175	0	5	5	1	-1	0	1	0
+citalopram	8	anxiety, ocd	90	398	130	4	4	2	1	-1	0	1	0
+amoxil	5	tonsilitis	246	21	331	0	2	5	0	-1	-1	0	0
+differin	9	acne	102	28	197	2	4	3	1	-1	1	1	0
+panixine-disperdose	10	skin infection	28	24	54	1	5	4	0	-1	0	0	0
+doryx	6	acne	137	195	29	3	4	3	1	-1	0	1	0
+buspar	9	gad - generalised anxiety disorder.	522	79	175	2	5	4	1	0	1	0	0
+fosamax	10	osteopenia	143	4	180	0	5	5	1	0	0	0	0
+chantix	7	quitting smoking	105	459	236	3	4	1	0	-1	0	0	0
+ativan	6	anxiety	186	147	17	2	5	2	1	-1	0	1	0
+avage	9	wrinkles	113	118	123	5	4	4	1	-1	0	1	0
+mevacor	2	originally brain lesions then lower cholesterol	398	131	817	1	2	1	1	-1	-1	1	1
+seroquel	1	insomnia	96	786	1355	0	2	1	-1	-1	-1	0	0
+risperdal	1	schizophrenia	393	201	40	4	1	1	-1	-1	-1	0	0
+effexor	10	anxiety/depression	173	193	50	4	5	4	1	0	0	0	0
+dextrostat	10	add	153	4	416	0	5	4	1	0	1	0	0
+nexium	10	gerd/barret's esophogus	322	60	79	1	5	4	1	-1	0	1	0
+zomig	4	migraine	25	13	67	1	3	2	0	-1	0	0	0
+triaz	7	acne	118	98	152	4	3	4	0	-1	0	0	0
+wellbutrin-sr	9	depression	406	263	279	1	5	4	1	-1	1	1	0
+lyrica	6	fibromyalgia	186	175	70	1	5	3	1	-1	0	1	0
+vicodin	10	post surgery stomach pain	52	5	218	0	5	5	1	0	1	0	0
+strattera	3	adult add	115	102	1261	3	2	3	0	-1	-1	0	0
+celexa	8	depression	87	291	267	6	5	3	1	-1	1	1	0
+climara	10	surgical menopause	201	196	46	2	5	5	1	0	0	0	0
+diazepam	5	mood swings, felt by- polar	55	214	367	0	5	3	1	-1	-1	1	1
+neurontin	5	degenerative disc disorder, spinal stenosis l1-s1	127	140	1711	3	5	2	1	-1	-1	1	1
+fosamax	9	osteoporsis	29	46	193	0	4	4	0	0	0	0	0
+zoloft	9	depression	510	334	441	0	5	5	1	-1	0	1	0
+lorazepam	8	mild sedative	259	4	65	0	4	5	0	0	0	0	0
+voltaren	3	tooth pain, root canal procedure	13	371	159	3	4	2	0	-1	0	0	0
+elavil	9	tension headaches	318	192	38	2	5	4	1	-1	0	1	0
+estratest	10	extreme hot flashes	124	137	212	0	5	5	1	0	1	0	0
+tazorac	5	acne	250	62	173	3	3	4	0	-1	1	0	0
+pentasa	10	crohn's disease	446	10	276	0	5	5	1	0	0	0	0
+toradol	3	pain relief after surgery	197	200	746	1	4	3	0	-1	-1	0	0
+proquin-xr	1	u/i	43	256	103	4	5	1	1	-1	-1	1	1
+zyrtec	3	sinusitis	37	233	72	3	3	3	0	-1	0	0	0
+seasonique	8	prevention of pregnancy/lighter periods	26	640	426	1	4	1	1	-1	-1	1	1
+amoxil	2	ear infection	131	124	113	5	1	3	0	-1	-1	0	0
+naproxen	3	shoulder pain	119	103	142	0	2	2	0	-1	0	0	0
+clarinex	3	allergies	155	138	74	1	2	5	0	0	0	0	0
+avita	6	wrinkles	161	16	193	0	3	5	1	0	0	0	0
+vaniqa	8	facial	308	4	41	0	4	5	1	0	0	0	0
+clonazepam	5	agoraphobia, panic disorder	823	663	1113	3	4	4	1	-1	0	1	0
+elavil	10	chronic headaches	1361	20	54	0	5	4	1	0	0	0	0
+metrogel	4	rosacea	410	9	9	4	4	4	-1	-1	-1	0	0
+lipitor	8	high cholesterol	199	625	36	1	5	3	1	-1	0	1	0
+renova	5	prevent aging, improve skin	283	384	319	2	3	3	1	-1	0	1	0
+citalopram	1	mood	4	9	261	1	1	3	0	-1	-1	0	0
+oxycodone	8	pain - chronic panceatitis	452	12	35	1	4	3	1	-1	0	1	0
+estratest	10	menopause - hrt	260	31	281	0	5	5	1	1	1	0	0
+allegra	6	allergy	106	30	231	0	3	5	0	1	0	0	0
+singulair	10	allergies	131	24	175	0	5	5	1	1	0	0	0
+femring	1	hysterectomy	347	283	123	2	5	1	1	-1	1	1	0
+prozac	1	severe anxiety	135	775	127	1	1	1	1	-1	0	1	0
+provigil	8	fatigue	149	146	544	5	5	4	1	-1	0	1	0
+estrace	5	hysterectomy/menopause	158	265	40	2	5	2	1	-1	0	1	0
+levoxyl	1	hypothyroidism	205	237	171	1	2	3	-1	-1	0	0	0
+premarin	10	hysterectomy	66	19	243	0	5	5	1	0	1	0	0
+provigil	9	narcolepsy	32	113	162	3	5	4	0	-1	0	0	0
+doxycycline	7	acne	274	8	178	1	5	3	0	-1	-1	0	0
+valtrex	9	cold sore on side of face	148	136	223	3	5	3	1	0	0	0	0
+abilify	3	bipolar disorder	169	237	307	3	2	2	-1	-1	-1	0	0
+oracea	4	mild acne	92	463	38	10	4	2	1	-1	0	1	0
+provigil	7	low energy	746	68	130	2	4	4	1	0	0	0	0
+effexor	8	anxiety and depression	242	390	60	0	5	3	1	-1	0	1	0
+zithromax	10	ear infection	140	55	120	0	5	5	1	0	0	0	0
+lamictal	7	depression	596	424	37	0	3	4	1	-1	0	1	0
+nexium	10	gerd	33	4	196	0	5	5	1	0	1	0	0
+retin-a	10	skin aging	106	112	154	2	5	4	1	0	0	0	0
+metformin	10	pcos	243	52	285	2	5	2	1	-1	0	1	0
+augmentin	3	tonsilitis	243	56	34	0	3	5	-1	1	0	0	0
+fexofenadine	10	allergies	386	32	162	0	4	5	1	1	1	0	0
+avita	7	rhytids	57	80	282	3	4	3	0	-1	0	0	0
+tramadol	10	back pain/depression	272	37	29	0	4	5	1	1	0	0	0
+prednisone	9	chest infection (viral)	237	208	2250	6	4	4	0	-1	1	0	0
+clindamycin	3	throat infection	56	178	131	1	4	2	1	-1	0	1	0
+provigil	9	add	327	137	210	3	4	4	1	0	1	0	0
+synthroid	1	after birth thyroid not working to mormal levelc	83	26	351	0	1	5	-1	0	-1	0	0
+lexapro	9	depression	324	226	1057	4	5	4	1	-1	1	1	0
+levoxyl	10	hypothyroidism	310	30	176	0	5	5	1	1	1	0	0
+noroxin	10	urinary tract infection	62	15	260	0	5	5	1	1	0	0	0
+vyvanse	8	adult adhd	458	174	327	3	4	3	0	0	1	0	0
+nexium	10	acid reflux	126	120	212	0	4	5	1	-1	0	1	0
+augmentin	3	excessive coughing, later diagnosed as pneumonia	112	113	76	1	1	2	-1	-1	-1	0	0
+glucophage	8	diabetes	356	305	465	0	4	5	1	1	0	0	0
+retin-a-micro	4	acne	44	86	889	1	3	3	0	-1	-1	0	0
+methotrexate	6	rheumatoid arthritis	86	314	717	6	3	3	0	-1	0	0	0
+paxil	9	depression	132	17	30	0	4	5	1	1	0	0	0
+retin-a	10	extrinsic aging	87	107	239	6	5	2	1	-1	1	1	0
+paxil	10	panic attacks, depression	132	31	219	0	5	5	1	1	0	0	0
+meridia	7	obesity	436	397	111	3	4	3	1	-1	-1	1	1
+lexapro	9	depression and anxiety	536	193	462	3	5	4	1	0	1	0	0
+lamictal	2	depression	123	217	269	3	3	2	0	-1	-1	0	0
+chantix	10	smoking cessation	66	45	187	1	5	4	1	0	1	0	0
+byetta	10	diabetes	123	80	214	0	5	4	1	1	0	0	0
+zegerid	8	acid reflux	394	342	173	0	4	5	1	0	1	0	0
+desyrel	7	depression	181	203	162	3	4	3	1	-1	-1	1	1
+erythromycin	7	acne on my back	37	146	89	4	3	2	0	-1	-1	0	0
+propecia	8	hair lose	49	23	349	0	4	4	1	-1	0	1	0
+keflex	1	tooth infection	137	37	936	2	5	2	1	-1	-1	1	1
+maxalt	9	headaches	47	10	59	1	5	4	1	-1	0	1	0
+valtrex	9	cold sores	18	28	433	0	4	5	1	1	1	0	0
+voltaren	2	chronic back pain	313	14	97	1	1	4	-1	-1	-1	0	0
+klonopin	8	anxiety	187	149	269	1	4	4	1	0	1	0	0
+wellbutrin-xl	8	depression	597	387	280	0	4	4	1	-1	0	1	0
+neurontin	8	restless leg syndrome	406	5	65	0	4	5	1	0	0	0	0
+nuvaring	5	birth control	165	271	4	3	5	3	1	-1	0	1	0
+ambien	9	insomnia	34	16	517	0	5	5	1	1	1	0	0
+darvocet-n	6	pain	275	292	387	5	3	4	1	-1	0	1	0
+lorazepam	9	sleep problems	31	30	111	0	5	4	1	0	0	0	0
+fexofenadine	8	seasonal allergy	84	362	51	0	4	5	1	0	0	0	0
+lamictal	9	bipolar ii	45	783	740	1	5	4	1	1	1	0	0
+tramadol	9	abdominal pain	276	529	415	0	5	4	0	1	0	0	0
+paxil	10	depression and anxiety	302	185	504	3	5	4	1	-1	-1	1	1
+zyprexa	1	bipolar disorder type ii	356	418	349	4	1	3	0	-1	0	0	0
+propecia	1	hair loss	40	422	53	5	2	1	0	-1	-1	0	0
+baclofen	9	alcohol addiction	37	30	497	2	5	3	1	0	1	0	0
+concerta	5	adhd	126	86	59	3	3	4	1	-1	0	1	0
+frova	8	migraine headache	71	134	404	1	5	4	1	0	1	0	0
+ditropan	1	hyperhidrosis	98	69	140	4	3	2	-1	-1	0	0	0
+wellbutrin	7	depression	106	78	114	2	3	4	1	-1	1	1	0
+tenormin	8	hypertension	108	127	147	0	2	4	1	-1	0	1	0
+remicade	5	colitis	52	673	437	4	3	2	1	-1	-1	1	1
+trazodone	10	insomnia	125	198	499	0	5	5	1	1	1	0	0
+prevacid	9	gerd/acid reflux	190	346	83	4	5	5	1	-1	0	1	0
+paxil	10	depression	279	420	530	1	5	4	1	0	1	0	0
+ultram	9	tempromandibular joint dysfunction (tmj)	91	187	729	4	5	4	1	-1	1	1	0
+wellbutrin-xl	10	depression	257	172	54	2	4	4	1	0	0	0	0
+allegra-d	8	allergies	63	163	227	3	4	4	1	-1	-1	1	1
+tri-luma	5	hyperpigmentation	37	72	1068	2	2	4	0	0	0	0	0
+metformin	9	metabolic disorder	233	117	436	2	5	4	1	0	1	0	0
+panixine-disperdose	9	sinus infection	300	300	333	2	3	3	1	-1	0	1	0
+flonase	10	allergies	451	33	64	0	5	5	1	1	0	0	0
+tenormin	10	high blood pressure	100	21	649	0	5	5	1	1	1	0	0
+ambien	10	insomnia	190	60	129	0	5	5	1	0	0	0	0
+naltrexone	10	crohn's	383	15	239	0	5	5	1	1	1	0	0
+prinivil	2	high blood pressure	22	27	28	3	5	3	0	-1	0	0	0
+coumadin	5	blood clots	225	291	227	3	5	4	1	0	0	0	0
+claritin	8	irritated and sore throat,nose,eyes and sneezing.	453	178	62	0	5	2	1	-1	-1	1	1
+ambien	3	insomnia	284	9	43	4	3	2	-1	-1	0	0	0
+zegerid	6	reflux	147	61	440	1	4	3	1	-1	-1	1	1
+symbyax	2	depression	90	36	25	0	1	2	-1	-1	0	0	0
+xyrem	9	narcolepsy	899	584	52	3	5	3	1	0	0	0	0
+lamictal	10	bipolar disorder	254	562	340	4	5	4	1	-1	1	1	0
+ketoconazole	8	ringworm/pityriasis	24	73	387	1	4	4	0	0	1	0	0
+nexium	9	acid reflux	51	4	8	0	5	5	1	0	0	0	0
+levoxyl	10	hypothyroidism	120	27	199	0	5	5	1	1	1	0	0
+selegiline	8	cognitive enhancement	54	14	54	0	4	4	1	0	0	0	0
+cosopt	9	high interoccular pressure	236	552	1174	3	4	4	1	-1	-1	1	1
+zovirax	7	herpes	158	345	281	2	4	3	1	-1	0	1	0
+retin-a	8	acne and sun damage	166	76	36	1	5	4	1	0	0	0	0
+arava	9	rheumatoid arthritis	806	461	27	4	5	4	1	-1	0	1	0
+lamisil	8	toenail fungus	53	625	210	4	5	3	1	-1	-1	1	1
+tamiflu	1	i was in a risk group - frontline pharmacist	41	191	100	4	2	2	0	-1	0	0	0
+differin	5	acne	50	281	319	3	2	3	0	-1	-1	0	0
+celexa	1	depression	147	104	208	4	1	2	-1	-1	-1	0	0
+strattera	3	adhd	54	56	210	3	2	2	0	-1	-1	0	0
+protopic	1	undiagnosed	263	96	143	1	1	1	-1	-1	0	0	0
+actos	7	diabetes	117	126	191	0	4	5	1	0	0	0	0
+enbrel	9	psoriatic arthritis	203	334	127	5	5	3	1	-1	0	1	0
+vicodin	9	post -surgery	12	10	57	1	5	3	1	0	1	0	0
+zyrtec-d	5	hay fever	43	119	230	0	4	3	1	-1	1	1	0
+lexapro	8	anxiety/depression	67	165	160	4	4	3	0	0	1	0	0
+citalopram	8	depression	348	31	17	1	4	4	1	0	0	0	0
+zovirax	8	severe cold sores	89	52	313	0	5	5	1	0	1	0	0
+seroquel	9	bipolar disorder	194	288	15	3	5	4	1	-1	0	1	0
+methotrexate	9	rhumitoid arthritis	216	84	38	2	5	4	1	-1	0	1	0
+citalopram	10	depression	60	8	700	1	5	4	1	0	1	0	0
+methotrexate	7	psoriasis	85	182	358	2	5	3	1	-1	0	1	0
+nuvigil	10	cocaine dependency	314	36	26	1	5	5	1	0	0	0	0
+paxil	1	depression	48	533	124	2	3	4	0	-1	0	0	0
+macrobid	1	bladder infection	101	125	131	5	1	1	-1	-1	-1	0	0
+prednisone	9	nasal polyps	306	81	112	1	5	5	1	0	0	0	0
+lunesta	8	insomnia	81	140	300	1	4	4	1	0	0	0	0
+prozac	10	depression	210	98	177	2	5	4	1	0	1	0	0
+minocycline	7	adult acne	282	69	199	0	5	5	1	1	0	0	0
+wellbutrin-sr	9	depression	435	95	60	4	5	4	1	0	0	0	0
+prilosec	4	heartburn/gerd	224	163	712	3	2	3	0	0	0	0	0
+elavil	10	chronic headaches	1361	20	54	0	5	4	1	1	0	0	0
+ampicillin	7	acne	216	77	139	0	4	5	0	0	1	0	0
+adipex-p	10	to lose 30 pounds	762	64	1279	2	5	4	0	-1	1	0	0
+ultram	8	budging disk in neck	149	493	74	5	4	4	1	-1	0	1	0
+adderall	7	add	122	196	115	1	5	3	1	-1	0	1	0
+claripel-cream	7	pigmentation	108	232	130	0	4	5	1	-1	-1	1	1
+zoloft	8	head injuries	372	210	216	2	4	5	1	-1	0	1	0
+cipro	9	urinary tract infection	185	73	162	1	5	5	1	0	0	0	0
+xenical	8	contraception	13	406	84	0	5	4	0	0	0	0	0
+pravachol	10	ldl cholesterol	283	350	488	3	5	5	1	0	0	0	0
+prednisone	10	relapsing remitting ms, possible neuro sarcoidosis	145	230	1095	6	5	3	1	-1	-1	1	1
+imitrex	8	daily migraines 2-3 times a day	156	193	129	4	5	3	1	-1	0	1	0
+proscar	4	hair loss	422	19	75	0	3	4	-1	-1	0	0	0
+lexapro	7	anxiety	199	301	196	0	4	5	1	0	1	0	0
+spironolactone	8	acne	228	119	163	1	4	3	1	-1	1	1	0
+lamictal	10	epilepsy	205	144	147	0	5	4	1	1	1	0	0
+albuterol	2	chronic bronch/asthma	29	116	330	0	2	5	0	-1	-1	0	0
+celebrex	8	pain	362	261	470	0	4	5	1	1	1	0	0
+zyrtec	8	severe allergies	237	208	127	2	4	3	-1	0	0	0	0
+atarax	10	itching/psosiasis	311	105	54	0	5	5	1	1	0	0	0
+vyvanse	6	adhd (attention deficit hyperactive disorder)	358	926	315	5	5	2	1	-1	0	1	0
+tenormin	9	atrial frbulation	77	25	429	0	5	5	1	1	1	0	0
+topamax	7	migraines	54	203	615	2	4	4	1	0	1	0	0
+claritin	1	allergies sneezing , watery runny nose	4	4	335	0	1	5	0	1	-1	0	0
+lumigan	10	glucoma	194	54	391	1	5	4	1	0	1	0	0
+seasonique	9	birth control	186	431	64	2	5	3	1	-1	0	1	0
+isoniazid	7	tuberculosis	142	125	89	0	5	5	0	0	0	0	0
+lyrica	5	pain in my legs	17	30	339	3	4	3	1	-1	-1	1	1
+crestor	10	high colesteral	57	35	22	0	5	5	1	1	0	0	0
+amoxil	8	a boil	344	10	89	0	5	2	0	0	1	0	0
+levoxyl	10	hypothyroid	257	246	343	4	5	4	1	-1	0	1	0
+mirena	3	birth control	141	192	1274	3	5	2	1	-1	-1	1	1
+xanax-xr	8	anxiety rapid onset	331	228	38	3	5	4	0	0	0	0	0
+yasmin	9	cure for acne	942	80	172	1	4	4	1	0	1	0	0
+omnitrope	7	hgh deficiency & hiv	449	4	9	0	3	5	1	1	0	0	0
+differin	8	acne	145	92	115	1	4	4	1	0	1	0	0
+protopic	1	vaginal eczema	4	526	41	4	1	3	0	-1	-1	0	0
+zovirax	10	allergies	184	41	116	0	5	5	1	1	-1	0	1
+prevacid	5	acid reflex	53	84	272	2	2	2	0	0	-1	0	0
+prometrium	4	perimenopause symptoms	142	196	102	1	2	4	1	0	0	0	0
+depo-provera	5	birth control	104	308	166	3	5	2	0	-1	-1	0	0
+percocet	10	pain	104	445	392	3	5	5	1	0	1	0	0
+xanax	10	anxiety/trouble sleeping	562	5	19	0	5	5	1	1	0	0	0
+topamax	10	epilepsy	651	1237	229	8	5	4	1	0	-1	0	1
+effexor	7	depression	209	387	858	4	3	4	0	0	0	0	0
+paxil	2	depression	21	203	91	6	1	2	-1	-1	-1	0	0
+ambien-cr	10	can't sleep	110	4	136	0	5	5	1	0	0	0	0
+cataflam	10	lower back pain	154	183	69	1	5	5	1	0	0	0	0
+niaspan	8	cholesterol problems	432	921	320	2	4	4	1	-1	0	1	0
+baclofen	9	muscle pain and stiffness due to fibromyalgia	69	37	808	2	4	3	1	-1	0	1	0
+nitrofurantoin	5	uti	29	235	251	3	4	2	-1	-1	-1	0	0
+synthroid	10	hypothyroid	147	4	131	0	5	5	1	0	0	0	0
+ultram	8	neck pain	303	85	129	1	4	4	1	0	0	0	0
+tri-luma	3	melasma	113	316	402	3	3	1	1	-1	-1	1	1
+albuterol	7	asthma	126	107	118	4	5	4	1	-1	0	1	0
+synthroid	6	hypothyroidism	217	23	40	0	3	5	-1	0	0	0	0
+copaxone	9	mulitple sclerosis	127	405	1254	4	5	4	1	0	1	0	0
+seroquel	9	bipolar disorder	46	329	382	1	5	2	1	0	0	0	0
+lamisil	1	toenail fungus	197	357	509	3	1	2	-1	-1	-1	0	0
+chantix	10	smoking	260	228	289	0	5	5	1	1	1	0	0
+xanax	10	panic disorder	78	80	822	1	5	5	1	0	1	0	0
+aricept	4	memory	315	360	605	2	3	2	1	-1	-1	1	1
+augmentin	5	cat bite infection	21	299	542	8	4	2	0	-1	0	0	0
+differin	10	acne	43	133	223	2	5	4	1	0	1	0	0
+sonata	10	wakefulness -- difficulty falling back asleep	337	13	184	0	5	5	1	1	0	0	0
+restoril	7	sleeplessness	67	133	20	1	4	4	0	0	0	0	0
+nasacort	8	perennial rhinitis	331	60	581	2	4	5	1	-1	0	1	0
+ortho-tri-cyclen	9	birth control	448	58	157	0	5	4	0	-1	0	0	0
+celebrex	8	arthritis	379	249	392	1	4	4	1	-1	0	1	0
+prometrium	10	menopause	145	48	230	0	5	5	1	1	1	0	0
+prempro	10	menopause	99	4	576	0	5	5	1	1	-1	0	1
+metrogel	10	acne rosacea	467	84	50	0	5	5	1	0	0	0	0
+aygestin	9	progesterone balance	129	134	62	0	5	5	1	1	0	0	0
+diovan	5	hypertension	20	5	2	1	4	3	0	-1	0	0	0
+avelox	9	sinus infection	47	4	251	0	4	5	1	0	1	0	0
+provigil	7	narcalepsy	225	27	15	0	4	4	0	0	0	0	0
+retin-a-micro	5	clearing skin	94	84	135	1	3	5	0	1	0	0	0
+duac	3	acne	82	131	150	2	2	4	-1	-1	-1	0	0
+zyrtec	3	sinus infections/constant mucus & post nasal drip	23	60	356	1	4	1	1	-1	-1	1	1
+cymbalta	7	depression	59	129	57	3	4	4	1	-1	0	1	0
+pentasa	10	ulcerative colitis	273	215	317	0	3	5	0	1	-1	0	0
+cymbalta	8	depression	178	196	33	2	5	3	1	1	0	0	0
+wellbutrin	7	depression-anxiety	140	349	326	4	3	4	1	-1	1	1	0
+prozac	10	depression	504	189	138	0	5	5	1	0	0	0	0
+amoxil	7	throat infection	170	21	257	2	5	3	0	-1	-1	0	0
+renova	9	aging skin	126	91	112	2	4	4	1	0	0	0	0
+prozac	10	depression	1991	347	228	1	5	4	1	-1	0	1	0
+voltaren	10	severe knee pain	72	36	413	0	5	5	1	1	1	0	0
+spironolactone	10	acne	276	205	51	2	5	4	1	0	0	0	0
+spironolactone	6	hypertension	47	17	26	1	3	3	0	-1	0	0	0
+lipitor	2	cholesterol	200	185	89	0	3	3	0	-1	0	0	0
+efudex	8	sun damage removal	58	66	76	3	5	3	1	0	0	0	0
+prednisolone	1	tendinatis	213	309	229	3	1	1	-1	-1	-1	0	0
+zmax	6	bronchitis	288	113	66	1	3	4	1	-1	0	1	0
+wellbutrin	10	depression	64	4	18	0	5	5	1	0	0	0	0
+differin	8	acne	101	125	85	1	4	4	1	-1	0	1	0
+metformin	8	diabetes type 2	64	120	140	1	4	4	1	1	1	0	0
+citalopram	8	major depressive disorder/ anxiety	422	329	156	5	4	3	1	-1	1	1	0
+nexium	2	acid reflux	158	220	183	2	4	3	1	-1	1	1	0
+retin-a	8	whiteheads	267	250	192	2	3	4	0	-1	0	0	0
+wellbutrin	3	stop smoking	283	560	559	0	4	3	1	-1	-1	1	1
+byetta	1	obesity and diabetes	229	529	399	7	2	2	-1	-1	-1	0	0
+zovirax	10	skin warts on elbow	864	384	115	0	5	5	1	1	0	0	0
+wellbutrin	1	anxety / depression	119	70	715	0	1	1	0	-1	-1	0	0
+advair-diskus	4	asthma	90	182	418	2	2	3	0	-1	-1	0	0
+cefzil	8	ear infection	144	50	136	1	4	4	1	0	0	0	0
+wellbutrin	1	depression	260	253	326	0	1	1	-1	-1	-1	0	0
+lunesta	7	minor insomnia	31	44	49	1	4	4	1	0	0	0	0
+prozac	8	depression	275	12	65	0	3	4	1	0	0	0	0
+retin-a	8	acne/wrinkles	125	48	262	4	4	4	1	-1	0	1	0
+ortho-tri-cyclen	10	birthcontrol	660	21	99	0	5	4	0	0	0	0	0
+retin-a	8	initially, acne; later, anti-wrinkle	87	29	159	3	5	3	1	-1	1	1	0
+protonix	10	gerd	295	178	681	3	5	4	1	-1	1	1	0
+seroquel	1	mood stabilizer taken w/ prozac	89	32	182	1	5	3	1	-1	1	1	0
+zmax	1	strep throat	96	79	115	1	4	2	1	-1	-1	1	1
+desyrel	3	insomnia, headaches	194	388	153	4	2	2	1	-1	-1	1	1
+premarin	10	hysterectomy	233	177	314	1	5	5	1	1	1	0	0
+lamictal	10	ptsd	359	19	176	0	5	5	1	0	0	0	0
+flovent	10	asthma	231	175	99	0	5	5	1	1	0	0	0
+vasotec	7	high blood pressure	325	22	29	0	4	5	0	0	0	0	0
+renova	7	acne	12	44	59	3	3	4	0	-1	0	0	0
+effexor-xr	10	depression	99	33	597	0	5	5	1	0	1	0	0
+warfarin	6	heart condition	558	2551	912	5	4	3	1	-1	0	1	0
+flexeril	7	chronic musculoskeletal pain (neck/back)	122	58	456	1	3	3	0	-1	0	0	0
+lunesta	9	poor sleep with frequent wakefulness	199	100	132	0	4	5	0	0	0	0	0
+claritin	7	allergy	30	12	232	1	3	5	0	0	0	0	0
+morphine	10	post surgery extreme pain	119	155	136	0	4	5	1	1	0	0	0
+seroquel	4	sleep aid	228	224	199	3	5	2	0	-1	0	0	0
+fosamax	1	loss of bone density in spine	39	292	178	5	2	2	0	-1	1	0	0
+rifadin	8	mrsa abcess	407	399	383	0	4	5	1	1	0	0	0
+lybrel	1	no more period	23	505	44	22	1	3	-1	-1	0	0	0
+nexium	10	acid reflux	63	116	1193	0	5	5	1	1	1	0	0
+claritin	8	allergy	209	60	126	1	5	4	1	1	1	0	0
+ultram	10	post cosmetic surgery complications	56	64	400	0	5	3	1	1	1	0	0
+provigil	10	shift disorder	378	28	92	0	5	4	1	0	0	0	0
+zyrtec	9	allergies	288	46	159	1	5	4	0	0	1	0	0
+humira	7	crohn's disease	238	422	12	2	3	5	1	-1	0	1	0
+albuterol	7	asthma	648	276	22	1	5	4	1	0	0	0	0
+paxil	1	depression	28	53	660	1	4	2	1	-1	-1	1	1
+dispermox	8	jaw abscess	406	61	118	2	5	3	1	-1	0	1	0
+premarin-vaginal	9	vaginal dryness	64	4	133	0	5	5	1	0	1	0	0
+neurontin	6	chronic pain (neck and migraines)	39	21	217	2	3	3	1	-1	0	1	0
+doryx	9	adult acne	225	366	176	2	5	4	1	0	0	0	0
+renova	4	wrinkles	23	42	369	1	3	3	0	-1	0	0	0
+advair-hfa	9	constant coughing due to mucous	205	34	159	0	4	5	1	0	0	0	0
+lyrica	10	fibromyalgia	379	203	95	0	5	4	1	0	0	0	0
+mirtazapine	6	anxiety/insomnia	463	18	33	0	1	3	0	-1	0	0	0
+cozaar	8	blood pressure	121	143	57	1	4	4	1	0	0	0	0
+accutane	5	cystic acne	393	940	202	10	5	2	0	-1	-1	0	0
+ortho-tri-cyclen-lo	8	birth control	90	18	413	1	5	4	1	0	1	0	0
+valtrex	10	coldsores	224	210	71	3	5	4	1	-1	0	1	0
+doxycycline	8	rosacea	24	10	336	0	4	5	0	0	0	0	0
+effexor	9	depression/ cfs	291	262	332	5	5	3	1	-1	0	1	0
+vyvanse	9	add	45	26	331	1	5	4	0	-1	1	0	0
+levoxyl	10	thyroid	391	127	355	0	4	5	0	-1	1	0	0
+acyclovir	7	shingles	277	109	490	1	5	5	1	-1	1	1	0
+augmentin	5	cat bite infection	21	299	542	9	4	2	1	-1	0	1	0
+chantix	10	smoking cessation	66	27	724	0	5	3	1	0	1	0	0
+levaquin	8	sinus infections	278	181	141	2	5	4	1	-1	1	1	0
+cipro	8	pneumonia	42	65	26	1	5	3	1	-1	0	1	0
+desyrel	10	fibromyalgia	52	130	588	1	5	3	1	0	1	0	0
+oxycodone-and-acetaminophen	7	neck and back pain	325	354	434	3	3	3	0	-1	0	0	0
+celebrex	7	anti-inflammatory/pain	173	152	111	2	3	5	0	-1	-1	0	0
+doxycycline	6	infected throat and lung	127	248	252	2	3	3	0	-1	0	0	0
+doxycycline	8	acne and perioral dermatitis	180	108	125	3	4	3	1	-1	0	1	0
+proscar	7	hairloss	16	118	359	2	4	3	1	0	0	0	0
+differin	9	acne	102	50	23	1	4	5	1	0	0	0	0
+asmanex	10	asthma	40	24	291	0	5	5	1	1	1	0	0
+propecia	8	hair loss	197	34	224	2	4	4	1	-1	0	1	0
+zyrtec	10	itching	40	191	48	2	5	4	1	0	0	0	0
+zovirax	7	cold sore, fever blister	73	10	225	0	3	5	1	1	1	0	0
+elidel	6	eczema	118	38	148	0	2	4	0	1	0	0	0
+prozac	7	depression	250	108	143	1	4	4	1	-1	0	1	0
+claripel-cream	9	hyperpigmatation	156	106	196	0	5	5	1	1	0	0	0
+nexium	7	gerd	324	35	27	1	4	4	0	-1	1	0	0
+proquin-xr	10	urinary tract infrection	37	170	943	0	5	5	1	0	1	0	0
+amoxil	9	chest infection	234	37	20	3	5	3	0	-1	0	0	0
+flexeril	7	restless sleep	176	203	85	0	4	3	1	-1	0	1	0
+lexapro	9	depression & anxiety	203	285	219	3	5	4	1	0	0	0	0
+effexor	9	depression	1362	166	1209	2	5	2	0	-1	1	0	0
+cipro	1	urinary tract infection	32	481	65	8	4	1	0	-1	-1	0	0
+prednisone	3	severe recurrent sinus infections	223	346	455	3	5	3	0	-1	0	0	0
+lipitor	10	high cholestrol	305	33	42	0	5	5	1	1	0	0	0
+lexapro	10	depression	408	80	82	1	4	5	1	0	1	0	0
+methotrexate	8	rheumatoid arthritis	165	284	115	2	5	4	1	-1	0	1	0
+tamiflu	9	swine flu like illness in a pandemic	140	5	750	0	4	5	1	0	0	0	0
+inspra	2	conn's syndrome	230	174	433	1	4	2	0	-1	-1	0	0
+flonase	8	chronic sinusitis	99	82	276	0	4	5	1	0	1	0	0
+evista	1	osteopenia	58	747	5	7	1	2	0	-1	0	0	0
+concerta	3	add - mild depression	201	307	223	3	2	2	1	-1	-1	1	1
+carac	7	actinic keratoses	83	200	37	3	4	5	1	-1	0	1	0
+zoloft	4	depression	246	328	191	0	2	2	0	-1	0	0	0
+minocycline	1	acne	210	158	179	2	1	2	0	-1	-1	0	0
+prempro	10	hot flashes, depression	218	65	274	0	5	5	1	1	1	0	0
+prilosec	3	acid reflux	18	366	66	7	3	1	1	-1	-1	1	1
+xanax	9	difficulty sleeping	171	110	56	1	5	4	1	0	0	0	0
+imuran	7	lupus	227	356	61	2	4	4	1	0	0	0	0
+diflucan	9	vaginal yeast infection	119	179	182	0	4	5	1	1	0	0	0
+crestor	1	high cholesterol	83	247	60	2	3	2	0	-1	1	0	0
+avita	3	wrinkles	158	349	198	3	2	3	-1	-1	-1	0	0
+prinivil	1	blood pressure	12	397	61	2	3	2	1	-1	-1	1	1
+byetta	10	type ii diabetes mellitus	222	97	275	1	5	4	1	0	0	0	0
+lexapro	4	depression, anxiety	126	154	268	1	3	3	1	-1	0	1	0
+nuvaring	3	birth control	131	196	235	0	5	3	1	-1	-1	1	1
+vigamox	10	conjunctivitus	211	60	111	0	5	5	1	0	0	0	0
+zyprexa	10	depression	157	58	493	1	5	5	1	0	1	0	0
+maxalt	10	migraines	241	136	531	2	5	4	1	0	1	0	0
+avita	7	acne	175	328	129	1	3	4	1	-1	0	1	0
+effexor	10	anxiety disorder	73	28	168	1	4	5	1	-1	0	1	0
+retin-a	10	acne and anti age benefits	128	154	137	3	4	5	1	1	0	0	0
+neurontin	10	pain relief for arthritis and sleep aid	337	87	92	1	5	4	1	0	0	0	0
+vagifem	10	chronic urinary and yeast infections due to drynes	319	28	37	0	5	5	1	-1	0	1	0
+diltiazem	1	atrial fib	70	196	217	2	2	2	0	-1	0	0	0
+tri-luma	3	skin spots	98	112	125	2	2	3	0	-1	0	0	0
+allegra	10	allergies	131	102	73	0	5	5	1	0	0	0	0
+imodium	6	diarrhea	135	16	187	0	3	5	-1	1	-1	0	0
+synthroid	10	hypothyroid	132	36	190	0	4	5	1	1	0	0	0
+claritin	1	allergy	12	108	348	3	1	1	-1	-1	-1	0	0
+prograf	10	anti-rejection	324	36	107	1	5	4	0	0	0	0	0
+periostat	8	rosacea	132	322	407	2	4	3	1	0	0	0	0
+zovirax	10	genital herpes	54	4	301	0	5	5	1	1	1	0	0
+seroquel	10	bipolar disorder	62	111	146	4	5	4	1	-1	0	1	0
+wellbutrin	6	depression	128	346	118	1	4	3	1	-1	0	1	0
+carac	10	pre cancer cells	232	74	306	1	5	3	1	-1	1	1	0
+claritin	5	chronic sinus congestion	167	216	346	3	3	3	0	-1	0	0	0
+actonel	7	osteopenia	60	90	151	1	3	3	1	-1	0	1	0
+exelon	10	memory	185	32	78	0	5	5	1	1	1	0	0
+ambien	3	insomnia	71	510	413	2	4	2	1	-1	0	1	0
+remicade	8	crohn's disease	108	184	155	8	5	3	1	-1	-1	1	1
+benicar	10	hypertension	87	95	86	0	5	5	1	1	0	0	0
+macrobid	2	uti	51	125	94	6	1	2	-1	-1	-1	0	0
+zocor	8	high cholesterol	157	42	83	0	4	5	1	1	0	0	0
+claripel-cream	1	hyperpigmentation	49	87	208	2	1	3	-1	-1	-1	0	0
+adipex-p	10	weight loss	387	70	131	0	5	5	1	1	1	0	0
+zoloft	10	depression	26	73	142	1	4	5	1	-1	0	1	0
+divigel	10	vaginal dryness, night sweats	119	36	210	0	5	5	1	1	1	0	0
+dostinex	7	microprolactinoma (benign pituitary tumour)	65	34	300	1	4	3	0	-1	0	0	0
+spironolactone	7	adult moderate hormone related acne	90	346	32	8	4	4	1	0	0	0	0
+estrace	9	surgical menopause	164	138	205	0	5	5	1	0	0	0	0
+effexor-xr	2	depression	171	39	174	4	1	2	-1	-1	-1	0	0
+asacol	9	ulcerative colitis	288	339	279	2	4	4	1	0	0	0	0
+wellbutrin	9	depression	252	39	409	0	5	5	1	1	1	0	0
+aciphex	10	acid reflux	390	280	296	0	5	5	1	0	1	0	0
+imitrex	8	migraine	162	213	189	3	5	4	1	-1	1	1	0
+wellbutrin	4	anxiety	41	20	190	0	2	3	0	-1	-1	0	0
+lexapro	7	depression	90	53	113	0	4	4	1	-1	0	1	0
+amoxil	1	glandular fever	42	154	265	2	1	2	-1	-1	-1	0	0
+prinivil	8	hypertension	113	147	157	1	5	4	1	0	0	0	0
+propecia	10	hair loss	27	15	27	0	5	5	1	1	0	0	0
+oxycodone	9	teeth extractions	72	130	90	2	5	4	1	-1	0	1	0
+renova	7	wrinkles	596	460	410	2	3	5	0	0	0	0	0
+lexapro	10	panic attacks	314	74	45	0	5	5	1	1	0	0	0
+lexapro	10	anxiety	695	282	277	0	5	5	1	0	1	0	0
+delestrogen	10	menopause/hysterectomy	220	76	253	0	5	5	1	0	1	0	0
+atenolol	10	mitral  valve prolapse	415	212	139	1	5	4	1	1	1	0	0
+inderal	9	severe performance anxiety	277	5	1023	0	5	5	1	0	0	0	0
+retin-a-micro	3	acne	28	45	197	2	1	4	0	-1	-1	0	0
+clobex	10	hand dermatitis	506	12	241	0	5	5	1	0	0	0	0
+fluvoxamine	5	anxiety/worry	250	68	1093	1	1	4	-1	0	-1	0	0
+avita	8	improvement of skin appearance, very very mild acn	203	242	173	2	4	4	1	1	0	0	0
+synthroid	8	hypothyroidism	260	177	205	4	4	4	1	-1	0	1	0
+suboxone	10	opiate/heroin addiction	340	301	755	3	5	4	1	-1	1	1	0
+prilosec	10	acid reflux	153	429	86	2	5	5	1	-1	0	1	0
+lexapro	8	depression	227	76	143	0	5	4	1	-1	0	1	0
+motrin	9	ankylosing spondalytis	120	71	278	1	4	4	1	0	0	0	0
+pristiq	10	depression	274	168	229	0	5	5	1	0	0	0	0
+flonase	10	allergies	147	95	94	0	5	5	1	0	1	0	0
+oracea	4	rosacea	293	119	219	0	2	5	0	0	0	0	0
+allegra	8	allergies	133	119	75	2	4	4	1	-1	1	1	0
+zegerid	8	acid reflux	228	41	66	0	4	5	-1	0	1	0	0
+sotret	8	acne	108	45	418	1	5	2	1	-1	0	1	0
+doxycycline	8	acne	378	497	230	3	5	2	1	-1	0	1	0
+fluconazole	2	yeast infection	43	35	503	0	1	5	-1	0	-1	0	0
+noroxin	10	urinary tract infection	146	21	361	0	5	5	1	0	-1	0	1
+zoloft	6	clinical depression	289	4	50	0	3	5	1	0	0	0	0
+valtrex	9	genital herpes	8	9	567	1	5	4	0	-1	1	0	0
+ambien	4	sleep	90	135	123	0	4	2	1	-1	-1	1	1
+prempro	9	menopause	172	140	202	2	5	4	1	0	0	0	0
+zoloft	10	anxiety	288	163	505	0	4	5	1	1	1	0	0
+doxycycline	7	rosacea	285	197	182	1	3	4	-1	0	-1	0	0
+zyrtec	10	environmental allergies	100	17	182	0	4	5	1	0	0	0	0
+aldara	6	scar revision	73	92	264	4	3	3	0	-1	0	0	0
+seroquel	7	bipolar mania	351	185	129	0	5	4	1	-1	-1	1	1
+imitrex	10	migrain	335	304	398	0	5	4	0	0	1	0	0
+dexedrine	2	add	217	168	189	3	1	3	0	-1	-1	0	0
+imitrex	9	migraine headaches	182	9	95	1	5	4	1	1	1	0	0
+adderall-xr	9	attention deficit disorder (inattentive type)	237	5	435	0	4	5	1	1	0	0	0
+zocor	9	high cholesterol	367	27	321	0	5	5	1	1	1	0	0
+zyban	10	smoking cessation	414	441	462	3	5	4	1	0	1	0	0
+lamictal	8	bipolar	453	27	135	2	4	4	1	-1	0	1	0
+neurontin	2	chronic pelvic pain	58	90	418	2	1	3	-1	-1	-1	0	0
+synthroid	10	underactive thyroid	263	59	101	0	5	5	1	1	0	0	0
+zyban	8	smoking cessation	30	23	606	1	4	4	0	0	1	0	0
+flonase	8	sinus allergy	62	143	172	1	4	4	1	0	1	0	0
+flexeril	9	inflamed neck muscles	121	86	181	1	4	4	1	0	1	0	0
+zoloft	7	depression	352	504	695	4	4	3	0	-1	0	0	0
+lipitor	10	high cholestral	242	15	35	0	5	5	1	1	0	0	0
+provigil	8	daytime drowsiness	379	40	17	1	4	4	0	0	0	0	0
+allegra	10	poison ivy	227	15	220	0	5	5	1	1	0	0	0
+propecia	8	hair loss	48	16	288	0	4	5	1	1	1	0	0
+vicodin	7	molar extraction	50	103	183	2	5	3	1	-1	0	1	0
+spironolactone	6	hormonal acne	47	192	961	4	4	3	1	-1	-1	1	1
+wellbutrin-sr	10	depression	172	79	268	1	5	5	1	0	1	0	0
+polymyxin-b	10	conjunctivitis	298	64	183	0	4	5	1	1	0	0	0
+benicar-hct	9	high blood pressue --  diuretic	134	46	363	0	4	5	0	1	0	0	0
+prozac	10	depression	316	38	919	2	5	4	1	0	1	0	0
+prednisone	3	pneumonia with associated cough	81	81	857	3	4	2	1	-1	-1	1	1
+renova	10	facial skin	147	61	107	1	5	4	1	0	0	0	0
+dispermox	1	sinus infection	192	177	16	3	1	2	-1	-1	0	0	0
+vicodin	4	surgery recovery	36	88	240	4	3	2	1	-1	-1	1	1
+actonel	1	osteoporosis	137	53	145	3	1	2	0	-1	0	0	0
+propecia	1	hair loss	94	1515	53	4	1	2	-1	-1	0	0	0
+seasonique	9	birth control	23	66	19	2	5	3	1	-1	0	1	0
+nuvaring	1	birth control	79	423	46	2	5	2	1	-1	0	1	0
+prilosec	9	acid reflux	311	334	359	2	4	4	1	0	0	0	0
+retin-a	8	skin agind, sun damage	107	50	108	2	4	3	1	0	0	0	0
+effexor	1	depression	4	25	89	2	1	1	0	-1	0	0	0
+adipex-p	8	weight	326	431	362	1	4	4	1	-1	0	1	0
+seasonique	2	birth control	52	176	182	3	5	2	1	-1	-1	1	1
+cymbalta	7	depression	265	12	121	0	4	5	0	1	0	0	0
+prempro	10	menopause	473	15	17	0	5	5	1	1	0	0	0
+proloprim	9	acne	253	345	200	3	5	4	1	0	-1	0	1
+augmentin	8	earache/sinusitis	89	188	130	4	4	4	1	-1	1	1	0
+serzone	3	depression	19	186	276	3	2	2	0	0	1	0	0
+humira	9	rheumatoid arthritis	116	70	193	1	5	4	1	0	1	0	0
+accolate	1	capsuar contracture of breast implant	394	341	446	0	1	5	-1	0	0	0	0
+cardura	8	problems with my prostate	22	24	235	0	4	5	1	1	1	0	0
+paxil-cr	4	depression	109	101	276	3	3	3	1	-1	-1	1	1
+lumigan	10	o increase length and fullness of eyelashes	33	66	255	0	5	4	1	-1	0	1	0
+meridia	7	obesity	19	283	222	0	5	4	1	1	1	0	0
+oxycodone	9	scoliosis	127	31	33	2	5	3	1	-1	0	1	0
+tetracycline	5	acne	47	258	363	4	4	3	1	-1	0	1	0
+lexapro	8	depression	180	39	243	0	4	5	1	1	1	0	0
+elavil	10	insomnia	155	109	85	3	5	4	1	0	0	0	0
+nuvaring	3	i kept getting pregnant. no more stairs.... please	18	608	64	8	5	1	0	-1	-1	0	0
+paxil	8	anxiety	454	219	140	4	4	3	1	-1	0	1	0
+prozac	7	depression	85	178	40	2	4	4	1	-1	0	1	0
+retin-a-micro	10	wrinkles	426	53	160	0	5	4	1	0	1	0	0
+crestor	10	high cholesterol	183	61	357	0	5	5	1	1	1	0	0
+progesterone	10	severe stomach pains, dizziness	524	31	599	0	5	5	1	1	1	0	0
+tazorac	6	facial acne	170	128	453	2	3	3	0	-1	0	0	0
+flonase	7	runny nose/ allergies	280	37	103	0	4	5	0	1	0	0	0
+allegra	8	allergies	359	157	134	0	4	5	0	1	0	0	0
+coreg	10	heart	257	4	44	0	5	5	1	0	0	0	0
+biaxin	8	sinus infection	123	63	106	2	5	3	1	-1	0	1	0
+retin-a	10	acne	73	19	32	1	5	4	1	-1	0	1	0
+dapsone	8	dermatitis herpetiformis	132	162	255	2	5	3	1	-1	0	1	0
+armour-thyroid	8	thyroid goiter	232	30	49	0	4	3	1	-1	0	1	0
+renova	10	aging skin, few break-outs, hyperpigmentation	145	156	216	1	4	5	1	0	0	0	0
+lamisil	10	athletes foot	126	151	53	0	5	5	1	0	0	0	0
+wellbutrin	8	depression	327	314	528	0	4	4	1	0	1	0	0
+nuvaring	7	acne and birth control	275	88	191	1	4	4	1	0	0	0	0
+augmentin	6	klebsiella pneumonia infection	31	292	89	2	5	4	1	-1	1	1	0
+oxycodone	9	chronic pain from degenerative lumbar disc disease	116	21	495	1	5	4	1	-1	1	1	0
+cymbalta	8	fibromyalgia	387	389	447	1	4	4	0	-1	0	0	0
+ativan	9	sleep disorder/anxiety	304	27	41	0	4	5	1	1	0	0	0
+adderall	5	depression	61	75	313	3	4	3	1	-1	-1	1	1
+prednisolone	1	r/a	86	274	73	5	5	2	1	-1	0	1	0
+cyproheptadine	3	allergy, runny nose, hay fever	37	60	310	2	4	2	1	-1	-1	1	1
+maxalt	9	migraine	124	223	18	0	5	5	1	1	0	0	0
+cipro	1	prostate procedure	4	382	44	3	1	1	0	-1	0	0	0
+ritalin	10	adult add	84	130	529	0	5	4	1	-1	0	1	0
+lunesta	10	insomnia	333	131	212	0	5	5	1	1	1	0	0
+trazodone	10	problem staying asleep	279	87	36	0	5	4	1	0	0	0	0
+zofran	5	nausea	77	48	304	2	5	4	1	0	1	0	0
+ambien	7	insomnia	8	151	117	0	3	4	0	-1	0	0	0
+lexapro	8	depression and anxiety	257	98	117	1	4	4	1	0	1	0	0
+lamictal	8	bipolar ii	124	129	509	4	4	4	1	-1	0	1	0
+aromasin	9	breast cancer	373	304	333	2	4	5	0	0	0	0	0
+elidel	6	eczema	132	14	251	0	3	5	1	0	0	0	0
+oxycodone	6	pain	31	58	257	3	4	3	1	-1	-1	1	1
+diflucan	3	yeast infection	25	569	57	2	3	3	1	-1	0	1	0
+flexeril	7	back pain	212	106	259	0	4	3	1	-1	0	1	0
+paxil	8	depression and anxiety.	85	506	114	4	5	3	1	-1	0	1	0
+zoloft	7	depression/anxiety	45	32	84	2	5	3	1	-1	0	1	0
+albuterol	9	asthma	130	45	328	1	5	4	1	0	0	0	0
+chantix	10	qit smoking	96	15	321	0	5	5	1	1	1	0	0
+methadone	6	opiod addiction	222	140	1697	3	5	4	0	-1	-1	0	0
+prednisone	2	cornea transplant rejection	122	138	65	2	5	1	1	-1	1	1	0
+vyvanse	9	inattention  and disorganization	466	140	107	1	5	5	1	0	1	0	0
+neurontin	6	low back pain, radiating to left leg	266	243	634	1	3	4	-1	1	0	0	0
+benicar	8	hypertension/high blood pressure	174	84	296	2	3	4	1	0	0	0	0
+paxil	3	depression/anxiety/ptsd	47	56	90	0	3	2	1	-1	0	1	0
+glucophage	8	elevated glucose	84	132	146	2	4	4	1	0	0	0	0
+lamotrigine	9	bipolar disorder	798	294	103	1	5	4	1	-1	0	1	0
+toradol	8	pain after dental surgery	113	161	144	3	4	3	1	-1	0	1	0
+lexapro	2	depression	23	45	159	1	4	3	1	-1	-1	1	1
+lidex	7	dermatitis	177	196	302	1	4	5	1	-1	1	1	0
+paxil	4	panic attack and anxiety	135	170	343	3	4	3	0	-1	0	0	0
+retin-a	8	acne	587	153	210	4	5	3	1	0	0	0	0
+nexium	10	acid reflux	74	114	600	0	5	5	1	1	1	0	0
+effexor-xr	9	major depression	147	36	451	0	5	5	1	-1	1	1	0
+prevacid	1	indigestion	132	317	333	1	1	1	-1	-1	-1	0	0
+synthroid	10	hypthyroidsim	76	105	193	0	4	5	1	0	0	0	0
+retin-a	8	adult acne	133	560	497	5	3	4	1	-1	1	1	0
+pristiq	7	migraine headaches	85	119	128	3	5	3	1	-1	0	1	0
+duac	3	skin probles - acne, balckheads	206	185	139	0	1	5	-1	1	0	0	0
+diclofenac	6	pinched nerve from bulging disc & disseminated pai	83	109	532	1	5	3	1	-1	-1	1	1
+seroquel	8	bipolar/raciness/insomnia	27	70	273	3	4	3	1	-1	0	1	0
+levoxyl	8	hypothyroidism	554	9	5	5	4	3	-1	-1	-1	0	0
+valtrex	10	herpes	271	168	46	2	5	4	1	0	0	0	0
+klonopin	7	anxiety	208	242	165	0	3	3	0	-1	0	0	0
+concerta	8	addh	129	219	133	0	5	3	0	1	0	0	0
+estratest	10	menopausal symptoms	161	302	254	1	5	4	1	0	0	0	0
+vicodin	7	pain from broken arm	112	476	225	4	5	3	1	-1	-1	1	1
+mobic	9	arthritis	207	145	20	0	4	5	1	0	0	0	0
+keppra	10	simple partial seizure	377	204	131	2	5	4	1	0	0	0	0
+lipitor	7	high blood pressure	392	219	604	1	5	4	1	-1	0	1	0
+minoxidil	9	hair loss	266	126	150	2	5	4	0	0	0	0	0
+lamotrigine	7	major depression	296	431	225	3	5	3	1	-1	0	1	0
+citalopram	9	depression	462	63	12	2	4	4	1	0	0	0	0
+motrin	10	back stiffness	207	5	182	0	5	5	1	0	1	0	0
+renova	6	wrinkles	229	261	48	2	2	4	0	0	0	0	0
+yasmin	1	birth control	137	681	376	4	4	1	0	-1	-1	0	0
+armour-thyroid	10	hypothyriodism--hashimoto's thyroiditis	181	4	465	0	5	5	1	0	1	0	0
+paxil	10	depression	253	35	388	0	5	5	1	0	0	0	0
+flonase	9	seasonal allergies	39	30	56	1	5	4	1	0	0	0	0
+wellbutrin-xl	10	depression	319	332	336	0	5	5	1	1	0	0	0
+lamotrigine	3	borderline personality disorder, bi polar	37	102	646	2	2	2	0	-1	-1	0	0
+spironolactone	8	pcos	71	55	234	2	5	4	1	0	1	0	0
+norvasc	10	blood pressure	131	170	155	0	5	5	0	0	0	0	0
+imitrex	10	migraine headaches	227	48	213	0	5	5	1	1	1	0	0
+biaxin	10	sinus infection with smelly nasal discharge	153	99	638	1	5	4	1	0	1	0	0
+seroquel	8	anxiety/mild ptsd	254	229	418	1	4	3	1	-1	0	1	0
+benzaclin	8	acne	43	16	249	1	4	3	0	-1	0	0	0
+byetta	8	diabetes type ii	288	243	476	4	4	4	1	0	0	0	0
+diclofenac	7	illiotibital tibital syndrom	106	42	161	1	4	4	1	0	0	0	0
+zomig	8	cluster headache	136	79	186	3	4	3	1	-1	0	1	0
+doxycycline	9	gonorrhea	380	19	88	0	5	5	-1	-1	0	0	0
+prinivil	10	high blood pressure	94	130	204	1	5	5	1	0	0	0	0
+ambien	10	insomnia	107	123	439	0	5	4	1	0	1	0	0
+nuvaring	8	contraception	191	169	220	1	5	5	1	0	0	0	0
+lexapro	7	depression/anxiety	256	420	338	6	4	3	1	0	-1	0	1
+diovan	8	high blood pressure	87	435	309	2	4	3	1	-1	-1	1	1
+proquin-xr	5	chest infections	96	67	163	2	3	3	1	-1	0	1	0
+protonix	9	sore throat/dryness	49	86	148	1	5	4	1	0	0	0	0
+omnicef	2	sinusitis	80	201	204	7	5	2	1	-1	-1	1	1
+neurontin	8	insomnia due to peri-menopause	247	114	336	0	4	5	1	0	1	0	0
+adipex-p	10	weightloss	336	212	134	4	5	1	0	-1	1	0	0
+plavix	10	r.a.	118	93	217	0	4	5	1	1	1	0	0
+nexium	5	burning feeling in throat and chest	20	43	503	3	4	2	1	-1	-1	1	1
+clindamycin	7	staph infection	124	438	49	4	4	3	1	0	0	0	0
+tramadol	5	lower back pain and migraine	87	121	174	1	4	4	1	-1	0	1	0
+differin	10	acne	168	37	80	2	4	5	1	0	0	0	0
+augmentin	1	sinus infection	68	176	54	4	1	2	-1	-1	-1	0	0
+penlac	1	toe nail fungus	435	59	502	0	1	5	-1	-1	-1	0	0
+hydrocodone-and-acetaminophen	9	cervical spondylosis	183	41	218	3	4	4	1	-1	-1	1	1
+hyzaar	7	high blood pressure	66	54	436	3	4	3	1	-1	-1	1	1
+minocycline	8	severe acne	68	4	280	0	4	4	0	0	-1	0	0
+premarin	10	post menapause symptoms	269	103	55	0	5	5	1	1	0	0	0
+lipitor	8	high cholesterol	311	27	38	0	4	5	1	1	0	0	0
+propranolol	9	performance anxiety / social anxiety	46	59	340	1	5	4	1	0	1	0	0
+aciphex	10	acid reflux	199	10	29	0	5	5	1	1	0	0	0
+cymbalta	9	depression	208	228	30	6	5	4	1	0	0	0	0
+claritin	9	seasonal allergies	133	190	142	0	5	5	1	1	0	0	0
+avelox	1	sinus infection	4	273	14	3	1	1	0	-1	-1	0	0
+doryx	8	acne	248	26	102	2	5	4	1	-1	-1	1	1
+neurontin	7	nerve condition, burning in legs and aching feet	42	95	348	3	4	3	0	-1	1	0	0
+doryx	6	acne	49	88	78	3	3	4	0	0	0	0	0
+fosamax	1	early onset osteoporosis	120	630	318	6	1	2	0	-1	-1	0	0
+ventolin-hfa	10	asthma	673	4	147	0	5	5	1	0	1	0	0
+topamax	1	severe headaches	87	350	71	0	4	1	1	-1	0	1	0
+prilosec	4	gerd	49	16	358	0	3	5	0	1	-1	0	0
+neurontin	3	neuropathic pain from botched surgery	73	725	1287	3	2	1	-1	-1	-1	0	0
+nasacort	9	perenniel rhinitis	99	75	156	2	5	5	1	-1	0	1	0
+erythra-derm	10	acne	64	127	194	0	5	5	1	0	1	0	0
+bisoprolol	10	palpitations	94	4	14	0	5	5	1	0	0	0	0
+tri-luma	4	hyperpigmentation all over face	155	46	146	3	1	4	-1	-1	0	0	0
+doryx	1	acne	5	21	364	1	1	3	0	-1	-1	0	0
+accutane	8	acne	118	233	240	2	5	3	1	0	1	0	0
+lamictal	10	bipolar depression	139	69	99	0	5	5	1	0	0	0	0
+seasonique	1	birth control	214	255	281	2	1	1	-1	-1	-1	0	0
+differin	6	acne	211	11	94	0	2	5	0	0	0	0	0
+diazepam	3	depression	542	45	89	0	2	3	-1	-1	0	0	0
+imitrex	10	migraine	821	93	40	0	5	5	-1	1	0	0	0
+diclofenac	7	illiotibital tibital syndrom	106	42	161	1	4	4	1	0	0	0	0
+nuvaring	1	birth control	38	330	38	0	5	1	0	-1	0	0	0
+retin-a	2	acne	42	35	102	2	2	4	0	-1	-1	0	0
+asacol	7	ulcerative cholitis	507	392	277	0	5	5	1	0	0	0	0
+effexor	8	depression and anxiety	245	41	546	1	5	3	1	-1	1	1	0
+minocycline	6	acne	98	27	228	0	3	3	1	1	0	0	0
+spironolactone	9	acne	335	53	563	3	5	4	1	-1	0	1	0
+lexapro	7	anxiety, depression	147	245	369	0	4	3	0	-1	0	0	0
+sarafem	4	depression	377	80	175	0	2	3	0	-1	-1	0	0
+nuvigil	10	originally sleep apnea	185	36	821	0	5	5	1	1	1	0	0
+lamotrigine	2	depression/anxiety	219	532	326	4	3	1	0	-1	-1	0	0
+lamictal	3	bipolar depression	155	155	226	3	3	2	-1	-1	-1	0	0
+tramadol	1	severe pain	22	323	135	1	3	2	0	-1	0	0	0
+xanax	10	panic attacks	321	148	264	1	5	4	1	0	1	0	0
+metrogel	8	rosacea	201	229	325	1	4	5	1	1	1	0	0
+inderal	9	essential tremor	221	237	517	0	4	5	1	0	1	0	0
+plavix	7	strokes	64	64	281	2	5	3	1	-1	0	1	0
+augmentin	1	ear infection	39	725	1081	6	1	2	-1	-1	-1	0	0
+ultram	10	rheumatoid arthritis	150	119	205	1	5	4	1	0	1	0	0
+naproxen	3	juvenile idiopathic arthritis	269	285	101	2	1	3	-1	-1	-1	0	0
+metformin	8	none	777	4	13	0	4	4	1	0	0	0	0
+sulfasalazine	10	ulcerative colitis	673	564	113	1	5	5	-1	0	0	0	0
+protonix	1	gastrointestinal disorder	4	394	69	8	1	1	0	-1	0	0	0
+tamiflu	10	family flu outbreak	245	4	35	0	5	5	1	0	0	0	0
+celebrex	1	arthritis pain	45	100	172	2	4	1	0	-1	-1	0	0
+yasmin	8	birth control	29	220	269	1	5	5	1	0	0	0	0
+hyoscyamine	9	irritable bowel syndrome	138	144	234	1	4	5	1	1	1	0	0
+sarafem	10	depression	119	36	175	0	5	5	1	0	0	0	0
+lexapro	6	depression	235	201	224	0	2	5	0	1	0	0	0
+ortho-tri-cyclen	9	contraceptive	199	45	108	3	5	4	1	-1	0	1	0
+accutane	6	acne	33	18	89	2	5	3	1	-1	0	1	0
+propecia	9	male pattern hair loss	144	156	64	0	5	4	1	0	0	0	0
+flexeril	8	sever muscle spasms lower back	183	153	176	3	5	2	1	-1	0	1	0
+tri-luma	5	facial hyperpigmentation	37	120	34	4	3	3	0	-1	0	0	0
+imitrex	5	migraine	377	420	368	3	5	3	1	-1	-1	1	1
+botox	8	wrinkles, furrows	185	297	224	3	5	4	0	-1	0	0	0
+zomig	10	migraine	66	35	30	1	5	4	1	0	0	0	0
+emsam	9	depression	41	67	204	0	4	5	1	-1	1	1	0
+vyvanse	10	adhd	122	50	740	0	5	5	1	1	1	0	0
+flexeril	8	migaine/tension headches	148	89	391	2	4	4	1	0	1	0	0
+anafranil	9	ocd	17	26	257	2	4	4	1	-1	1	1	0
+ambien	1	not sleeping	100	80	100	0	1	2	-1	-1	-1	0	0
+vivelle-dot	10	hormone replacement	303	99	1020	0	5	5	1	1	1	0	0
+climara	10	menopausal	303	333	823	4	5	4	1	0	1	0	0
+botox	9	facial lines	140	105	141	1	5	4	1	0	0	0	0
+neurontin	8	depression	344	251	112	5	4	3	0	-1	0	0	0
+evista	9	atypical breast biopsy	229	152	21	7	3	2	0	-1	0	0	0
+chantix	8	smoking ceasation	241	89	68	2	4	3	0	-1	0	0	0
+femhrt	5	menopause	47	32	353	0	3	3	1	-1	-1	1	1
+requip	8	restless leg syndrome	468	376	549	0	4	5	1	-1	1	1	0
+prozac	8	anxiety	286	56	63	1	4	4	1	0	0	0	0
+zoloft	5	post partum anxiety/ depression	124	86	235	1	5	3	1	0	1	0	0
+ultram	10	fibromyalgia	249	51	215	0	5	5	0	0	1	0	0
+xanax	10	anxiety	365	144	149	1	5	4	1	0	0	0	0
+claritin	5	allergies	14	8	39	1	3	4	0	0	0	0	0
+benadryl	7	allergic reaction	147	187	78	0	4	2	1	-1	1	1	0
+skelaxin	7	neck & arm muscle spasms	126	220	323	2	4	4	1	-1	1	1	0
+differin	8	redness	271	289	342	7	4	3	1	-1	0	1	0
+zoloft	9	pmd	174	157	329	0	3	4	1	0	0	0	0
+restoril	8	insomnia	239	396	403	1	3	5	1	-1	1	1	0
+diflucan	3	candida caused yeast infection	106	28	373	0	2	5	-1	1	-1	0	0
+neurontin	10	chronic pain	141	175	290	2	5	3	1	-1	0	1	0
+adderall-xr	9	adhd	144	238	127	0	4	4	1	0	1	0	0
+retin-a	3	acne	41	56	347	4	2	3	-1	-1	-1	0	0
+zofran	10	nausea	81	99	219	0	5	5	1	1	1	0	0
+paxil	10	anxiety	136	122	180	2	4	4	1	0	1	0	0
+meridia	8	weight loss	986	281	273	4	5	4	1	0	0	0	0
+acyclovir	10	shingles	108	62	294	0	4	5	1	1	-1	0	1
+abilify	10	depression/anxiety	222	33	77	0	5	5	1	1	1	0	0
+minocycline	3	acne	81	38	268	0	2	5	0	1	0	0	0
+omnicef	1	strep throat	10	63	470	3	1	1	-1	-1	-1	0	0
+remeron	8	ibs/anxiety	438	193	657	3	5	4	1	0	0	0	0
+prozac	9	depression	137	39	248	1	5	4	1	0	1	0	0
+prinivil	9	hypertension	190	140	33	2	5	4	1	0	0	0	0
+elidel	8	rashes	445	4	178	0	4	5	0	1	0	0	0
+omnicef	2	strep throat	49	330	126	1	4	2	1	-1	1	1	0
+proair-hfa	8	asthma flares	121	162	216	0	4	5	1	0	0	0	0
+flexeril	8	muscle spasms	208	357	591	1	5	3	1	-1	-1	1	1
+differin	7	acne	332	193	273	1	4	4	1	0	0	0	0
+prevacid	5	acid reflux	248	299	426	2	4	3	1	-1	0	1	0
+vyvanse	8	add	220	120	234	3	5	2	0	-1	-1	0	0
+effexor-xr	9	depression/anxiety	341	458	1031	5	5	4	1	-1	-1	1	1
+wellbutrin-xl	8	depression	150	155	184	0	3	4	0	-1	0	0	0
+coreg	6	heart	90	123	137	3	4	3	1	-1	0	1	0
+nexium	8	heart burn	276	34	125	0	4	5	1	1	0	0	0
+kenalog	2	acne	187	285	529	3	1	3	0	-1	-1	0	0
+zithromax	1	bronchitis	260	26	55	0	1	5	-1	0	0	0	0
+adderall	9	attention deficit disorder	333	167	31	2	4	3	1	-1	0	1	0
+niaspan	8	high lpa	333	351	400	2	5	3	1	1	1	0	0
+protonix	7	gerd	347	78	186	1	3	4	0	0	0	0	0
+elavil	10	migraines	221	303	170	3	5	4	1	1	1	0	0
+metformin	7	diabetes	19	4	48	0	4	5	0	0	0	0	0
+tramadol	8	collar bone injury	117	120	35	2	4	3	0	-1	0	0	0
+premarin	10	hrt	78	84	263	2	5	5	1	0	1	0	0
+strattera	1	adhd	4	371	98	11	1	1	0	-1	0	0	0
+effexor	5	depression	46	204	49	0	3	3	-1	-1	0	0	0
+tramadol	10	post-surgical pain	74	265	551	1	5	4	1	0	1	0	0
+retin-a	7	aging skin	624	125	234	4	4	3	1	-1	0	1	0
+retin-a	8	sun damage to skin	321	456	344	3	4	4	1	0	1	0	0
+citalopram	9	insomnia	460	286	404	4	5	4	1	-1	0	1	0
+symbicort	1	asthma	24	313	49	4	3	1	0	-1	-1	0	0
+climara	8	complete hysterectomy	21	62	268	0	5	4	0	0	-1	0	0
+alprazolam	8	tinnitus	107	93	152	2	3	4	1	0	0	0	0
+fluconazole	8	rash	95	167	29	2	3	4	1	0	0	0	0
+evista	3	osteoporosis	61	505	85	5	1	3	0	-1	0	0	0
+seroquel	10	schizo-affective disorder	243	74	275	0	5	4	1	0	-1	0	1
+lorazepam	5	anxiety	292	322	39	0	5	3	1	-1	0	1	0
+retin-a	10	acne	275	250	244	1	5	2	1	-1	1	1	0
+flagyl	5	tooth abscess	72	69	741	4	4	3	1	-1	0	1	0
+plavix	7	replacement of femoral vein in leg	71	107	359	1	4	5	0	-1	-1	0	0
+percocet	6	pain/headaches	60	106	214	4	4	3	1	-1	-1	1	1
+clonazepam	4	anxiety/insomnia/	223	288	169	3	5	3	1	-1	1	1	0
+ribavirin	10	hepatitis c	143	100	261	2	5	2	0	-1	-1	0	0
+lexapro	1	depression	218	335	267	0	1	1	0	-1	0	0	0
+humira	10	ankylosing spondylitis	38	4	300	0	5	5	1	1	1	0	0
+wellbutrin	9	depression	781	612	107	3	4	4	1	0	0	0	0
+lyrica	3	fibromyalgia	229	58	113	2	1	2	-1	-1	0	0	0
+avita	7	acne	71	122	293	2	4	4	1	0	0	0	0
+buspar	7	anxiety	226	18	162	0	3	5	1	1	0	0	0
+wellbutrin-xl	9	depression	296	340	48	1	5	4	1	0	0	0	0
+retin-a-micro	8	acne	294	156	145	3	4	4	1	0	0	0	0
+restasis	10	dry eyes	237	106	79	3	5	4	1	0	0	0	0
+prempro	2	menopausal symptoms	42	247	663	4	2	1	0	-1	-1	0	0
+vicodin	10	cesarean	269	207	184	1	5	5	1	0	0	0	0
+lipitor	10	high cholesterol	149	53	262	0	5	5	1	1	0	0	0
+chantix	2	quit smoking	89	51	515	1	4	1	0	-1	-1	0	0
+cipro	1	uti	4	426	462	9	1	2	0	-1	-1	0	0
+prometrium	9	menopausal symptoms	111	62	169	0	4	5	1	0	0	0	0
+lorazepam	10	insomnia, anxiety	426	171	153	0	5	5	1	0	0	0	0
+asacol	6	crohns disease	64	26	399	0	4	5	1	0	0	0	0
+zoloft	7	depression	774	1149	863	3	5	3	1	-1	-1	1	1
+provera	7	endometrial hyperplasia	201	54	550	1	4	3	1	-1	-1	1	1
+propecia	1	hair loss	13	1013	14	5	4	1	0	-1	0	0	0
+remicade	10	psoriatic arthritis	330	32	89	0	5	5	1	0	0	0	0
+maxalt	10	migraine	294	68	111	2	5	4	1	0	0	0	0
+singulair	9	asthma	145	146	219	0	4	5	1	1	1	0	0
+lumigan	4	eyelash growth	383	389	270	4	4	3	1	-1	0	1	0
+retin-a	8	acne, anti-aging	304	450	317	6	4	4	1	0	0	0	0
+claritin	9	indoor allergies	1684	33	17	0	4	3	1	1	0	0	0
+avita	6	aging wrinkles	113	153	421	2	3	4	0	0	0	0	0
+provera	5	heavy menses	102	113	181	2	4	3	1	0	0	0	0
+citalopram	2	depression/anxiety	10	215	363	4	2	2	0	-1	-1	0	0
+wellbutrin	8	depression	451	252	410	4	4	3	1	-1	0	1	0
+yasmin	5	contraception	94	112	84	0	5	2	1	-1	-1	1	1
+innofem	10	cold chills and hot flashes	209	79	56	0	5	5	1	1	0	0	0
+adipex-p	7	obesity	105	317	179	4	3	2	1	-1	-1	1	1
+mirtazapine	9	chronic insomnia	182	405	364	7	5	3	1	-1	1	1	0
+mobic	10	arthritis	319	89	56	0	5	5	1	0	0	0	0
+nuvaring	5	pregnancy prevention	106	70	562	3	4	3	1	-1	-1	1	1
+toprol-xl	7	high blood pressure and	311	11	659	0	3	5	1	0	1	0	0
+locoid-lipocream	3	nummular eczema	263	47	77	0	1	5	-1	0	0	0	0
+concerta	8	adhd	451	370	273	0	5	4	1	0	0	0	0
+mobic	8	arthritis pain	196	65	154	3	4	4	1	-1	0	1	0
+zyban	10	smoking cessation	232	274	530	3	5	4	1	0	1	0	0
+nuvaring	7	birth control	145	54	176	3	5	3	1	-1	1	1	0
+prednisolone	10	sle (lupus), rheumatoid arthritis	143	19	97	1	5	4	1	0	0	0	0
+actonel	10	osteoporosis	176	70	47	0	4	5	0	1	0	0	0
+propecia	7	male pattern baldness	321	95	23	2	4	4	1	-1	0	1	0
+levora	10	birth control pill	262	69	54	2	5	4	1	-1	0	1	0
+citalopram	7	depression	187	128	56	3	3	2	1	-1	0	1	0
+metoprolol	9	tachacarrdia  rapid heartbeat	140	140	52	0	5	5	1	-1	0	1	0
+lotronex	9	irritable bowel syndrom	201	74	47	1	4	5	1	0	0	0	0
+effexor-xr	1	depression	5	281	337	4	1	2	0	-1	-1	0	0
+renova	2	wrinkles	189	168	169	2	1	2	-1	-1	-1	0	0
+topamax	7	migraine	991	60	133	2	4	4	1	0	0	0	0
+trazodone	8	hard time getting asleep	444	271	79	2	4	4	1	0	0	0	0
+celebrex	3	arthritis	55	195	120	3	4	2	1	-1	0	1	0
+sumatriptan	10	maigrains	126	59	193	0	5	5	1	1	0	0	0
+tenormin	10	high blood pressure	109	110	228	0	5	5	1	1	1	0	0
+premarin	8	estrogen replacement therapy	313	350	248	3	5	4	1	-1	1	1	0
+vicodin	10	pain	64	185	130	5	5	5	1	-1	0	1	0
+lipitor	10	high cholesterol	654	370	340	3	5	5	1	0	1	0	0
+prempro	10	hot flashes, headaches, fatigue, dry vagina	352	30	209	1	5	5	1	0	1	0	0
+renova	1	anti aging	465	22	222	1	2	3	-1	0	1	0	0
+nuvaring	8	irregularity/no babies!	348	427	155	1	5	4	1	-1	1	1	0
+advair-hfa	10	asthma	390	314	77	0	5	5	1	1	0	0	0
+premarin	1	menopause	211	43	183	1	1	1	-1	-1	-1	0	0
+zoloft	9	depression	145	75	89	3	5	4	1	-1	0	1	0
+ampicillin	10	eye infection	273	42	90	0	5	5	1	1	1	0	0
+strattera	7	adhd	98	175	47	1	4	4	1	0	0	0	0
+fosinopril	4	high blood pressure	242	215	215	1	4	3	0	-1	1	0	0
+vicodin	5	pain management	110	49	357	0	5	5	1	1	-1	0	1
+dextroamphetamine	9	add and depression	171	119	1731	1	5	4	1	1	1	0	0
+elmiron	9	interstitial cystitis	86	84	630	3	4	4	1	0	1	0	0
+lasix	7	congestive heart failure and edema	300	201	300	2	4	2	0	-1	0	0	0
+prednisone	5	pneumonia	28	41	386	3	3	3	0	0	-1	0	0
+prevacid	10	acid reflux	239	29	304	0	5	5	1	1	1	0	0
+paxil	10	depression	482	354	583	0	5	4	1	0	1	0	0
+accutane	8	acne	220	33	81	2	4	3	1	-1	1	1	0
+synthroid	7	hypothyroidism	234	211	44	2	3	4	1	-1	0	1	0
+flagyl	2	vaginal yeast infection	10	125	307	5	2	2	-1	-1	-1	0	0
+vyvanse	1	add	72	68	205	3	1	3	0	-1	-1	0	0
+neurontin	10	neck/shoulder spasms	63	171	423	1	5	5	1	-1	1	1	0
+tylenol	9	muscle strain	338	93	101	0	4	5	1	1	0	0	0
+augmentin	10	bronchial infection	137	74	486	1	5	4	1	0	1	0	0
+nexium	1	acid reflux, gerd	51	243	352	5	4	2	1	-1	-1	1	1
+crestor	8	high cholesterol	206	108	102	0	3	5	1	0	0	0	0
+biaxin	7	strep throat	104	26	166	2	2	4	1	-1	-1	1	1
+differin	7	acne	138	218	276	4	3	3	1	-1	0	1	0
+metformin	7	pcos	130	212	186	2	4	3	1	-1	1	1	0
+ambien-cr	8	insomnia	82	285	61	2	5	3	1	-1	0	1	0
+chantix	4	smoking cessation	358	374	338	4	5	2	1	-1	-1	1	1
+levitra	8	erictile dysfunction	281	52	99	0	5	5	0	0	1	0	0
+vyvanse	9	add	178	90	52	2	5	4	1	0	0	0	0
+micardis	3	high blood pressure	146	337	101	5	4	2	1	-1	0	1	0
+nexium	8	acid reflux	33	15	33	0	5	5	1	1	1	0	0
+cipro	1	infection	191	126	32	4	1	3	-1	-1	-1	0	0
+niacor	3	high cholesterol	99	170	381	2	1	2	-1	0	0	0	0
+erythromycin	3	possible pertusis	63	257	505	4	5	2	1	-1	0	1	0
+cymbalta	7	depression	25	29	26	1	3	3	1	-1	0	1	0
+chantix	7	smoking cessation	185	305	423	2	4	3	1	-1	1	1	0
+paxil	7	ptsd, anxiety, depprssion, obsessive remembering	154	418	318	3	5	3	1	-1	1	1	0
+cymbalta	10	peripheral neuropathy	407	425	72	4	5	4	1	0	0	0	0
+proscar	6	alopecia	188	109	42	2	3	4	0	0	0	0	0
+benicar	9	high blood pressure	347	276	377	0	4	5	0	1	0	0	0
+strattera	8	add	420	391	393	2	4	3	1	-1	1	1	0
+lexapro	10	major depression	105	154	713	0	5	5	1	0	1	0	0
+synthroid	8	hypothyroid	338	132	249	1	4	4	1	-1	0	1	0
+ambien	4	sleep deprivation	662	28	109	2	3	3	-1	-1	0	0	0
+glucophage	7	diabetes	399	293	322	2	3	3	0	-1	0	0	0
+zoloft	8	depression;	111	21	263	1	4	4	1	-1	1	1	0
+oxazepam	1	temporary anxiety	419	294	611	1	1	1	0	-1	-1	0	0
+seasonique	2	birth control. prevention of pregnacy	22	112	671	3	5	2	1	-1	-1	1	1
+zithromax	8	strep throat	107	117	142	0	4	5	1	1	0	0	0
+cymbalta	10	depression, anxiety & pain	164	58	170	2	4	4	0	0	1	0	0
+norvasc	9	high blood preasure	174	188	79	0	4	5	1	0	0	0	0
+valium	10	anxiety	60	26	427	0	5	5	1	1	0	0	0
+humira	8	rheumatoid arthritis	458	40	320	0	4	5	1	1	0	0	0
+cipro	9	uti	129	71	200	1	4	4	1	0	1	0	0
+tazorac	10	adult onset acne	402	352	157	4	5	4	1	-1	0	1	0
+oxycodone	3	pain management	217	655	3010	13	3	2	1	-1	-1	1	1
+ritalin	8	add	217	142	369	2	4	3	0	-1	0	0	0
+relafen	5	pain	91	53	168	0	3	5	0	1	0	0	0
+mirapex	9	restless leg syndrome	422	357	699	0	5	4	1	-1	1	1	0
+premarin	3	memopause	319	330	402	4	2	2	1	-1	-1	1	1
+trental	7	behcet's disease	207	48	113	1	3	4	1	1	1	0	0
+lamisil	10	fungus on big toes	31	50	333	1	5	5	0	0	1	0	0
+effexor-xr	1	depression	7	452	56	4	1	1	-1	-1	1	0	0
+valtrex	10	herpes cold sores around mouth and nose	118	4	247	0	5	5	1	1	0	0	0
+avodart	8	alopecia	207	142	58	2	4	4	1	-1	0	1	0
+triamcinolone	10	skin exema	483	4	63	0	4	5	1	1	0	0	0
+differin	5	acne	258	176	151	1	3	4	0	0	0	0	0
+symbicort	7	asthma	171	262	689	2	5	3	1	-1	0	1	0
+lamisil	10	fungal toenails	42	121	279	0	5	5	1	0	1	0	0
+niaspan	10	high cholesterol	179	256	202	3	4	4	1	0	0	0	0
+premarin	1	hot flashes / night sweats	346	619	220	1	3	1	-1	-1	0	0	0
+valium	10	anxiety, panic disorder	887	172	1128	0	5	5	1	0	1	0	0
+lorazepam	5	anxiety	163	76	280	3	3	4	1	-1	0	1	0
+spironolactone	9	acne	268	238	217	0	4	5	1	1	1	0	0
+lumigan	7	cosmetic longer lashes	208	85	183	2	4	4	1	0	0	0	0
+voltaren	9	arthritis in knees	193	181	293	2	5	4	1	0	1	0	0
+proscar	8	hair loss	398	230	351	0	4	5	1	1	0	0	0
+topamax	1	migranes	241	59	181	4	1	1	-1	-1	-1	0	0
+celebrex	7	arthritis	285	394	610	0	4	4	0	0	0	0	0
+bactrim-ds	1	ballanitis	32	78	224	3	3	2	1	-1	-1	1	1
+singulair	10	severe non-allergic bronchitis and cough	203	24	517	0	5	5	1	1	1	0	0
+requip	10	restless legs	266	49	49	1	5	4	1	0	0	0	0
+effexor	9	depression	213	55	437	2	5	4	1	-1	-1	1	1
+yasmin	10	birth control	280	52	42	0	5	5	1	1	0	0	0
+adipex-p	9	diet	267	340	262	1	4	4	1	0	1	0	0
+zomig	7	migraines	159	103	185	2	4	3	0	-1	0	0	0
+fluconazole	1	systemic fungus	19	29	251	2	3	1	0	-1	1	0	0
+paxil	7	depression, social anxiety disorder	796	57	699	4	5	2	1	-1	-1	1	1
+prinivil	5	hypertension	77	230	52	5	3	3	1	-1	0	1	0
+synthroid	9	hypothyroidism	773	182	197	1	5	5	1	0	0	0	0
+symbicort	8	asthma	99	59	20	2	4	4	1	0	0	0	0
+doxycycline	1	mastitis	61	41	167	3	1	2	-1	-1	-1	0	0
+klonopin	9	insomnia	111	86	136	1	4	4	1	0	1	0	0
+topamax	10	migraine headaches	366	63	348	1	5	4	1	0	1	0	0
+motrin	8	arthritis pain, neck injury	210	160	67	1	4	4	1	0	0	0	0
+relpax	8	migraine headaches	365	269	584	2	4	4	1	0	-1	0	1
+nortriptyline	7	shooting nerve-type pain in legs/fibromyalgia	348	386	905	4	4	3	0	-1	-1	0	0
+accutane	10	acne	143	249	1240	2	5	4	1	0	1	0	0
+diovan	9	high blood pressure	87	112	104	1	5	5	1	0	0	0	0
+flonase	3	allergies	101	347	67	3	2	3	1	-1	0	1	0
+lexapro	10	general depression/perimenopause	285	265	283	0	5	5	1	1	1	0	0
+mercaptopurine	8	crohn's disease	440	408	715	3	4	4	1	-1	0	1	0
+allegra	4	dust allergy	49	138	283	6	2	2	0	-1	-1	0	0
+retin-a	10	acne	30	26	44	1	5	5	1	0	0	0	0
+tramadol	8	chronic leg pain due to trauma & surgeries	421	299	53	3	5	4	1	1	0	0	0
+singulair	8	chronic sinusitis	58	10	330	0	4	4	1	-1	1	1	0
+adipex-p	8	weight loss	63	64	261	4	4	3	1	-1	1	1	0
+seasonique	7	pregnancy prevention	301	497	53	1	5	3	1	-1	-1	1	1
+dispermox	10	ear infection	111	85	116	0	5	5	1	1	0	0	0
+retin-a	9	improvement of skin appearance/health	228	179	209	3	5	4	1	0	0	0	0
+chantix	10	smoking	101	79	417	1	5	4	1	0	1	0	0
+doxycycline	10	anti-malarial	86	216	158	2	5	4	1	0	0	0	0
+naproxen	1	rhuematoid arthritis	243	307	71	4	1	1	-1	-1	-1	0	0
+keflex	7	polinoidal cyst	187	4	286	0	4	5	1	0	1	0	0
+clarinex	8	allergies and asthma	56	10	350	0	4	4	0	0	-1	0	0
+adderall-xr	1	adhd	172	215	151	0	5	1	-1	-1	-1	0	0
+ziana	3	acne / blackheads / oily skin	217	136	87	1	2	4	0	0	0	0	0
+prinivil	10	hbp	292	300	344	1	5	5	1	0	1	0	0
+singulair	9	asthma/allergies	347	205	311	0	4	5	1	0	1	0	0
+zoloft	7	depression/anxiety	283	181	37	4	3	2	1	-1	0	1	0
+biaxin	3	ear and throat infection	205	394	224	5	3	3	0	-1	0	0	0
+evista	5	loss of bone density	218	60	87	1	3	4	1	-1	0	1	0
+omacor	8	high cholesterol	38	35	743	1	4	4	1	-1	1	1	0
+vyvanse	8	add	258	362	834	2	4	3	1	-1	0	1	0
+lexapro	8	depression	243	346	522	5	4	4	1	-1	1	1	0
+zyrtec	8	water in ear	157	167	141	3	4	4	1	0	0	0	0
+mobic	3	bursitis	180	157	158	2	1	4	-1	-1	0	0	0
+fluconazole	7	yeast infection	154	235	69	4	4	2	1	-1	0	1	0
+celebrex	7	crohn's/colitis	270	213	314	0	3	4	0	0	1	0	0
+adderall	9	attention deficit disorder	213	282	728	1	5	4	1	-1	1	1	0
+lamisil	7	fingernail fungus	395	436	360	3	4	4	1	-1	1	1	0
+finacea	3	rosacea	17	29	4	2	3	2	0	-1	0	0	0
+desyrel	1	insomnia	322	86	120	5	3	2	-1	-1	0	0	0
+zoloft	1	depression	168	162	227	5	1	4	-1	-1	-1	0	0
+retin-a-micro	7	acne	42	307	229	3	3	3	1	-1	0	1	0
+lortab	6	oral surgery	55	222	264	2	4	3	1	0	0	0	0
+amoxil	7	heart murmur/dental procedures	302	327	302	3	4	3	0	-1	0	0	0
+retin-a-micro	9	repair and prevent wrinkles	158	272	480	2	5	4	1	0	1	0	0
+prozac	7	depression	303	276	512	2	4	3	0	-1	0	0	0
+concerta	9	add	346	193	555	1	4	3	1	0	1	0	0
+lopressor	1	high blood pressure	89	124	167	5	3	1	0	-1	-1	0	0
+relpax	8	migraine	309	330	408	1	4	4	1	0	0	0	0
+zocor	3	high cholesterol	162	232	124	5	3	4	0	-1	1	0	0
+arimidex	9	post breast cancer	244	107	101	0	4	5	1	0	0	0	0
+cipro	9	urinary tract infection	120	116	191	2	5	5	1	0	1	0	0
+retin-a	7	fine lines around eyes and mouth. between the brow	169	124	399	3	2	4	1	0	1	0	0
+imuran	10	crohn's disease	174	171	69	2	5	4	1	0	0	0	0
+topamax	7	migraine	152	688	254	4	4	2	1	-1	0	1	0
+zyrtec	8	allergies	36	21	80	0	3	4	1	0	1	0	0
+renova	3	aging skin, wrinkles, sag	70	99	240	2	2	4	0	-1	-1	0	0
+lipitor	10	high cholesterol	209	168	1290	0	5	5	1	0	0	0	0
+ortho-novum	7	birth control	332	290	489	0	5	4	0	-1	-1	0	0
+lithium-carbonate	8	mania	48	34	75	1	4	3	1	-1	1	1	0
+fioricet	8	chronic tension headache	164	131	544	3	4	3	1	-1	0	1	0
+nolvadex	10	breast cancer	312	97	37	3	3	4	0	-1	0	0	0
+nuvaring	9	birth control	152	348	888	5	5	4	1	0	1	0	0
+restoril	5	insomnia	61	98	640	2	4	4	0	-1	-1	0	0
+lexapro	10	ocd	506	151	259	0	5	5	1	1	1	0	0
+depakene	6	tonic clonic seizures	159	235	282	2	3	3	0	0	0	0	0
+methotrexate	8	juvenile rheumatoid arthritis	329	107	115	2	4	4	1	0	1	0	0
+nexium	1	acic reflux	319	411	175	3	5	2	1	-1	1	1	0
+ceclor	1	upper respiratory infection on vacation	33	98	308	4	1	1	-1	-1	-1	0	0
+doxycycline	10	perioral dermatitis	179	72	504	1	5	4	1	0	1	0	0
+neurontin	2	post herpatic neuralga	31	213	286	7	3	1	0	-1	-1	0	0
+innofem	7	hot flashes, unable to sleep	327	337	503	0	3	5	1	0	1	0	0
+retin-a	7	fine lines	192	208	350	3	3	4	0	0	1	0	0
+wellbutrin-xl	9	depression, fatigue	542	110	124	1	4	4	1	0	0	0	0
+mobic	8	pain from pinched nerve	436	34	131	0	4	5	1	1	0	0	0
+vivelle-dot	7	hot flashes/ over all feel better	207	12	70	1	4	4	1	-1	0	1	0
+azasan	9	ulcerative colitis	179	4	144	0	5	5	1	0	0	0	0
+lipitor	9	high cholesteol	301	92	4	0	4	5	1	1	0	0	0
+prednisone	5	asthma	256	816	579	9	3	3	0	-1	0	0	0
+yasmin	10	birth control, acne control	137	38	176	0	5	5	1	1	0	0	0
+wellbutrin	7	depression	16	96	917	0	4	4	0	0	-1	0	0
+zoloft	9	pms	53	37	228	1	5	3	1	-1	-1	1	1
+lamotrigine	8	seizure-1st and only at age 41	58	425	73	3	5	4	1	0	-1	0	1
+prilosec	1	heartburn	21	282	409	1	4	1	1	-1	-1	1	1
+lyrica	3	fibromyalgia	74	296	51	6	2	3	-1	-1	0	0	0
+prevacid	10	gerd	121	35	104	0	5	5	1	1	0	0	0
+evista	2	osteoporosis/bone stength	107	250	172	3	1	2	-1	-1	-1	0	0
+lamictal	9	depresion anxiety obsessive behavior	84	4	214	0	5	5	1	0	1	0	0
+ortho-tri-cyclen	8	birth control	149	13	139	0	5	4	0	-1	0	0	0
+clobex	9	contact dermatitis	878	4	275	0	4	5	0	0	1	0	0
+claripel-cream	5	brown spots	134	116	39	3	3	4	-1	-1	0	0	0
+enbrel	10	rheumatiod arthritis	295	121	29	1	5	5	1	0	0	0	0
+delestrogen	10	total hysterectomy	41	78	787	0	3	5	1	1	0	0	0
+adipex-p	5	lose weight	107	142	58	5	4	1	1	-1	0	1	0
+spironolactone	3	pocs, elevated testosterone, hirsutism	50	56	171	4	1	2	-1	-1	-1	0	0
+adipex-p	6	weight loss	36	40	343	3	4	3	1	-1	1	1	0
+lumigan	9	glaucoma	218	151	156	1	4	4	0	0	0	0	0
+quibron-t	5	asthma	241	214	319	3	2	5	0	-1	-1	0	0
+lexapro	10	anxiety/depression	64	38	215	0	5	4	1	0	1	0	0
+corgard	8	mytral valve prolapse	274	303	169	2	5	3	1	-1	1	1	0
+zoloft	6	nerves, depression	219	20	414	0	3	5	1	0	0	0	0
+ortho-tri-cyclen-lo	7	pregnancy prevention	58	228	440	9	4	2	1	-1	-1	1	1
+lotrel	8	migraine headaches	320	183	70	1	5	4	1	0	0	0	0
+clarithromycin	10	lower respiratory tract infection	193	84	52	0	5	5	1	1	0	0	0
+ranitidine	8	acid reflux	173	4	425	0	4	5	1	1	-1	0	1
+prevacid	9	acid reflux	211	16	57	0	5	5	1	1	0	0	0
+vytorin	1	high cholesterol	449	429	878	2	1	5	0	-1	-1	0	0
+sotret	9	serious acne	419	310	383	4	5	4	1	0	1	0	0
+zovirax	5	cold sores/ herpes i	527	252	272	6	4	3	-1	-1	-1	0	0
+nuvaring	9	birth control	197	34	142	0	5	4	1	0	0	0	0
+accutane	10	acne	121	279	736	4	5	4	1	-1	1	1	0
+copaxone	8	multiple sclerosis	71	62	544	5	3	3	1	0	0	0	0
+provigil	7	add inattentive, delayed sleep phase syndrome	199	161	336	0	3	3	1	-1	0	1	0
+wellbutrin	8	bipolar disorder	157	156	124	2	4	3	1	0	0	0	0
+femara	7	breast cancer	329	237	135	5	5	3	1	-1	0	1	0
+valtrex	10	cold sores	337	34	184	0	5	5	1	1	1	0	0
+aldara	7	basal cell and squamous cancer	38	206	171	3	4	2	1	-1	0	1	0
+prednisolone	6	lupus-like systemic autoimmune condition	361	725	892	4	5	3	1	0	0	0	0
+erythromycin	5	antibiotic to treat oral infection	79	40	128	1	3	3	0	-1	-1	0	0
+oxycontin	7	pain control	322	296	377	1	4	4	1	-1	1	1	0
+meperidine	8	painkiller after surgery	33	23	558	1	4	4	0	-1	-1	0	0
+lexapro	8	panic attacks and depression	374	522	301	2	4	4	1	0	1	0	0
+ortho-tri-cyclen	10	heavy periods	80	124	230	0	5	5	1	1	1	0	0
+elavil	9	hiatus hernia, indigestion, acid reflux	377	41	21	2	5	4	0	0	0	0	0
+lyrica	7	pain	55	93	215	1	3	4	0	0	0	0	0
+effexor-xr	8	anxiety	256	131	184	1	4	3	1	-1	0	1	0
+wellbutrin-xl	1	lose weight	26	227	178	4	3	2	1	-1	-1	1	1
+paxil	7	depression	152	131	82	0	4	2	1	-1	0	1	0
+lipitor	1	cholesterol	29	320	215	0	5	2	-1	-1	-1	0	0
+naproxen	10	period cramps	46	22	525	0	5	5	1	1	1	0	0
+aricept	9	alzheimers	233	24	129	0	4	5	1	1	0	0	0
+lunesta	1	sleeplessness	19	274	240	0	4	2	0	-1	1	0	0
+wellbutrin-sr	1	depression	165	25	88	0	1	3	0	-1	0	0	0
+coumadin	9	dvt	154	282	570	0	5	4	1	0	-1	0	1
+topamax	4	migraines	139	327	209	2	4	2	0	-1	0	0	0
+tramadol	1	shoulder pain	14	19	365	0	2	2	1	-1	-1	1	1
+ambien	6	sleeplessness	78	274	207	3	3	3	0	-1	0	0	0
+zyrtec	10	eczyma	76	4	354	0	5	5	1	0	1	0	0
+effexor-xr	1	depression	4	51	288	3	1	2	0	-1	-1	0	0
+lamictal	9	mood swings	405	283	486	3	5	4	1	-1	0	1	0
+mobic	10	rotator cuff tear	254	398	184	0	5	5	1	-1	0	1	0
+imitrex	10	migraine	261	155	70	2	5	4	1	1	0	0	0
+tamiflu	9	flu	99	51	156	0	5	5	1	0	0	0	0
+mirapex	9	restless leg syndrome	427	312	763	1	5	4	1	1	1	0	0
+chantix	10	after 42 years, quit smoking	229	426	98	1	5	4	1	0	0	0	0
+doxycycline	8	acne	233	73	145	0	4	4	1	0	0	0	0
+depo-provera	1	birth control	13	1297	72	6	4	2	0	-1	0	0	0
+levoxyl	10	hypothyroid problem	19	4	426	0	5	5	1	0	-1	0	1
+zyrtec	8	allergies	278	115	127	2	4	4	1	0	0	0	0
+ambien	1	insomnia	14	40	372	1	3	2	0	-1	-1	0	0
+doxycycline	3	acne	53	411	522	2	2	2	1	-1	1	1	0
+protonix	8	acid reflux	43	119	21	0	5	5	1	0	0	0	0
+betaseron	8	multiple sclerosis	485	421	781	4	5	2	1	-1	0	1	0
+nortriptyline	3	panic attacks/feeling low	199	17	126	2	2	4	-1	0	0	0	0
+meridia	10	obesity	390	109	455	1	5	3	1	0	1	0	0
+tamiflu	10	swine flu	525	22	48	1	5	5	1	0	0	0	0
+premarin	8	vaginal dryness	105	152	206	2	4	5	1	0	0	0	0
+citalopram	1	suicidal feelings	431	544	423	5	1	2	-1	-1	-1	0	0
+allegra	9	allergies	45	31	58	2	5	3	1	-1	0	1	0
+doxycycline	3	sinus infection	100	262	187	3	3	3	0	-1	-1	0	0
+ambien	8	insomnia	32	167	137	0	4	4	1	-1	1	1	0
+klonopin	1	insommnia	98	155	249	0	3	1	-1	-1	-1	0	0
+lamictal	7	depression and anxiety	434	31	150	0	3	5	1	1	0	0	0
+synthroid	1	hypothyriod	124	50	260	0	1	5	-1	0	1	0	0
+prilosec	10	heart burn	138	53	112	0	4	5	1	1	0	0	0
+lexapro	7	depression	383	439	592	1	4	4	1	0	1	0	0
+strattera	10	adhd	206	147	50	1	5	4	1	-1	0	1	0
+coumadin	1	leg blood clot, dvt	84	516	501	4	4	1	0	-1	-1	0	0
+imitrex	10	migraines	514	217	455	1	5	4	1	0	1	0	0
+flonase	10	allergies	90	121	148	0	5	5	1	0	0	0	0
+concerta	9	adult add	131	140	98	1	5	4	1	0	0	0	0
+prozac	9	depression/stress	547	327	17	0	5	5	1	0	0	0	0
+meridia	8	overweight	168	161	182	1	4	5	0	0	0	0	0
+climara-pro	10	insomnia, night sweats, hot flashes	180	77	49	1	5	4	1	-1	0	1	0
+prozac	3	sleepiness	310	663	265	6	2	2	1	-1	1	1	0
+gonal-f-rff	9	increase follicle production prior to iui	40	89	160	1	4	4	0	0	1	0	0
+cipro	1	throat infection	486	343	101	4	4	3	1	-1	0	1	0
+crestor	10	very high cholesterol and family history of heart	317	260	744	0	5	5	0	1	1	0	0
+zegerid	1	gerd	4	713	130	21	1	1	0	-1	-1	0	0
+ambien-cr	1	insomnia	81	538	44	0	1	1	-1	-1	0	0	0
+lipitor	5	cholesterol	77	74	217	1	3	3	1	-1	-1	1	1
+metrogel	1	rosacea	430	501	707	0	2	5	1	0	0	0	0
+fosamax	1	beginning of osteoporosis of the hip	180	176	20	4	1	1	-1	-1	0	0	0
+fosamax	4	osteoporosis	147	24	435	1	2	4	0	0	1	0	0
+lamictal	8	mood stabilization	822	250	49	0	4	5	1	1	0	0	0
+atacand	9	high blood pressure	66	9	870	1	4	4	1	0	1	0	0
+vyvanse	9	adhd	204	292	278	3	5	3	0	-1	1	0	0
+enbrel	10	rheumatoid arthritis	176	88	49	1	5	5	1	0	0	0	0
+nitrofurantoin	5	chronic cystitis	290	241	573	9	3	3	-1	-1	-1	0	0
+amitiza	3	stomach/digestive disorder	189	26	398	2	2	4	0	-1	-1	0	0
+cialis	8	erectile dysfunction	71	219	137	3	4	4	1	-1	0	1	0
+motrin	10	headaches	258	49	122	0	5	5	1	1	0	0	0
+oxycontin	10	kidney stones	43	136	195	2	5	4	1	-1	0	1	0
+zoloft	9	depression	45	24	24	0	5	4	1	-1	0	1	0
+differin	7	acne	82	53	210	1	3	4	1	-1	1	1	0
+voltaren	10	bursitis and tennis elbow	399	148	209	2	5	4	1	0	0	0	0
+symbyax	2	depression	172	256	162	2	1	3	-1	-1	-1	0	0
+restasis	8	severe dry eyes	518	523	487	2	4	3	1	-1	0	1	0
+zmax	7	std	90	135	106	4	5	2	1	-1	1	1	0
+amoxil	3	bronchitus	48	415	16	4	4	2	1	-1	-1	1	1
+synthroid	4	hypothyroidism	256	287	270	2	2	3	-1	-1	-1	0	0
+cymbalta	7	fibromyalgia	58	101	195	4	5	3	1	-1	0	1	0
+arthrotec	7	arthritis	35	146	149	0	3	4	1	0	0	0	0
+aricept	7	head injury/concussion	268	247	1076	3	4	3	1	0	0	0	0
+ecotrin	8	skin	302	4	87	0	4	5	0	0	0	0	0
+flexeril	7	back pain	128	199	135	2	3	2	0	-1	-1	0	0
+propecia	1	hair loss	92	171	1327	3	1	2	0	-1	-1	0	0
+lexapro	9	depression	125	33	278	1	4	4	1	-1	0	1	0
+levetiracetam	3	right temporal lobe epilepsy	303	213	636	11	4	1	0	-1	-1	0	0
+synthroid	8	hypothyroid	156	234	119	2	4	4	1	-1	0	1	0
+pristiq	8	depression	40	17	248	0	4	4	1	-1	1	1	0
+sarafem	10	depression	119	36	175	0	5	5	1	0	0	0	0
+advair-diskus	9	asthmatic bronchitis	52	33	176	0	4	5	1	1	1	0	0
+zoloft	9	panic attacks	300	539	317	2	5	4	1	-1	-1	1	1
+xanax	10	anxiety attacks	161	225	173	2	5	5	1	0	0	0	0
+dilantin	9	seizures	295	9	59	1	5	3	1	-1	0	1	0
+zyrtec	8	allergy	232	77	44	0	4	5	1	0	0	0	0
+wellbutrin-xl	10	depression	249	198	924	2	5	4	1	0	1	0	0
+wellbutrin-xl	7	depression	269	158	165	2	3	4	1	0	0	0	0
+prilosec	9	barretts disease	153	917	266	3	5	4	1	-1	1	1	0
+synthroid	10	hypothroidism after radioactive iodine	526	427	471	0	5	5	0	-1	0	0	0
+humira	9	rheumatoid arthritis	129	104	128	2	4	5	1	0	0	0	0
+valtrex	8	chronic cold sores	400	23	100	0	4	5	1	1	0	0	0
+retin-a-micro	10	blackheads,large pores,sun damage	318	131	290	2	5	4	1	0	0	0	0
+diclofenac	7	back pain slipped disk	319	350	337	2	4	4	1	1	-1	0	1
+fioricet	5	migraines	97	344	162	3	4	3	1	-1	-1	1	1
+synthroid	10	hypothyroid	149	155	212	0	5	5	1	1	0	0	0
+prednisone	8	pneumonia	29	134	206	0	5	5	0	0	1	0	0
+diclofenac	9	arthritis	235	138	58	1	3	4	1	-1	0	1	0
+adderall	6	possible add	354	311	645	5	4	3	1	-1	-1	1	1
+lexapro	9	depression, ptsd	56	502	160	5	4	4	1	1	0	0	0
+adderall	8	adhd	73	123	381	3	4	4	1	-1	0	1	0
+keflex	1	bladder infections	42	458	221	3	4	1	1	-1	0	1	0
+seasonale	8	birth control	84	352	85	1	5	4	1	-1	0	1	0
+periogard	10	dental surgery	266	199	52	0	5	5	0	0	0	0	0
+atacand	9	hypertension (high blood pressure)	126	202	614	2	5	4	1	1	1	0	0
+methotrexate	6	ra	101	62	137	3	3	3	1	-1	0	1	0
+zantac	9	acid reflux	226	47	162	0	5	5	1	1	0	0	0
+lunesta	8	insomnia	151	590	29	1	4	4	1	-1	0	1	0
+amoxil	8	infected site of oreal surgery	113	14	500	0	4	5	1	1	1	0	0
+biaxin	7	severe sinus infection and double ear infections	77	73	172	2	4	3	0	-1	0	0	0
+adipex-p	10	weight loss	75	64	243	2	5	4	0	0	0	0	0
+androgel	10	male andropause	99	261	51	0	5	4	1	-1	1	1	0
+finacea	9	acne	225	155	319	0	4	5	1	1	0	0	0
+zocor	1	high chloresteral	39	17	59	0	2	1	0	-1	-1	0	0
+minocycline	1	acne	37	26	1685	2	4	1	1	-1	-1	1	1
+ultram	8	knee pain	56	30	296	1	4	4	1	0	1	0	0
+cytomel	10	hypothyroidism	152	40	281	0	5	5	1	1	1	0	0
+hyzaar	10	high blood pressure	22	38	27	2	5	4	1	0	0	0	0
+alendronate	6	osteopenia	712	169	54	0	3	4	0	-1	0	0	0
+adderall-xr	4	add	267	370	601	3	5	1	1	-1	-1	1	1
+levothroid	9	hypothyroidism	263	81	100	0	4	5	1	1	0	0	0
+humira	9	ra	269	26	28	0	4	5	1	1	0	0	0
+wellbutrin-xl	8	depression	390	683	1503	2	4	5	1	0	1	0	0
+celebrex	9	post shoulder surgery pain	17	27	466	0	5	5	1	1	1	0	0
+glucophage	8	pcos	116	34	309	2	4	3	1	-1	1	1	0
+chantix	7	nicotine addiction	337	639	177	7	5	3	1	1	1	0	0
+zyvox	9	mrsa	196	37	101	2	5	3	1	0	0	0	0
+micardis	4	high blood pressure	302	18	18	2	3	3	0	-1	0	0	0
+metformin	4	diabetes	191	31	149	2	2	3	0	0	0	0	0
+paxil	8	panic disorder	44	159	28	0	4	5	0	-1	0	0	0
+lexapro	7	anxiety	236	187	211	1	3	4	0	1	0	0	0
+renova	7	adult acne	178	122	58	2	3	5	1	0	0	0	0
+prozac	7	depression	222	194	483	3	4	4	1	0	1	0	0
+strattera	9	adhd	281	261	329	5	4	4	1	0	1	0	0
+naprosyn	6	rheumatoid arthritis	22	40	301	3	3	3	-1	-1	-1	0	0
+doxycycline	8	acne with cystic fibrosis genetic condition	522	321	380	2	5	2	1	0	0	0	0
+prochlorperazine	2	nausea	161	257	261	3	3	2	1	-1	-1	1	1
+lac-hydrin	5	extremely dry skin	556	348	346	0	3	5	0	1	0	0	0
+accutane	10	acne	224	20	65	2	5	4	1	-1	0	1	0
+proscar	8	hair loss	124	111	93	0	4	4	1	-1	0	1	0
+vytorin	1	high cholesterol	33	308	645	5	1	1	-1	-1	-1	0	0
+propecia	8	hairloss	272	336	113	7	5	3	1	-1	0	1	0
+allegra	6	allergies	43	30	227	1	4	4	0	-1	-1	0	0
+retin-a-micro	10	acne	562	525	113	0	5	4	1	1	0	0	0
+xyrem	10	insomnia	445	130	524	3	5	4	1	0	1	0	0
+vioxx	3	possible arthritis	136	244	171	3	1	3	0	-1	0	0	0
+paxil	7	anxiety	128	62	478	0	5	2	1	-1	-1	1	1
+tirosint	9	hypothyroidsm	244	91	46	2	5	4	1	0	0	0	0
+retin-a	7	sun damage	62	55	40	4	4	3	1	-1	0	1	0
+proscar	8	hair loss	246	119	227	1	5	5	1	0	0	0	0
+flonase	5	allergy	4	4	51	0	2	5	0	1	-1	0	0
+yasmin	4	birth control	21	50	156	2	4	3	1	-1	0	1	0
+zoloft	10	anxiety	556	626	608	4	5	4	1	-1	0	1	0
+synthroid	7	s/p thyroidectomy	176	197	273	2	4	3	0	-1	-1	0	0
+propecia	5	hair loss	56	232	272	2	3	3	1	-1	-1	1	1
+percocet	9	pancreatitis	209	87	40	2	5	4	1	-1	0	1	0
+latisse	10	eyelash loss	89	107	122	1	4	5	1	0	0	0	0
+adipex-p	10	weight loss	82	187	317	1	5	4	1	0	1	0	0
+norvasc	7	hypertension	167	69	297	2	3	3	0	-1	0	0	0
+zomig	10	migraines	212	172	600	1	5	4	1	1	1	0	0
+enbrel	9	psoriasis	362	123	107	1	5	4	1	0	0	0	0
+lexapro	8	depression	238	542	474	1	5	4	1	-1	0	1	0
+nexium	3	stomach ulcer	30	23	71	0	3	3	1	-1	-1	1	1
+nasonex	6	allergies	198	202	153	3	4	3	1	0	0	0	0
+methotrexate	7	rheumatoid arthritis	208	335	41	0	3	4	0	0	0	0	0
+finacea	8	rosacea	79	194	268	2	4	4	1	0	1	0	0
+effexor	8	depression	62	137	114	0	4	4	1	-1	0	1	0
+pristiq	2	stress-related anxiety	94	277	326	4	2	2	1	-1	-1	1	1
+innofem	10	hormone replacement	248	11	321	0	5	4	1	0	1	0	0
+penicillin-v	9	strep throat	105	123	90	2	5	4	1	-1	0	1	0
+adipex-p	8	weight loss	63	64	261	3	4	3	1	-1	0	1	0
+valium	10	anxiety	341	350	953	2	5	5	1	0	0	0	0
+ambien-cr	9	insomnia	177	181	51	1	5	4	1	1	0	0	0
+abilify	8	bipolar	149	219	329	2	5	3	0	0	0	0	0
+vasotec	7	high blood pressure	325	22	29	0	4	5	1	0	0	0	0
+vicodin	10	pain relief - toothache	274	303	680	1	5	4	1	1	-1	0	1
+zoloft	10	anxiety	259	19	279	1	5	2	0	0	1	0	0
+lamictal	7	bipolar ii	288	385	567	3	4	2	1	-1	1	1	0
+fosamax	5	osteroporosis	96	462	168	2	1	3	-1	-1	0	0	0
+alprazolam	10	anxiety	238	109	113	1	5	5	1	0	0	0	0
+morphine	1	for tramflap surgery,implant removal	4	188	73	2	3	1	0	-1	0	0	0
+zoloft	7	ibs, panic attacks, depression	374	360	235	1	4	4	1	-1	-1	1	1
+zithromax	8	sinusitis	84	6	90	1	5	4	1	-1	1	1	0
+dexedrine	8	adhd	264	212	160	3	4	3	1	-1	-1	1	1
+flexeril	6	upper back / left shoulder and neck pain	308	28	61	1	2	4	0	0	0	0	0
+lidocaine	10	nerve and muscle pain	660	37	493	0	5	5	1	1	1	0	0
+prednisone	9	polymyalgia	114	125	427	2	5	4	1	0	0	0	0
+depo-provera	10	birth control	516	497	216	0	5	5	1	1	0	0	0
+allegra	9	allergies	128	44	341	0	4	5	1	1	1	0	0
+triaz	9	acne	167	39	136	0	5	5	1	1	0	0	0
+zyrtec	6	year round allergies	100	624	95	8	5	3	0	-1	0	0	0
+xanax	1	anxiety attacks	110	54	643	0	4	5	0	0	-1	0	0
+fluvoxamine	10	obsessional thoughts ocd	366	94	8	2	5	4	1	0	1	0	0
+haldol	10	psychotic out nof control patient	421	263	345	1	5	5	1	0	-1	0	1
+propecia	1	male pattern bladness	170	119	38	6	1	1	-1	-1	-1	0	0
+prednisone	8	ulcerative colitis	434	59	279	3	5	3	0	-1	0	0	0
+effexor	4	anxiety	33	19	50	0	3	2	1	-1	0	1	0
+divigel	9	hrt	101	21	55	0	4	5	1	0	0	0	0
+oxycontin	8	chronic nerve pain from back surgery	215	210	183	3	5	3	0	-1	-1	0	0
+singulair	3	asthma	114	142	181	0	2	5	0	0	0	0	0
+lumigan	8	sparse thin eyelashes	162	198	359	2	4	5	1	-1	0	1	0
+temovate	7	dyshidrosis	842	842	842	3	3	5	-1	-1	-1	0	0
+avage	8	anti aging	227	212	271	0	5	3	1	0	1	0	0
+nortriptyline	10	joint/muscular issues - fibro	108	66	621	0	5	5	1	0	0	0	0
+tussionex	8	mycoplasma bronchitis	20	83	550	5	5	3	1	-1	1	1	0
+zoloft	7	anxiety / restlessness	76	4	39	0	3	5	1	0	0	0	0
+imitrex	8	migraine	59	37	482	2	4	4	1	0	1	0	0
+detrol-la	8	overactive bladder	309	438	301	2	5	4	1	-1	1	1	0
+premarin	10	symptoms of menopause	459	127	187	0	5	5	1	0	0	0	0
+celebrex	10	hip flexor & back pain	530	5	23	0	5	5	1	0	0	0	0
+panixine-disperdose	9	impetigo	247	272	237	0	4	5	1	1	1	0	0
+chantix	10	stop smoking	35	321	292	7	5	2	0	-1	1	0	0
+solodyn	6	folliculitis of scalp	273	338	137	3	3	3	1	-1	0	1	0
+prozac	7	depressio	20	17	22	1	4	4	1	-1	0	1	0
+neurontin	6	chronic pain (neck and migraines)	107	21	228	2	3	3	1	-1	-1	1	1
+effexor-xr	7	depression	27	25	18	0	3	4	1	0	0	0	0
+metrolotion	9	perioral dermamtitis	219	4	194	0	4	5	0	1	1	0	0
+emsam	9	"chronic ""atypical"" depression"	248	542	449	1	5	3	1	-1	1	1	0
+aralen	1	malaria	200	58	84	4	3	2	-1	-1	0	0	0
+flonase	10	chronic sinus infection (long term), post nasal dr	797	121	61	1	5	4	1	0	0	0	0
+azelex	9	acne	125	139	243	3	4	3	1	0	1	0	0
+nuvaring	10	contraceptive	79	146	428	0	5	5	1	1	1	0	0
+flonase	10	chronic sinus infections	238	33	36	0	5	5	1	1	0	0	0
+flagyl	3	bacterial vaginosis	36	114	205	5	4	2	1	-1	0	1	0
+lyrica	7	periferal neuropathy	307	102	378	3	4	4	0	-1	0	0	0
+zantac	7	acid reflux	201	2	349	0	3	5	0	0	0	0	0
+elavil	10	depression, tension headache	257	31	365	1	5	5	1	-1	1	1	0
+prozac	7	depression, a.d.d., mood instability	420	240	535	5	4	3	1	-1	0	1	0
+keflex	1	skin wound/infection	4	12	354	0	5	1	0	-1	-1	0	0
+imitrex	9	migraine	131	153	118	2	4	4	1	-1	0	1	0
+ativan	1	anxiety	527	16	11	0	1	5	-1	0	0	0	0
+erythromycin	6	sinus infection	73	88	216	2	3	3	1	-1	0	1	0
+neurontin	10	trigeminal neuralgia plus spinal stenosis etc	215	54	65	3	5	3	0	-1	0	0	0
+lorazepam	3	anxiety	78	660	93	7	4	2	1	-1	0	1	0
+accutane	10	moderately severe acne	59	149	1269	7	5	2	1	-1	1	1	0
+ortho-tri-cyclen	3	acne	142	238	122	2	1	3	-1	-1	0	0	0
+zithromax	9	bronchitis	123	237	84	3	4	5	1	-1	0	1	0
+topamax	7	bipolar ii	143	84	482	4	4	3	1	-1	1	1	0
+ultracet	1	tooth infection	41	1586	63	7	1	1	-1	-1	0	0	0
+vivelle-dot	10	hysterectomy/cessation of menses	136	245	38	0	5	5	1	0	0	0	0
+septra	4	urinary tract infection	43	24	151	1	4	2	1	-1	-1	1	1
+seasonale	8	irregular cycles	74	927	114	5	5	5	1	-1	0	1	0
+biaxin	10	sinus infection, bronchitis	181	100	116	1	5	4	1	0	1	0	0
+crestor	9	high cholestrol	137	148	48	1	5	5	1	0	0	0	0
+flonase	10	eustachian tube pain	235	202	16	1	5	4	1	-1	0	1	0
+boniva	3	preventing osteoporosis	32	349	29	2	4	2	0	-1	0	0	0
+lorazepam	10	alcohol abuse	370	38	146	1	4	4	1	-1	0	1	0
+prozac	6	depression	159	127	54	2	3	3	1	-1	1	1	0
+accutane	9	acne	490	77	233	2	5	4	1	0	0	0	0
+neoprofen	10	earache	333	4	17	0	5	5	1	0	0	0	0
+lexapro	1	anxiety	220	1744	451	7	2	2	1	-1	1	1	0
+premarin	10	hormone replacement therapy	622	87	78	1	5	4	1	0	1	0	0
+zegerid	10	gerd	146	125	370	0	5	5	1	1	0	0	0
+prednisone	7	sudden sensorineural hearing loss	113	98	113	7	5	3	1	-1	1	1	0
+diovan	3	high bp	173	127	230	1	3	3	0	-1	0	0	0
+minocycline	4	acne	76	76	203	3	1	4	-1	0	-1	0	0
+lamictal	9	depression	214	105	626	1	5	4	1	-1	1	1	0
+ecotrin	8	heart problem	331	69	85	2	5	5	1	0	0	0	0
+topamax	10	migraines	331	161	675	5	5	4	1	-1	1	1	0
+adipex-p	4	overweight	16	79	583	5	5	2	0	-1	-1	0	0
+adipex-p	6	weight loss	17	44	254	3	2	2	0	-1	1	0	0
+triamcinolone	9	eczema	146	44	151	0	5	5	1	1	0	0	0
+chantix	10	smoking cessation	23	75	984	6	5	3	1	-1	1	1	0
+lamictal	8	epilepsy	34	105	685	4	5	3	1	-1	0	1	0
+prozac	8	depression	276	229	150	3	4	3	1	-1	0	1	0
+effexor-xr	8	anxiety, mild depression	1248	81	359	3	4	4	0	0	1	0	0
+bystolic	10	heart palpitations	1202	469	266	2	5	4	1	0	1	0	0
+provigil	9	narcolepsy	254	149	148	0	4	5	1	0	0	0	0
+mirtazapine	9	anxiety and depression	242	219	47	4	4	4	1	0	0	0	0
+sanctura-xr	10	overactive bladder	520	106	79	1	4	4	1	0	0	0	0
+prevacid	8	gerd	94	48	108	0	4	5	1	1	1	0	0
+singulair	7	asthma	335	4	26	0	4	5	1	1	0	0	0
+ecotrin	7	headache	18	56	119	3	4	3	0	-1	-1	0	0
+lexapro	7	anxiety, depresion	302	469	36	4	4	3	1	-1	0	1	0
+tetracycline	5	skin acne	201	94	205	2	3	4	-1	-1	0	0	0
+retin-a	8	cystic acne	218	107	50	3	4	4	0	-1	0	0	0
+reglan	1	ulcers that caused throwing up	127	17	510	0	1	5	-1	0	1	0	0
+zantac	1	reflux, gastritis	4	57	372	4	1	2	0	-1	-1	0	0
+prilosec	10	gerd - gastroesophageal reflux disease	251	24	1024	0	5	5	1	0	1	0	0
+lyrica	9	neuropathy / anklosing spondylytis	843	756	515	0	5	3	1	-1	0	1	0
+ritalin	8	narcolepsy	164	366	270	2	5	3	1	-1	0	1	0
+accutane	9	acne	45	403	39	2	5	3	1	1	0	0	0
+ambien-cr	4	insomnia	301	199	72	0	2	4	-1	1	0	0	0
+lupron	9	uterine fibroids/heavy bleeding	280	46	85	3	5	3	-1	-1	0	0	0
+methadone	10	opiate dependence	646	970	1191	4	5	3	1	1	1	0	0
+paxil	9	depression	205	40	1318	2	4	4	1	0	1	0	0
+amphetamine	9	add	323	56	103	1	4	4	1	0	1	0	0
+relafen	9	oral infection and swelling	223	97	248	0	4	5	0	1	0	0	0
+lodine	1	pain	32	39	273	3	2	2	0	-1	0	0	0
+nortriptyline	7	migraines	121	327	103	6	5	3	1	-1	-1	1	1
+paxil	6	anxiety,depression	149	115	148	6	3	3	1	-1	-1	1	1
+tramadol	10	nerve painn	153	165	89	2	5	4	1	0	1	0	0
+topamax	7	migraine	344	276	326	3	4	3	1	-1	0	1	0
+allegra-d	10	allergies	61	221	270	2	5	4	1	0	0	0	0
+parlodel	7	psoriatic arthritis	519	608	498	1	3	3	0	-1	0	0	0
+prempro	7	menopause	152	16	471	1	3	3	1	-1	-1	1	1
+lipitor	3	high cholesterol	92	354	251	3	3	3	0	-1	-1	0	0
+clindamycin	3	dental surgery	317	131	21	2	4	2	1	-1	0	1	0
+percocet	1	foot surgery	216	60	537	3	4	2	0	-1	-1	0	0
+ativan	9	anxiety	65	313	23	2	5	3	1	-1	0	1	0
+accutane	9	cystic acne	340	300	433	2	5	4	1	0	1	0	0
+wellbutrin	10	depression	244	4	235	0	5	5	1	0	1	0	0
+nortriptyline	8	back pain; restlessness	679	62	63	1	4	4	0	0	0	0	0
+nexium	6	gastritis, nausea, fullness	72	24	352	0	3	5	1	0	0	0	0
+clonazepam	8	insomnia and anxiety	357	268	421	3	3	5	0	-1	0	0	0
+estrace	10	vaginal dryness	335	4	42	0	5	5	1	0	0	0	0
+metrogel	1	redness from rosacea flushing	191	211	391	2	1	1	-1	-1	-1	0	0
+effexor	7	menopause symptoms	88	531	113	3	4	4	0	-1	-1	0	0
+nystatin	4	candida rashes	242	5	93	0	2	5	-1	0	-1	0	0
+lunesta	7	insomnia	68	82	465	1	5	3	1	-1	0	1	0
+naproxen	1	joint pain	102	220	150	2	2	1	-1	-1	-1	0	0
+minocin	8	cystic acne	116	618	503	2	5	3	1	-1	-1	1	1
+depakote	10	bi-polar disorder	41	263	389	3	5	4	0	-1	1	0	0
+prozac	10	anxiety	463	26	26	1	5	4	1	0	0	0	0
+lexapro	8	stressfull live change	36	28	40	0	5	3	0	-1	0	0	0
+enbrel	1	ra	267	512	70	1	4	1	-1	-1	-1	0	0
+celebrex	1	mild bursitis in left hip.	16	40	326	2	2	4	0	0	-1	0	0
+bactroban	6	amputee, constant sores on stump	40	31	329	0	2	1	0	-1	1	0	0
+catapres	7	sleep disruption due to hotflashes at night	453	265	285	0	3	5	1	0	0	0	0
+flonase	10	nasal allergies	264	226	181	0	5	5	1	1	1	0	0
+tramadol	4	rib pain and muscle inflammation	265	803	127	6	3	2	1	-1	-1	1	1
+lumigan	10	glaucoma	28	4	272	0	5	5	0	1	-1	0	0
+dilaudid	8	broken ribs	35	57	702	3	5	3	1	-1	-1	1	1
+retin-a-micro	10	acne	257	37	282	2	5	4	1	-1	0	1	0
+dilaudid	2	pain after foot surgery	123	574	368	2	5	3	1	-1	1	1	0
+zoloft	10	depression	682	4	71	0	5	5	1	0	0	0	0
+diazepam	3	to relax muscles	201	173	240	1	3	2	1	-1	0	1	0
+detrol	2	urgency to urinate	180	148	152	2	2	4	0	0	0	0	0
+cipro	1	uti	48	81	537	6	4	1	1	-1	-1	1	1
+tegretol	1	neuropathic pain	74	373	61	2	1	2	-1	-1	0	0	0
+allegra	9	seasonal allergies	126	63	188	0	4	5	1	1	0	0	0
+mobic	8	plantar faciatis	30	48	449	3	2	2	1	-1	-1	1	1
+compazine	1	headache	30	304	4	0	2	1	1	-1	0	1	0
+lunesta	5	insomnia	21	333	241	0	3	2	1	-1	-1	1	1
+tetracycline	10	acne	277	4	226	0	5	5	1	0	0	0	0
+methotrexate	10	rheumatoid arthritis	175	110	60	0	5	5	1	1	0	0	0
+ativan	1	anxiety from a reaction	507	25	11	0	3	1	-1	0	0	0	0
+hyzaar	4	high blood pressure	56	299	80	6	4	3	1	-1	0	1	0
+levoxyl	4	hypothyroidism	175	139	611	3	2	2	0	-1	0	0	0
+seasonique	10	birth control	21	96	263	1	5	4	1	0	1	0	0
+zyrtec	7	chronic rhinitis and allergies	75	221	446	1	3	4	1	-1	1	1	0
+prempro	1	severe hot flashes and night sweats	655	17	46	0	1	1	-1	0	0	0	0
+avita	8	acne	107	77	172	4	4	4	1	0	0	0	0
+cymbalta	8	major depression	950	243	40	3	4	4	1	-1	0	1	0
+augmentin	10	ear infection	22	16	18	0	5	5	1	1	0	0	0
+oxycodone	7	post-surgical pain	222	79	98	1	5	3	1	-1	0	1	0
+ortho-novum	7	birth control	351	496	299	0	5	4	0	-1	0	0	0
+nizoral	8	hair loss	153	134	80	0	4	5	1	0	0	0	0
+mobic	9	cut on knee from fall,waited too long to get stmus	234	4	430	0	5	5	1	1	-1	0	1
+flagyl	1	diareaha	113	549	196	6	2	1	-1	-1	-1	0	0
+adipex-p	5	weight loss	220	57	707	0	2	5	0	1	-1	0	0
+xanax	10	anxiety	224	142	603	0	5	5	1	0	1	0	0
+viagra	10	erectile dysfunction	187	135	68	2	5	3	1	-1	0	1	0
+zoloft	7	anxiety	158	212	75	4	3	4	1	-1	0	1	0
+aldara	7	superfacial basal cell carcinoma	65	45	977	1	5	3	0	-1	-1	0	0
+imitrex	10	migraine	280	32	15	0	5	5	1	1	0	0	0
+flonase	9	sinus congestion / allergies	60	235	243	2	5	4	1	0	1	0	0
+doxycycline	7	perioral dermatitis	382	15	149	0	4	5	0	1	0	0	0
+nardil	9	depression (atypical)	501	512	756	4	5	3	1	0	1	0	0
+cymbalta	8	anxiety	218	117	25	0	4	5	1	0	0	0	0
+zoloft	7	traumatic brain injury	176	131	916	1	4	4	0	0	0	0	0
+atripla	10	hiv	41	52	85	3	5	3	1	-1	0	1	0
+duac	10	acne	30	42	263	2	5	4	1	0	0	0	0
+lamotrigine	1	migraines	78	1381	256	9	1	2	-1	-1	-1	0	0
+macrobid	4	uti	183	69	30	0	1	5	0	1	0	0	0
+prozac	5	mild depression and anxiety	483	840	615	4	4	3	0	-1	0	0	0
+lamictal	10	reverse the insomnia medication	334	252	337	5	5	5	0	-1	0	0	0
+restasis	1	dry eye	80	80	438	3	1	3	-1	0	-1	0	0
+enbrel	9	rheumatoid arthritis	164	40	262	0	5	5	1	1	1	0	0
+tirosint	8	hypothyriod	394	30	57	0	4	4	1	0	0	0	0
+differin	2	acne	600	322	271	1	1	4	-1	-1	-1	0	0
+pristiq	8	depression	40	17	248	0	4	4	1	-1	1	1	0
+lunesta	1	trouble sleeping	72	127	120	2	4	2	0	-1	-1	0	0
+neoprofen	10	headaches, menstrual aches/cramps, fever	311	103	91	0	5	5	1	1	1	0	0
+citalopram	1	anxiety/depreesion	7	213	94	2	1	3	-1	-1	0	0	0
+allegra	6	sinusitis	204	236	257	3	3	4	1	-1	0	1	0
+xenical	4	obesity	143	107	70	1	1	4	-1	0	0	0	0
+zegerid	10	gastritis	294	63	294	0	5	5	1	1	1	0	0
+imitrex	9	migraines	33	8	281	1	4	4	1	-1	0	1	0
+doxycycline	9	acne	58	68	306	1	5	4	1	0	1	0	0
+keflex	2		99	170	194	0	1	5	-1	-1	-1	0	0
+arava	8	arthritis	60	119	118	2	5	4	1	-1	1	1	0
+nexium	8	heartburn/gerd	41	10	380	0	4	5	1	1	0	0	0
+keppra	1	grand mal seizures	19	204	534	0	5	1	1	-1	0	1	0
+xyrem	8	narcolepsy/cataplexy	416	209	260	1	5	3	1	-1	0	1	0
+tramadol	6	acl reconstruction	86	435	322	4	3	3	1	-1	0	1	0
+desyrel	9	fibromyalgia	26	135	551	1	5	4	1	-1	1	1	0
+neurontin	1	migraines	204	1120	989	1	4	2	1	-1	-1	1	1
+detrol-la	8	bladder pressure	296	337	560	4	3	3	1	-1	0	1	0
+wellbutrin	10	smoking cessation	682	447	193	3	5	4	1	0	0	0	0
+inderal	9	situational anxiety	316	4	86	0	5	5	1	0	0	0	0
+prednisone	10	inflammation of throat during bacteria bronchitis	419	4	65	0	5	5	1	0	0	0	0
+xanax	9	anxiety	136	105	39	1	5	4	1	0	0	0	0
+accutane	4	acne	183	45	177	3	3	3	0	-1	0	0	0
+provera	8	menopause symptoms such as hot flashes,sleeplessne	188	371	455	0	5	5	1	1	1	0	0
+azor	8	anxiety attacks	452	136	444	2	4	4	1	-1	1	1	0
+xanax	8	anxiety/depression	2288	27	356	2	4	4	0	-1	-1	0	0
+retin-a-micro	7	acne cysts	167	122	88	3	4	4	1	-1	0	1	0
+adipex-p	7	over weight	214	257	297	1	3	4	0	0	1	0	0
+triaz	7	acne	99	141	130	2	4	3	1	0	0	0	0
+vicodin	10	pain after surgery	76	27	239	0	5	5	1	1	1	0	0
+strattera	5	adult adhd	377	252	498	8	4	2	1	-1	-1	1	1
+methadone	10	opiate addiction	189	5	170	0	5	5	1	1	0	0	0
+voltaren	5	eryhema nodosum	274	253	287	0	3	5	0	0	0	0	0
+lexapro	1	depression	50	85	782	0	1	2	0	-1	-1	0	0
+tapazole	7	hyperthyroidism	62	4	340	0	4	5	1	0	1	0	0
+solodyn	2	acne	221	567	85	5	5	1	0	-1	-1	0	0
+synthroid	7	weight gain	333	349	42	0	4	5	0	0	0	0	0
+zyrtec	9	allergies	141	5	612	0	4	4	1	0	1	0	0
+aricept	1	alzheimer's/dementia	8	561	41	0	1	1	0	-1	0	0	0
+differin	8	acne	71	97	194	1	5	3	1	0	0	0	0
+lexapro	10	depression	185	4	306	0	4	5	1	0	0	0	0
+topamax	5	sedative/hypnotic - to induce sleep	486	204	671	2	3	3	1	-1	0	1	0
+zofran	1	cyclic vomiting syndrome	122	202	181	0	1	2	-1	-1	-1	0	0
+tramadol	3	severe pain in right hip from suspected tear in ca	106	151	145	5	3	2	-1	-1	-1	0	0
+wellbutrin-xl	10	anxiety/depression	467	4	99	0	5	5	1	0	0	0	0
+concerta	6	adhd	170	116	248	1	5	4	1	0	1	0	0
+keflex	10	post surgery antibiotic	136	115	89	0	4	5	1	1	1	0	0
+detrol-la	8	overactive bladder	44	79	176	1	3	4	1	0	0	0	0
+claritin	8	allergies	51	4	321	0	3	5	1	0	1	0	0
+levaquin	10	sinus infection	217	151	320	1	5	4	1	0	0	0	0
+levoxyl	1	hypothyroid	137	24	483	0	5	5	1	0	1	0	0
+cymbalta	5	depression anxiety	92	109	625	2	2	3	1	-1	-1	1	1
+zoloft	9	depression	125	73	175	1	5	4	1	0	0	0	0
+fiorinal	7	headaches	477	388	475	2	5	4	1	-1	-1	1	1
+lexapro	3	depression	316	365	435	1	4	2	1	-1	-1	1	1
+flonase	9	sinus allergies/infection	27	4	96	0	5	5	0	0	0	0	0
+alprazolam	8	psychosomatic disorder	294	5	108	0	5	4	1	0	0	0	0
+cyproheptadine	9	allergy to trauma to the face.	320	319	436	2	5	5	1	0	1	0	0
+lipitor	10	high colesterol level	80	149	171	0	4	5	0	1	0	0	0
+cymbalta	7	depression	234	212	127	2	4	3	1	0	1	0	0
+celexa	8	depression	150	89	191	0	5	4	1	0	0	0	0
+accutane	8	acne	70	86	60	1	5	3	1	0	0	0	0
+mobic	2	jaw/tooth pain	337	172	481	1	3	4	-1	-1	-1	0	0
+flomax	10	bph	142	146	325	1	5	4	1	0	1	0	0
+nasonex	6	sinus polyps	153	157	58	2	3	5	0	0	0	0	0
+clonazepam	10	anxiety	129	62	106	2	5	4	0	-1	-1	0	0
+ritalin	10	fibromyalgia	261	20	320	0	5	5	1	1	1	0	0
+synthroid	1	under active thyroid	137	193	444	7	1	1	0	-1	0	0	0
+imodium	9	diarrhoea/ibs	166	31	249	0	4	5	1	1	0	0	0
+accutane	8	acne	136	500	306	9	5	2	1	-1	1	1	0
+oracea	10	perioral dermatitis	51	203	271	0	5	5	1	1	1	0	0
+estrostep-fe	10	contraceptive	204	54	65	0	5	5	1	1	0	0	0
+copaxone	9	relapsing/remitting multiple sclerosis	79	835	261	9	4	4	1	-1	0	1	0
+synthroid	10	hashimotos disease	233	176	307	0	5	5	1	0	0	0	0
+prilosec	8	nausea after eating	138	239	403	0	5	5	1	0	1	0	0
+chantix	10	stop smoking	69	65	219	1	5	4	1	-1	1	1	0
+claritin	7	allergies	480	421	335	0	4	5	1	1	1	0	0
+lyrica	8	fibromyalgia and myofacial pain	321	209	306	4	5	4	1	1	0	0	0
+flomax	10	frequent urination	304	49	212	0	5	5	1	0	1	0	0
+lexapro	7	anxiety	355	363	751	5	4	3	1	-1	-1	1	1
+tamiflu	10	flu symptoms	55	54	298	0	5	5	1	0	-1	0	1
+zocor	1	high colesterol	130	179	152	5	1	1	0	-1	0	0	0
+doxycycline	7	clamydia	197	249	285	2	5	4	0	0	0	0	0
+synthroid	8	hypothyroid deficiency	104	40	299	1	5	4	1	0	1	0	0
+cymbalta	9	depression	157	98	90	2	5	4	1	-1	0	1	0
+prinivil	8	high blood pressure	54	33	248	1	4	4	1	0	1	0	0
+risperdal	4	bipolar disorder	104	206	263	1	3	3	1	-1	-1	1	1
+lunesta	1	severe insomnia	30	100	360	0	1	5	-1	0	-1	0	0
+zocor	1	high cholesterol	25	9	513	1	2	3	0	-1	-1	0	0
+motrin	6	menstrual cramps/heavey bleeding	195	48	103	2	3	4	1	-1	0	1	0
+flexeril	9	muscle spasm	352	368	631	2	4	5	1	0	1	0	0
+xanax	6	anxiety	237	305	130	3	5	2	1	-1	-1	1	1
+doxycycline	10	severe peridontal disease	392	5	110	0	5	5	1	0	0	0	0
+armour-thyroid	10	hypothyroidism	98	4	32	0	5	5	1	0	0	0	0
+pamelor	7	depression	359	581	294	3	4	2	1	-1	1	1	0
+wellbutrin-xl	9	depression/dysthymia	326	102	95	2	4	4	1	0	0	0	0
+seasonique	2	heavy periods/cramping	19	71	1243	4	5	2	0	-1	-1	0	0
+benadryl	7	peanut allergy	133	186	102	2	3	3	1	-1	0	1	0
+celebrex	2	bursitis	372	428	418	5	3	2	-1	-1	-1	0	0
+seroquel	1	bipolar	25	523	93	6	2	2	1	-1	0	1	0
+crestor	1	familial hypercholesterolaemia	318	341	704	5	4	2	-1	-1	1	0	0
+ambien	9	insomnia	124	170	488	0	4	2	1	-1	0	1	0
+lortab	8	severe low back pain that went down right leg.	612	160	676	2	5	4	1	1	1	0	0
+acyclovir	7	hsv 2	257	272	268	1	4	3	0	-1	0	0	0
+yasmin	1	birth control	249	105	47	3	5	1	-1	-1	0	0	0
+valtrex	10	cold sores	279	182	68	1	5	4	1	0	0	0	0
+lipitor	5	cholesterol	77	74	217	1	3	3	0	-1	-1	0	0
+soltamox	10	atypical hyperplasia in breast and hypothyrodism	243	27	228	0	5	5	1	1	0	0	0
+tri-luma	3	melasma	200	112	841	1	1	4	0	-1	-1	0	0
+nexium	10	gerd	239	126	312	0	5	5	-1	0	0	0	0
+voltaren	9	sore lower back	213	152	122	1	5	4	1	0	0	0	0
+valium	10	anxiety/depression	50	145	477	3	5	5	1	-1	1	1	0
+xenical	8	over weight	89	62	217	1	3	3	1	-1	1	1	0
+avapro	10	high blood pressure after prewgnancy	120	26	236	0	5	5	1	1	1	0	0
+emsam	9	major chronic depressive disorder	485	245	375	1	5	3	1	0	1	0	0
+keflex	10	post operative antibiotic	94	354	669	3	5	4	1	0	0	0	0
+nasonex	9	allergic rhinitis	299	15	31	0	5	4	1	-1	0	1	0
+valium	9	sciatica and low back pain	470	142	190	2	5	4	0	0	1	0	0
+cipro	10	cellulitis	103	147	153	5	5	5	1	0	0	0	0
+efudex	10	skin cancers	60	127	285	1	5	5	1	0	1	0	0
+celexa	5	depression	491	65	577	0	3	2	1	-1	-1	1	1
+sulfasalazine	1	crohn's disease	22	343	695	5	1	3	0	-1	-1	0	0
+lumigan	8	glacoma	146	62	800	0	4	4	0	0	1	0	0
+maxalt	8	migraine	227	79	119	2	4	4	1	-1	0	1	0
+restasis	6	sjogren's syndrome	273	51	123	0	3	5	1	1	0	0	0
+chantix	8	stop smoking	222	18	344	0	5	4	1	-1	1	1	0
+tazorac	6	adult acne/wrinkles	58	217	213	4	3	3	1	-1	-1	1	1
+nizoral-shampoo	9	dandruff	61	4	215	0	5	5	1	1	0	0	0
+retin-a	6	wrinkles	280	89	137	3	2	4	-1	-1	0	0	0
+xanax	8	anxiety	20	4	307	0	4	5	1	1	1	0	0
+synthroid	10	hypothyroidism	257	37	214	0	5	5	1	1	0	0	0
+propecia	8	hair loss	260	94	67	1	4	5	1	0	0	0	0
+fentanyl	8	chronic pain due to neck injury and surgeries	49	104	335	5	3	4	1	-1	0	1	0
+prinivil	1	high blood pressure	17	203	92	7	3	1	1	-1	-1	1	1
+lamictal	1	bipolar ii	120	519	52	0	3	1	1	-1	0	1	0
+xyrem	2	unrestful sleep, narcolepsy?	90	78	583	3	1	4	0	-1	-1	0	0
+dispermox	9	fever and tonsilitis	266	318	353	0	4	5	1	0	0	0	0
+chantix	10	to help quit smoking cigarettes	406	180	845	0	4	4	1	1	1	0	0
+tylenol	10	headache	241	76	72	0	5	5	1	1	1	0	0
+lantus	9	insulin dependent diabetes mellitus	287	312	404	2	5	4	1	0	-1	0	1
+coreg	10	cardiomyopathy	176	188	144	0	5	5	1	0	0	0	0
+metoprolol	10	tachycardia	75	263	53	2	5	4	1	1	0	0	0
+lamisil	5	toenail fungus	11	26	765	1	4	2	0	-1	-1	0	0
+zoloft	10	depression/anxiety	194	207	185	0	5	5	1	1	0	0	0
+humira	10	rheumatoid arthritis	56	52	82	1	5	5	1	0	0	0	0
+protonix	8	acid reflux	43	116	21	0	5	5	1	0	0	0	0
+paxil-cr	5	anxiety/panic attacks	57	288	240	5	3	2	1	-1	-1	1	1
+buspar	9	anxiety	119	71	278	1	4	5	1	-1	1	1	0
+minocycline	9	acne	114	94	177	3	4	4	0	-1	0	0	0
+topamax	5	seizure/migraine	339	545	241	2	4	2	1	-1	-1	1	1
+paxil	7	depression	344	49	59	0	4	5	1	1	1	0	0
+prempro	10	crashing fatigue, hot flashes, mood swings	408	36	43	0	5	5	1	1	0	0	0
+spironolactone	8	acne	22	43	653	3	5	3	1	0	0	0	0
+claritin	5	alergy	354	369	449	5	3	4	0	-1	0	0	0
+doryx	4	acne	113	4	292	0	2	5	0	1	-1	0	0
+doxycycline	5	acne	64	36	88	2	4	4	1	-1	-1	1	1
+norvasc	10	blood pressure	131	170	155	0	5	5	1	0	0	0	0
+humira	10	rheumatoi arthritis	39	115	351	0	5	4	1	-1	1	1	0
+coumadin	5	blood clots	56	180	238	0	3	4	0	-1	-1	0	0
+metformin-extended-release	10	diabetes	127	259	102	0	5	5	1	0	0	0	0
+methadone	8	opiate addiction	205	57	460	1	5	3	1	-1	-1	1	1
+effexor-xr	8	depression	70	83	149	3	5	4	1	0	0	0	0
+zomig	1	migraine	69	207	213	1	1	1	-1	-1	-1	0	0
+retin-a-micro	3	cystic acne	213	267	81	3	4	2	1	-1	0	1	0
+synthroid	10	hypothyroidism	177	62	452	0	4	5	1	0	0	0	0
+renova	7	melasma	165	182	288	3	4	2	1	-1	0	1	0
+desyrel	1	insomnia	69	473	1291	3	5	2	1	-1	-1	1	1
+amoxil	10	ear infection	274	47	105	0	5	5	0	1	1	0	0
+tylenol	8	headache	188	81	82	1	4	4	1	0	0	0	0
+fluvoxamine	10	ocd, bipolor disease	109	17	120	1	5	5	1	0	1	0	0
+aricept	2	alzheimer's	185	186	336	3	2	2	0	-1	-1	0	0
+lorazepam	4	anxiety	312	324	337	3	2	3	-1	-1	-1	0	0
+tramadol	1	osteochondral injury of the talus, left ankle	340	976	612	4	1	1	-1	-1	-1	0	0
+dysport	3	brow wrinkles	222	331	286	3	2	3	0	-1	-1	0	0
+albuterol	9	bronkitis	210	191	177	3	4	4	1	0	-1	0	1
+norvasc	1	high blood pressure	32	262	181	3	3	1	-1	-1	-1	0	0
+methotrexate	10	rheumatoid arthritis	315	23	340	0	4	5	1	0	1	0	0
+augmentin	8	phneumonia	149	16	168	0	5	5	1	1	1	0	0
+imitrex	1	migraine	4	1026	45	7	1	1	0	-1	0	0	0
+retin-a	10	adult acne	286	89	146	2	5	4	1	0	1	0	0
+prevacid	10	stomach ulcers	165	23	924	0	5	5	1	1	1	0	0
+ambien-cr	5	insomnia	43	204	22	0	4	2	0	-1	0	0	0
+ambien	8	insomnia	87	44	225	0	5	4	1	-1	0	1	0
+paxil	8	anxiety	152	167	82	3	4	4	1	-1	0	1	0
+flonase	7	nasal polyps	166	240	202	2	4	3	1	-1	1	1	0
+avita	6	aging skin	56	77	313	3	3	4	1	-1	0	1	0
+zoloft	10	anxeity	323	368	457	0	5	4	1	0	1	0	0
+lunesta	7	insomnia/difficulty sleeping	386	222	345	0	4	4	1	0	1	0	0
+estrace	9	menapause	43	4	20	0	4	5	1	0	0	0	0
+augmentin	7	sinusitis,quinsy	199	251	175	3	5	2	1	-1	0	1	0
+acyclovir	10	cold sore below lip	688	64	295	1	5	4	1	0	1	0	0
+prevacid	9	indigestion	33	12	95	0	4	5	0	0	0	0	0
+cipro	9	kidney infection	139	241	255	2	5	4	1	0	1	0	0
+neurontin	1	chronic pain, fibromyalgia	23	246	53	0	1	1	0	-1	0	0	0
+ziac	8	high blood pressure	299	21	54	0	4	5	1	0	0	0	0
+vyvanse	8	adhd	604	235	194	1	5	4	1	0	0	0	0
+nuvigil	6	shift work sleep disorder	125	454	33	1	5	2	1	-1	-1	1	1
+diflucan	8	yeast infection	210	158	198	2	5	4	1	0	0	0	0
+zoloft	10	anxiety	373	73	17	0	5	5	1	1	0	0	0
+nuvaring	1	heavy period	19	86	40	1	1	2	1	-1	0	1	0
+mobic	3	neck pain from car accident whiplash	186	252	170	1	1	3	0	-1	0	0	0
+methotrexate	9	rheumatoid arthritis	140	14	474	1	5	4	1	0	1	0	0
+elavil	1	fibromyalgia	25	54	484	2	3	2	1	-1	-1	1	1
+lithium-carbonate	8	manic depression	106	195	162	0	5	4	1	0	0	0	0
+seasonique	4	migraine + birth control	503	542	41	3	5	3	-1	-1	0	0	0
+vicoprofen	7	oral infection	305	315	700	1	4	4	0	0	1	0	0
+zyban	9	smoking	68	148	350	2	4	4	1	0	1	0	0
+provigil	10	fatigue from rheumatoid arthiritis	68	56	128	0	4	5	1	0	1	0	0
+lortab	8	oral surgery	617	358	393	2	5	3	1	-1	1	1	0
+aricept	7	dementia (altzheimer's diesease)	278	97	271	0	4	5	1	0	0	0	0
+lipitor	1	high cholesterol	19	371	210	1	3	1	1	-1	-1	1	1
+prevacid	4	acid reflux	93	93	105	0	2	5	-1	0	0	0	0
+remicade	2	crohns disease  & colitis	135	1048	208	18	3	2	1	-1	0	1	0
+temovate	7	dyshidrosis	65	61	169	0	3	5	1	0	0	0	0
+ambien	10	difficulty sleeping	184	258	155	1	5	4	1	0	0	0	0
+xyrem	3	trouble sleeping at night, tired during day	165	242	47	0	4	1	1	-1	0	1	0
+clindamycin	3	prophylaxis after oral surgery	75	386	60	8	1	3	0	-1	0	0	0
+toprol-xl	9	high blood pressure	332	395	753	13	4	5	1	-1	0	1	0
+cipro	9	uti	129	71	200	1	4	4	1	0	1	0	0
+byetta	8	diabetic	204	253	160	2	5	4	1	0	0	0	0
+premarin	10	radical hysterectomy	288	11	77	0	5	5	1	0	0	0	0
+proscar	7	hair loss	328	336	413	4	3	3	1	0	0	0	0
+ortho-tri-cyclen	8	birth control	26	61	40	3	5	4	0	0	0	0	0
+metronidazole	4	giardiasis	62	621	41	5	4	2	1	-1	0	1	0
+motrin	9	rheumatoid arthritis	316	47	73	0	4	5	1	1	0	0	0
+acyclovir	10	recurrent colds	435	24	56	0	5	5	0	1	0	0	0
+advair-diskus	9	asthma	32	126	177	1	4	5	1	1	1	0	0
+zomig	10	migraines	369	32	254	0	5	5	1	1	1	0	0
+effexor	5	depression	149	197	388	2	4	3	1	-1	-1	1	1
+wellbutrin	5	depression	70	119	137	1	2	3	1	-1	0	1	0
+zithromax	9	ear infection and upper respiratory infection	174	229	184	0	5	5	1	1	1	0	0
+desyrel	10	insomia	988	129	84	1	5	5	1	0	0	0	0
+valium	10	low back pain/herniated disk/sciatic pain	489	165	350	3	5	5	1	0	1	0	0
+diovan	10	high blood pressure	288	289	436	2	5	5	1	0	0	0	0
+voltaren	8	osteoarthritis	299	23	106	1	4	3	1	0	0	0	0
+tegretol	1	seizures	11	30	124	2	5	1	0	-1	-1	0	0
+ultracet	6	post surgery	68	17	468	1	3	4	0	0	0	0	0
+prinivil	2	high blood pressure	29	778	271	15	3	1	1	-1	-1	1	1
+retin-a	8	fine wrinkles	290	101	73	2	3	4	1	-1	0	1	0
+minocin	7	acne	416	378	434	0	5	5	1	-1	-1	1	1
+zyrtec	5	allergies	29	270	102	1	5	2	1	-1	-1	1	1
+vyvanse	7	adhd	91	179	383	0	5	2	1	-1	1	1	0
+effexor-xr	7	depression	224	493	893	4	5	3	1	-1	0	1	0
+vicodin	3	pain	21	24	60	2	1	3	-1	-1	1	0	0
+prinivil	10	high bloodpressure	55	106	116	0	5	5	1	1	0	0	0
+tri-luma	8	hyperpigmentation	24	35	243	3	3	2	0	-1	-1	0	0
+retin-a	4	sun damage	486	123	172	1	3	5	0	1	0	0	0
+ativan	9	extremely severe anxiety	425	145	267	0	5	4	1	0	1	0	0
+protonix	8	acid reflux	43	116	21	0	5	5	0	0	0	0	0
+lamisil	9	toenail fungus	725	455	229	3	5	4	1	0	0	0	0
+inderal	10	situational anxiety	395	4	8	0	5	5	1	1	0	0	0
+amoxil	9	kidney infection	378	195	219	5	5	4	1	-1	1	1	0
+tirosint	10	low thyroid	640	264	758	1	5	5	1	1	1	0	0
+dispermox	6	sinus infection	241	381	303	4	3	3	1	-1	0	1	0
+zyrtec	9	allergies	129	257	91	2	4	5	1	0	0	0	0
+ambien	8	inability to fall asleep easily	168	165	332	0	4	4	1	0	0	0	0
+imitrex	8	migraine	175	243	355	4	5	3	1	-1	-1	1	1
+effexor	3	depression	162	456	321	5	3	2	0	-1	-1	0	0
+renova	8	acne	175	89	94	4	4	3	1	-1	0	1	0
+valium	6	anxiety	116	172	98	1	2	4	0	-1	0	0	0
+deltasone	6	crohn's disease	399	787	423	11	5	3	1	-1	1	1	0
+periogard	2	periodontal disease	31	179	229	1	1	3	0	-1	-1	0	0
+clindamycin	3	sinusitus/ double ear infection	39	55	467	2	2	3	-1	-1	-1	0	0
+lamictal	7	epilepsy	361	1168	180	4	4	3	0	-1	-1	0	0
+maxalt	10	migraines	351	15	45	0	5	5	1	1	1	0	0
+spironolactone	5	hair loss	153	223	199	1	2	4	-1	-1	0	0	0
+retin-a	7	acne and wrinkles	129	219	255	2	4	4	1	-1	1	1	0
+chantix	5	smoking cessation	322	50	1285	0	4	2	1	-1	-1	1	1
+tazorac	8	fine lines/wrinkles	124	131	397	2	4	3	1	0	0	0	0
+zyrtec	9	allergic rash	109	92	79	0	4	5	1	1	0	0	0
+lamictal	5	mood stablizer for bipoler disorder	133	86	373	0	1	5	-1	1	-1	0	0
+crestor	10	cholesterol	111	212	37	0	5	5	1	1	0	0	0
+singulair	10	hay fever type allergy reactions	318	86	143	0	5	5	1	1	0	0	0
+paxil	4	social anxiety	70	227	92	2	2	3	0	-1	0	0	0
+doryx	10	acne	235	2	88	0	5	5	1	0	0	0	0
+paxil	1	depression/anxiety	5	326	31	7	2	1	0	-1	0	0	0
+alesse	7	pregnancy prevention	52	225	175	5	5	4	1	-1	0	1	0
+renova	6	wrinkles	229	261	48	2	2	4	0	0	0	0	0
+klonopin	6	anxiety	358	112	238	0	5	3	1	-1	-1	1	1
+tenormin	10	tachycardia	381	194	560	0	5	4	1	0	1	0	0
+synthroid	10	hypothyroidism	174	33	144	0	5	5	1	1	0	0	0
+wellbutrin-xl	2	sadd	60	29	247	1	3	1	1	-1	-1	1	1
+zocor	1	cholesterol	20	533	27	5	3	1	0	-1	0	0	0
+zmax	5	sinus infection	120	4	47	0	3	4	-1	0	0	0	0
+lipitor	8	high cholesterol	151	60	206	3	5	2	1	-1	0	1	0
+citalopram	10	rapid cycling bi polar	314	266	475	1	5	4	1	1	1	0	0
+oracea	5	acne	116	405	165	4	3	3	1	-1	-1	1	1
+yasmin	3	birth control	110	260	130	4	5	3	0	-1	-1	0	0
+omnicef	1	sinus infection	317	1061	51	0	1	1	0	-1	0	0	0
+aldactone	7	acne	226	406	85	2	4	4	1	-1	0	1	0
+amerge	8	migraines	78	39	671	2	4	4	1	0	1	0	0
+ativan	3	nerves	29	131	113	0	5	2	1	-1	0	1	0
+xanax	10	anxiety related to severe pms	97	28	165	0	5	5	1	1	0	0	0
+estring	8	post menopause	174	38	166	0	3	5	1	1	0	0	0
+aldactone	10	swollen knee	65	125	657	1	5	5	1	0	1	0	0
+climara-pro	3	hot flashes	178	176	223	3	2	3	0	-1	0	0	0
+zomig	8	migraine	100	54	92	2	5	4	1	0	1	0	0
+tazorac	6	anti aging	283	385	489	5	3	3	0	-1	0	0	0
+adipex-p	4	loose weight	131	209	251	4	3	2	0	-1	-1	0	0
+chantix	10	20 year pack a day smoker	130	256	247	0	5	4	1	0	1	0	0
+adipex-p	10	weight loss	52	31	124	3	5	4	1	-1	1	1	0
+lexapro	9	depression	45	41	19	2	4	4	1	-1	0	1	0
+clonazepam	8	nerve damage, 1 nerve near mouth during surgery	437	155	397	0	5	4	1	-1	1	1	0
+zovirax	10	herpes zoster	420	71	305	2	5	4	1	0	0	0	0
+valtrex	7	genital herpes	38	88	290	0	3	5	1	0	0	0	0
+cymbalta	2	anxiety/depression	37	198	148	8	1	2	0	-1	-1	0	0
+prednisone	1	allergic reaction on face to a cosmetic	599	399	67	12	3	2	-1	-1	0	0	0
+provigil	10	narcolepsy, sleep apnea, bipolar disorder	629	229	273	3	5	5	1	0	1	0	0
+fiorinal	10	migraine headaches	76	51	242	1	5	4	1	0	1	0	0
+paxil	10	anxiety	15	23	289	2	5	4	1	-1	1	1	0
+adderall	10	adhd	354	426	303	3	5	4	1	-1	1	1	0
+propecia	9	hair less	157	38	77	0	5	5	1	0	0	0	0
+metrogel	1	rosacea	64	32	230	0	1	5	-1	0	0	0	0
+oxycontin	2	pain after surgery	69	163	201	1	4	1	1	-1	0	1	0
+renova	8	hyperpigmentation	135	102	454	3	4	2	1	-1	1	1	0
+naproxen	3	arthritis	29	70	222	3	4	2	1	-1	-1	1	1
+lexapro	1	anxiety, stress	134	392	33	3	4	1	1	-1	0	1	0
+divigel	10	menopause	203	47	114	0	5	5	1	1	1	0	0
+selegiline	3	head injury	103	217	131	4	1	3	0	-1	0	0	0
+effexor	10	depression	244	280	257	1	5	5	1	0	0	0	0
+amoxil	2	tooth infection	56	308	100	2	1	1	1	-1	-1	1	1
+aldactone	3	hormonal acne	38	18	221	2	2	4	-1	-1	0	0	0
+duragesic	7	severe chronic pain	352	1475	151	3	5	2	1	-1	0	1	0
+paxil	8	panic disorder	129	132	86	2	5	3	1	-1	0	1	0
+synthroid	7	hypthyroidism	145	84	149	1	3	4	0	-1	0	0	0
+effexor	10	depression	233	269	190	3	5	4	1	0	0	0	0
+cymbalta	1	fibromyalgia and depression	4	73	251	0	1	3	0	-1	-1	0	0
+adderall	6	adhd, depression/anxiety	129	144	216	2	3	3	1	-1	-1	1	1
+imitrex	2	migraine headaches	131	120	227	3	1	4	-1	-1	-1	0	0
+retin-a	4	sun damage	486	123	172	0	3	5	0	1	0	0	0
+diazepam	5	sleep	353	66	30	2	4	3	0	-1	0	0	0
+singulair	5	asthma \ allergies	79	215	260	7	3	3	1	-1	0	1	0
+yasmin	1	contraception	46	291	1018	9	5	2	1	-1	-1	1	1
+oxycontin	8	severe and chronic back pain	170	822	277	3	5	3	1	0	1	0	0
+tofranil-pm	9	panic attacks	241	43	105	1	5	4	1	0	1	0	0
+fiorinal	8	migraines	57	117	487	1	4	4	1	1	1	0	0
+strattera	4	add	451	905	262	1	2	4	1	-1	-1	1	1
+concerta	8	adhd	145	9	201	1	4	4	1	0	0	0	0
+diazepam	8	sleeping disorder	252	15	33	0	5	5	1	1	1	0	0
+ambien	10	restlessness	66	262	236	0	5	5	1	0	1	0	0
+adderall-xr	10	adult add	454	172	124	0	5	4	1	1	1	0	0
+effexor-xr	9	depression	109	273	141	0	5	4	1	-1	0	1	0
+xanax	10	panic attacks	272	301	405	1	5	5	1	0	0	0	0
+cipro	8	uti	130	196	168	3	5	4	0	-1	1	0	0
+prozac	10	depression	463	195	429	0	5	5	1	1	1	0	0
+celexa	1	depression	86	310	284	3	1	3	-1	-1	0	0	0
+celexa	10	anxiety and mild depression	626	71	101	2	5	4	1	0	0	0	0
+zegerid	8	laryngopharyngeal reflux	82	40	286	1	4	4	0	0	1	0	0
+elavil	9	fibromyalgia	247	66	398	0	4	5	0	1	1	0	0
+sotret	9	acne	184	238	318	5	5	3	1	-1	0	1	0
+xanax	5	to help me sleep after having a rapid heartbeat ep	238	387	529	0	4	3	1	-1	0	1	0
+fosamax	1	osteoporosis	328	401	327	2	3	1	0	-1	0	0	0
+chantix	5	stop smoking	46	270	114	4	3	2	0	-1	0	0	0
+nortriptyline	8	originally depression, later for chronic pain	114	58	870	2	5	4	1	0	1	0	0
+spironolactone	10	acne	193	91	92	0	5	5	1	1	1	0	0
+lamictal	9	bipolar/mixed manic episodes/severe depression	117	91	228	0	5	4	1	0	1	0	0
+cymbalta	10	situational atypical depression	361	115	47	0	5	5	1	1	0	0	0
+advair-hfa	9	asthma	370	24	89	0	5	5	1	0	0	0	0
+lexapro	8	nerves	97	31	74	0	5	5	1	1	0	0	0
+vasotec	9	htn	288	4	254	0	4	5	1	0	0	0	0
+triphasil	10	contraception	477	76	112	1	5	5	0	-1	1	0	0
+celexa	6	anxiety & depression	83	30	188	0	3	3	1	-1	-1	1	1
+adderall-xr	8	add	53	41	248	2	4	5	1	0	-1	0	1
+wellbutrin	8	depression	160	29	55	0	4	5	0	1	0	0	0
+dostinex	10	prolactinoma	99	127	87	1	5	4	1	1	0	0	0
+parlodel	10	high level of prolactin	165	138	294	1	5	4	1	0	1	0	0
+vyvanse	9	add	583	498	540	2	4	4	1	1	1	0	0
+topamax	1	migraines	335	427	348	5	1	2	-1	-1	0	0	0
+panixine-disperdose	2	mild local skin infection	221	667	42	1	1	2	0	-1	1	0	0
+protonix	9	possible ulcer and acid reflux	237	326	38	0	4	5	1	0	1	0	0
+topamax	10	migraines	218	63	34	1	5	4	1	0	0	0	0
+lexapro	6	depression	235	201	224	0	2	5	0	0	0	0	0
+levoxyl	9	hypothroidism	429	55	94	0	5	5	1	1	0	0	0
+estrace	10	menopause	29	20	19	1	5	4	1	-1	0	1	0
+seroquel	10	obsessive compulsive disorder, panic disorder, gad	227	77	103	1	5	5	1	0	1	0	0
+flexeril	9	insomnia, and arthrtis	53	164	278	0	5	4	1	-1	1	1	0
+alprazolam	8	anxiety	106	161	159	1	4	4	1	-1	1	1	0
+ambien-cr	9	insomnia, chronic pain	159	47	180	0	5	4	1	-1	0	1	0
+doxepin	8	insomnia	290	27	250	0	3	4	1	-1	0	1	0
+avita	7	acne	83	145	200	3	3	3	1	-1	1	1	0
+medroxyprogesterone	6	heavy periods, thickened endometrium	25	37	511	2	4	4	0	-1	0	0	0
+wellbutrin	10	depression	75	19	248	0	5	5	1	0	-1	0	1
+zofran	8	nausea	79	191	69	1	4	5	1	1	0	0	0
+tazorac	5	hyperpigmentation, light breakouts, fine lines	270	301	307	3	3	4	0	0	0	0	0
+zyrtec	6	year round allergies	100	624	95	8	5	3	0	-1	0	0	0
+chantix	8	stopping smoking	179	204	171	2	5	4	1	0	0	0	0
+elidel	7	eczema	54	19	244	0	3	5	1	1	1	0	0
+lunesta	5	insomnia	20	28	217	1	5	3	1	0	0	0	0
+retin-a	8	fine lines	99	98	172	3	4	4	1	0	0	0	0
+propecia	9	hair thinning	190	117	35	0	5	5	1	1	0	0	0
+renova	9	acne	65	28	103	2	4	4	1	-1	0	1	0
+nitrofurantoin	10	uti prevention	83	66	164	1	5	5	1	0	0	0	0
+prozac	4	antidepressant	43	557	839	3	3	3	1	-1	-1	1	1
+topamax	8	post traumatic stress syndrom	81	30	606	1	4	3	1	-1	1	1	0
+requip	6	restless leg syndrome	372	88	66	0	3	5	1	0	0	0	0
+propecia	1	receding hairline	131	1023	8	4	1	2	0	-1	0	0	0
+remicade	7	crohns disease, psoriatic arthritis	27	159	38	3	5	1	1	-1	0	1	0
+crestor	5	hypercholesteremia	67	371	18	3	5	2	1	-1	0	1	0
+carac	6	red spot on the cheek	68	57	189	1	4	4	1	-1	0	1	0
+wellbutrin	8	depression	415	326	266	4	5	3	1	-1	1	1	0
+vagifem	10	chronic urinary and yeast infections due to drynes	319	28	37	0	5	5	1	-1	0	1	0
+dilantin	8	seizures	394	12	9	1	3	4	0	-1	0	0	0
+levaquin	8	sinus infection	126	22	558	1	4	4	-1	0	1	0	0
+doxycycline	2	acne rosacea	210	28	208	3	1	1	-1	-1	-1	0	0
+elavil	5	depression and anxiety	225	134	23	7	3	3	1	-1	0	1	0
+premarin	10	post menopausal /hysterectomy	549	4	181	0	5	5	1	0	0	0	0
+cymbalta	10	pain and depression	400	190	252	1	5	3	1	1	0	0	0
+ponstel	10	severe menstrual cramps	175	40	99	0	5	5	1	1	1	0	0
+zyban	2	to stop smoking	175	143	132	4	4	1	-1	-1	-1	0	0
+zithromax	4	throat infection	133	137	138	3	3	2	1	-1	-1	1	1
+sarafem	8	severe depression	339	187	695	5	4	3	1	-1	1	1	0
+metrogel	9	rosacea	687	38	70	1	4	5	1	0	0	0	0
+alprazolam	8	anxiety, panic attck, nervousness	66	189	465	0	4	4	1	0	1	0	0
+methadone	8	drug addiction	89	23	205	1	5	3	1	-1	1	1	0
+advair-diskus	1	copd	19	647	995	1	2	1	0	-1	-1	0	0
+latisse	10	grow lashes	240	301	168	2	4	5	1	0	0	0	0
+nuvaring	2	birth control	125	700	88	0	5	2	1	-1	0	1	0
+trilipix	8	high ldl	31	15	424	1	4	4	1	-1	1	1	0
+xenical	9	obesity	58	88	207	1	5	4	1	-1	1	1	0
+ritalin	6	adhd, inattentive type	117	182	1328	1	4	2	1	-1	-1	1	1
+clomid	9	female problems, trying to get pregnant, ovulation	510	426	211	7	5	3	0	-1	1	0	0
+zyban	8	smoking	64	138	441	0	5	3	1	-1	-1	1	1
+cardura-xl	8	bph	190	159	216	0	4	5	1	0	0	0	0
+vyvanse	10	adult add	453	647	483	0	5	4	1	0	1	0	0
+boniva	1	osteoporosis	154	398	601	3	1	1	-1	-1	-1	0	0
+flonase	7	allergies	60	62	181	1	4	4	1	-1	0	1	0
+lipitor	10	reduce cholesterol	130	34	257	0	4	5	1	1	0	0	0
+levoxyl	9	thyroid disease	462	810	1835	2	5	3	1	-1	-1	1	1
+nexium	5	active chronic gastritis	473	29	105	1	2	5	0	0	-1	0	0
+oxycodone	10	metastasized ovarian cancer/chemotherapy	555	112	361	0	5	4	1	1	0	0	0
+adderall	9	major clinical depression	64	36	135	1	4	4	1	0	1	0	0
+provigil	9	shift work sleep disorder	360	150	520	2	5	4	1	0	0	0	0
+motrin	10	migraine	333	20	59	1	5	5	1	0	0	0	0
+tirosint	4	thyroid/total thyroidectomy due to cancer	403	813	113	7	3	3	0	-1	0	0	0
+nexium	10	gastric esophageal reflux	208	288	494	0	5	5	-1	0	1	0	0
+minocin	5	acne	42	31	305	2	2	4	1	-1	-1	1	1
+ortho-tri-cyclen	7	birth control	324	418	393	1	5	3	1	-1	0	1	0
+lupron	1	endometriosis	68	26	209	1	3	2	1	-1	-1	1	1
+propecia	8	hair loss	148	140	134	4	4	3	1	-1	1	1	0
+avelox	10	sinus infection	26	4	279	0	5	5	1	0	1	0	0
+lipitor	7	high cholesterol	520	222	35	0	4	4	1	-1	0	1	0
+avelox	1	sinus inection	443	72	128	0	1	1	-1	-1	-1	0	0
+baciim	5	simple laceration	76	31	330	1	1	2	0	-1	-1	0	0
+pristiq	9	depression	134	213	14	0	5	3	1	-1	1	1	0
+retin-a	10	minor acne	145	32	198	2	5	4	1	-1	0	1	0
+naproxen	1	frozen shoulder	279	207	401	3	1	3	-1	-1	-1	0	0
+seasonique	3	birth control	87	648	448	4	5	2	1	-1	-1	1	1
+enablex	1	bladder control	60	16	148	0	1	5	-1	1	-1	0	0
+propecia	8	hair loss	248	249	329	0	3	5	1	1	0	0	0
+effexor-xr	3	depression	72	131	405	2	2	2	-1	-1	-1	0	0
+galzin	3	wilson diseaes	258	90	29	3	3	2	1	-1	0	1	0
+dicyclomine	7	ibs	16	54	258	0	3	4	0	0	1	0	0
+prozac	9	ocd	215	79	394	2	4	4	1	-1	0	1	0
+adipex-p	9	appetite suppression	43	26	107	2	4	4	0	0	0	0	0
+xanax	8	insomnia	207	90	84	2	4	4	1	0	1	0	0
+prozac	8	depression	446	325	127	0	4	4	1	0	0	0	0
+deltasone	10	severe poison ivy all over face	61	27	1264	0	5	5	1	1	1	0	0
+aldactone	10	adult acne	135	69	472	1	5	5	1	1	1	0	0
+septra	5	prevention of pcp pneumonia while on chemo	131	289	133	1	5	4	0	-1	0	0	0
+prozac	10	depression	373	4	22	0	4	5	1	0	0	0	0
+selegiline	7	attention deficit problems, concentration difficul	443	93	249	3	3	5	0	-1	-1	0	0
+effexor	8	depression	327	373	373	4	5	3	1	-1	-1	1	1
+protopic	10	white spots on facial skin	92	5	243	0	5	5	1	0	1	0	0
+singulair	2	asthma, allergies	35	56	1498	1	2	2	0	-1	-1	0	0
+metformin	8	diabetes	97	277	75	4	4	3	1	-1	0	1	0
+paxil	2	recovery from a brainstem stroke	140	111	348	0	3	4	0	-1	-1	0	0
+duragesic	6	rheumatoid arthritis joint pain, fibromyalgia	341	672	583	8	4	4	1	-1	1	1	0
+methimazole	10	hyperthyroidism	434	388	1166	2	4	5	1	1	1	0	0
+singulair	2	chronic hives	331	257	716	2	2	2	1	-1	-1	1	1
+reglan	1	nausea	265	86	228	0	1	2	-1	-1	-1	0	0
+duac	7	acne	200	82	72	2	4	4	1	0	0	0	0
+tylenol	8	fever	267	28	81	2	5	4	1	-1	1	1	0
+duragesic	2	cancer related pain	94	380	531	5	2	2	0	-1	-1	0	0
+singulair	1	asthma	4	199	344	3	1	1	0	-1	-1	0	0
+cymbalta	7	depression	22	12	34	1	4	4	1	0	0	0	0
+depo-provera	8	birth control	71	291	1086	3	5	3	1	-1	-1	1	1
+elidel	8	hypothryoid-related dry skin	295	487	162	1	4	4	1	0	0	0	0
+nuvaring	10	birth control	157	25	109	0	5	5	1	1	0	0	0
+wellbutrin	5	depression	116	153	217	1	3	3	0	-1	0	0	0
+lyrica	8	chronic pain	265	312	417	4	4	3	1	-1	1	1	0
+diclofenac	8	arthritis	146	4	497	0	4	5	1	0	1	0	0
+vicodin	8	burn from motorcycle accident	117	251	66	0	4	4	1	-1	0	1	0
+clonazepam	3	blepharospasm	392	105	106	2	2	4	1	0	0	0	0
+wellbutrin	8	depression/post-partum	68	93	478	4	4	3	1	-1	1	1	0
+levaquin	10	hemorrhagic cystitis	335	12	188	0	5	5	1	0	-1	0	1
+effexor-xr	9	high level anxiety/depression	360	88	42	1	5	4	1	0	0	0	0
+zyrtec	6	skin allergy	255	4	36	0	3	5	1	0	0	0	0
+wellbutrin-sr	10	add	380	60	441	0	4	4	1	0	1	0	0
+valtrex	7	herpes	220	66	48	2	3	4	1	0	0	0	0
+topamax	9	weight loss	283	30	304	0	4	5	1	1	0	0	0
+metformin	8	polycystic ovarian syndrome	52	69	344	1	3	5	0	0	1	0	0
+ambien-cr	6	insomnia	22	160	402	0	3	5	0	0	-1	0	0
+sarafem	6	depression	87	138	195	3	3	3	1	-1	-1	1	1
+doryx	9	acne	212	207	281	0	4	5	1	1	0	0	0
+synthroid	10	underactive thyroid	59	5	277	0	5	5	1	1	-1	0	1
+vistaril	1	anxiety	111	123	134	0	1	2	1	-1	0	1	0
+methotrexate	6	psoriasis	86	82	137	4	5	2	1	-1	0	1	0
+wellbutrin-sr	9	depression	117	103	125	1	4	4	1	0	1	0	0
+adderall	10	depression/add	389	35	33	3	5	4	1	-1	0	1	0
+strattera	7	adhd (predominantly inattentive)	554	641	849	5	4	3	1	-1	1	1	0
+protonix	10	chronic heartburn	437	27	94	0	5	5	1	1	0	0	0
+neurontin	3	bi-polar disorder	118	135	91	6	2	3	0	-1	1	0	0
+macrobid	10	bladder infection	543	25	27	1	5	4	1	0	0	0	0
+retin-a	8	acne	288	265	338	2	5	4	1	0	1	0	0
+sumatriptan	10	severe migraine	374	188	107	2	5	3	1	0	1	0	0
+adcirca	2	difficulty getting/holding erection	224	138	334	4	1	3	-1	-1	-1	0	0
+prilosec	10	gastritis	118	105	95	0	5	5	1	0	0	0	0
+zyrtec-d	7	pollen, dust, mold and tree allergies	587	169	125	2	4	5	1	0	0	0	0
+lyrica	5	spinal nerve compression pain	42	63	271	0	2	2	0	-1	0	0	0
+prevacid	5	eosinophilic esophagitis	354	167	315	1	2	4	0	0	0	0	0
+metronidazole	1	bacterial lung infection	65	951	29	10	3	1	0	-1	0	0	0
+avelox	1	sinus infection	33	181	152	2	1	3	-1	-1	-1	0	0
+ultram	8	fibromyalgia	250	71	96	0	3	4	1	0	0	0	0
+effexor-xr	8	depression/anxiety	49	76	330	5	5	2	1	-1	1	1	0
+zoloft	9	depression	183	3	171	0	4	5	1	0	1	0	0
+desyrel	2	anxiety	97	280	14	3	2	2	-1	-1	0	0	0
+cymbalta	9	anxiety	232	291	535	1	5	4	1	0	1	0	0
+retin-a-micro	10	acne/wrinkles	159	96	163	0	5	4	1	1	0	0	0
+allegra	10	allergies	178	124	192	0	5	5	0	1	0	0	0
+avage	8	wrinkles	183	218	172	3	5	4	1	1	0	0	0
+seroquel-xr	10	bipolar disorder	141	44	160	0	5	5	1	1	1	0	0
+atenolol	10	extra heartbeat	231	50	43	0	5	5	1	1	0	0	0
+doxycycline	8	acne	47	31	586	2	4	4	0	-1	1	0	0
+lamotrigine	6	depression and anxiety	40	41	239	2	4	2	0	-1	-1	0	0
+niaspan	2	high colestrol	11	243	113	8	2	2	0	-1	-1	0	0
+keppra	9	anti seizure	52	92	142	0	5	4	1	0	0	0	0
+albuterol	1	astham	232	180	43	1	1	1	-1	-1	0	0	0
+cipro	1	uti	90	656	733	7	1	1	-1	-1	-1	0	0
+desonide	4	exzema of the face	181	373	262	0	3	3	1	-1	-1	1	1
+retin-a-micro	7	to reduce/eliminate wrinkling	336	335	187	3	4	3	1	1	1	0	0
+prozac	8	depression	28	19	43	1	3	4	0	0	0	0	0
+nexium	9	gerd	112	27	520	2	5	4	1	0	-1	0	1
+protonix	9	functional dyspepsia	328	456	268	3	4	5	1	1	1	0	0
+prozac	1	depression	193	730	795	0	4	3	1	-1	-1	1	1
+prednisolone	9	bacterial infection in patient with copd	166	365	303	2	5	4	1	1	0	0	0
+macrobid	1	uti	14	601	46	14	4	2	1	-1	0	1	0
+zofran	9	nausea/morning sicness/ongoing vomitting	506	116	436	3	5	3	1	0	0	0	0
+prempro	3	menopause problems	279	18	178	1	4	3	1	-1	-1	1	1
+seasonique	6	birth control	40	218	546	4	4	4	1	0	1	0	0
+effexor	5	depression	255	384	386	2	3	4	1	-1	0	1	0
+seroquel	6	sleeplessness and restless mind at night	178	207	277	3	4	3	1	-1	-1	1	1
+naproxen	8	nerve damage/ acdf surgery	462	215	425	2	4	4	0	-1	-1	0	0
+ativan	9	anxiety	481	70	56	5	5	4	1	-1	0	1	0
+lexapro	4	depression	27	29	326	0	3	2	0	-1	-1	0	0
+methimazole	10	grave's disease	216	5	264	0	5	5	1	1	1	0	0
+tri-luma	3	melasma	19	99	268	4	2	3	-1	-1	-1	0	0
+detrol-la	1	frequent and urgent  urination	427	186	664	2	4	2	1	-1	0	1	0
+niaspan	7	high cholesteral	63	59	465	2	4	3	1	-1	-1	1	1
+xanax	10	anxiety	265	361	77	0	5	5	1	0	1	0	0
+prinivil	8	high blood pressure	346	392	375	1	4	4	0	-1	0	0	0
+nasacort-aq	10	sinusitis	376	24	171	0	5	5	1	1	1	0	0
+zithromax	9	bronchitis	173	106	82	0	4	5	1	1	0	0	0
+pristiq	8	depression/anxiety	39	397	9	2	4	4	1	-1	-1	1	1
+prednisone	7	giant cell arteritis	57	124	363	5	5	2	0	-1	0	0	0
+imitrex	6	migraine headaches	174	92	281	2	4	3	0	0	-1	0	0
+singulair	10	asthma	457	55	456	0	5	5	1	1	1	0	0
+levothroid	10	hypothyroidism	255	344	394	1	4	4	0	0	0	0	0
+prilosec	10	acid reflux	387	16	530	0	5	5	1	1	1	0	0
+propecia	10	hairloss	621	4	12	0	5	5	1	1	0	0	0
+renova	7	wrinkles	122	210	160	5	3	4	0	0	0	0	0
+glucophage-xr	7	polycystic ovary syndrome	70	129	213	2	3	2	0	-1	0	0	0
+mobic	10	sore heel and arthritis	69	166	278	0	5	5	1	1	1	0	0
+duragesic	7	cancer/constant pain	65	194	29	2	3	4	0	0	0	0	0
+vasotec	10	hypertension	611	4	116	0	5	5	1	1	1	0	0
+flonase	10	alergies	275	4	38	0	5	5	1	1	0	0	0
+differin	4	elarge pores blackheads around nose & cheeks	185	530	408	6	2	4	0	-1	-1	0	0
+retin-a	8	acne	215	243	52	1	3	3	1	-1	0	1	0
+lyrica	9	pinched nerves	392	391	35	2	4	3	1	1	0	0	0
+chantix	1	quitting smoking	175	197	314	2	1	1	-1	-1	-1	0	0
+clonazepam	8	sleep walking/talking	193	93	622	2	4	4	1	-1	0	1	0
+ambien	10	sleep	112	129	74	0	5	4	1	0	1	0	0
+prozac	10	serotonin imbalance, mood swings	317	34	39	0	4	4	1	-1	0	1	0
+mirapex	1	parkinson's	23	713	99	0	5	1	0	-1	-1	0	0
+vivelle-dot	10	menopausal	238	75	94	0	5	5	1	1	0	0	0
+actonel	10	post-menopausal osteopenia	235	84	426	0	4	5	1	1	0	0	0
+zmax	9	sinus/ lung infection from a cold	191	140	699	3	5	4	1	0	1	0	0
+lexapro	7	anxiety and depression	102	135	261	1	3	4	1	-1	0	1	0
+accutane	9	acne	17	54	365	4	5	3	1	-1	1	1	0
+propranolol	6	panic attacks	144	80	95	0	3	5	1	0	0	0	0
+risperdal-consta	9	psychotic symptoms	202	64	969	0	4	5	1	1	-1	0	1
+lipitor	10	hyperlipidemia	89	4	251	0	5	5	1	0	0	0	0
+imitrex	8	migraines	38	72	379	2	5	4	1	-1	1	1	0
+nuvaring	9	birth control/ regular periods.	272	361	36	0	5	5	1	0	1	0	0
+erythromycin	2	bladder infection	44	309	201	1	1	3	0	-1	1	0	0
+ambien	7	sleep	20	26	422	2	3	5	0	-1	0	0	0
+flonase	9	running nose	142	15	139	0	4	5	1	0	1	0	0
+protonix	9	peptic ulcer	279	288	517	0	5	5	1	1	1	0	0
+celebrex	6	inflamation resulting from damage to knee during s	72	185	764	3	4	3	1	-1	0	1	0
+motrin	10	menstrual cramps	180	36	116	0	5	5	1	1	0	0	0
+doxycycline	3	bronchitis	238	101	262	1	2	3	-1	-1	0	0	0
+prempro	9	unusual periods	607	54	13	2	5	4	0	0	0	0	0
+zyrtec	10	atopic eczema	437	311	264	1	5	4	1	0	1	0	0
+tramadol	5	fibromyalgia pain	270	332	214	2	2	5	-1	-1	-1	0	0
+trazodone	10	chronic severe insomnia	118	27	326	0	5	5	1	1	0	0	0
+retin-a-micro	7	acne	97	339	121	0	4	4	0	-1	-1	0	0
+tramadol	7	low back pain due to car accident	157	100	689	2	3	4	0	0	1	0	0
+allegra	8	seasonal allergies	265	16	49	0	4	5	1	1	0	0	0
+adderall-xr	8	adhd	132	236	787	5	4	3	1	0	1	0	0
+accutane	7	acne	321	314	444	0	4	4	1	1	1	0	0
+diazepam	8	muscle relaxant - spinal disorder	119	163	434	0	4	5	1	0	1	0	0
+vyvanse	10	adhd	238	255	529	3	5	4	1	-1	1	1	0
+zoloft	1	depression	47	124	2201	3	1	1	0	-1	-1	0	0
+trileptal	8	epilepsy	36	26	303	3	4	4	1	-1	1	1	0
+micardis	4	high blood pressure	382	89	40	1	3	3	0	-1	0	0	0
+crestor	1	high cholesterol	3	349	282	2	1	2	0	-1	0	0	0
+ventolin-hfa	1	asthma	3	46	2293	2	1	4	0	-1	0	0	0
+lyrica	1	neuropathic pain aand fibromyalgia	3	74	250	3	1	2	0	-1	0	0	0
+seasonique	1	have not stop bleeding	3	26	2600	1	1	1	0	-1	0	0	0
+compazine	1	morning sickness/nausea	3	214	112	2	2	1	0	-1	0	0	0
+neurontin	1	all over and various type pain	3	96	626	4	1	2	0	-1	0	0	0
+yasmin	3	birth control	3	23	279	1	1	3	0	-1	0	0	0
+nuvaring	1	birth control	3	235	206	3	3	1	0	-1	0	0	0
+macrobid	1	uti	3	936	34	16	2	1	0	-1	0	0	0
+propecia	1	thinning hair	3	100	592	4	2	1	0	-1	0	0	0
+lunesta	1	insomnia	3	42	215	0	1	4	0	0	0	0	0
+malarone	2	preventing malaria	3	236	48	4	2	2	0	-1	0	0	0
+inderal	1	hypertension	3	200	245	3	1	1	0	-1	0	0	0
+levaquin	1	cellulitis (skin infection on my leg)	3	27	592	2	1	2	0	-1	0	0	0
+doxycycline	4	epididymitus	35	232	3	2	3	2	1	-1	0	1	0
+hyzaar	8	hypertension	199	229	3	5	5	3	1	-1	0	1	0
+ritalin-la	8	adhd	228	81	3	2	4	4	1	-1	0	1	0
+nuvaring	9	prevent pregnancy	226	151	3	3	5	4	1	0	0	0	0
+seasonique	9	prevent menstral migranes	198	84	3	1	5	4	1	1	0	0	0
+sulfasalazine	10	psoriatic arthritis	271	49	1	2	5	5	1	0	0	0	0
+cipro	10	rare kidney infection	307	15	1	1	5	4	1	-1	0	1	0
+seasonique	4	preventing pregnancy	20	275	3	0	4	3	0	-1	0	0	0
+zomig	10	migraine	539	558	3	0	5	5	1	1	0	0	0
+xenical	3	over weight	246	47	3	1	2	5	0	-1	0	0	0
+naproxen	1	carpal tunnel	208	85	4	4	1	1	-1	-1	0	0	0
+effexor	6	depression	206	263	1	2	3	2	-1	-1	0	0	0
+flonase	8	plugged up nose related to seasonal allergies	15	4	3	0	4	5	1	0	0	0	0
+zomig	10	migraines	64	264	3	4	5	3	1	-1	0	1	0
+ceclor	1	ear infection	79	36	3	0	1	2	-1	0	0	0	0
+lamisil	1	fungal toenails	3	754	3	1	1	2	0	-1	0	0	0
+climara	2	total hysterctomy	3	738	3	6	2	3	0	-1	0	0	0
+levitra	10	ed	49	3	33	0	5	5	1	0	1	0	0
+metformin	9	anti-aging prophilatic	427	3	80	0	5	5	0	0	0	0	0
+zestoretic	10	high blood pressure	623	3	43	0	5	5	1	0	1	0	0
+allegra	10	severe allergies	60	3	570	0	5	5	1	0	1	0	0
+nasonex	8	sinusitis	70	3	337	0	4	5	1	0	1	0	0
+clindamycin-topical	9	acne	101	3	37	0	4	5	1	0	1	0	0
+tetracycline	10	razor bumps	161	3	159	0	5	5	1	0	1	0	0
+clomid	7	fertility	105	3	132	0	4	5	0	0	0	0	0
+elidel	7	skin rash	382	3	64	0	3	5	1	0	1	0	0
+macrobid	9	uti	22	3	25	0	5	5	1	0	1	0	0
+propecia	9	hair loss	200	3	123	0	5	5	1	0	1	0	0
+norvasc	5	raynaud's disease	318	3	10	0	2	5	0	0	0	0	0
+grifulvin-v	5	tinea barbae	8	3	657	0	1	5	0	0	0	0	0
+minocycline	7	acne	91	3	262	0	4	5	0	0	0	0	0
+paxil	10	depression/anxiety	406	3	85	0	5	5	1	0	1	0	0
+ortho-tri-cyclen	10	birth control	278	3	44	0	5	5	1	0	1	0	0
+evista	9	ostheoporosis prevention	35	3	29	0	4	5	0	0	0	0	0
+diclofenac	9	mild arthritis in knees	364	3	25	0	5	5	1	0	1	0	0
+acyclovir	10	cold sore	600	3	174	0	5	5	1	0	1	0	0
+imitrex	10	migraines	279	3	197	0	5	5	1	0	1	0	0
+miralax	8	irritable bowel syndrome	678	3	381	0	4	5	1	0	1	0	0
+tramadol	9	pain	40	3	285	0	4	5	1	0	0	0	0
+strattera	10	add	253	3	136	0	5	5	1	0	1	0	0
+nexium	8	gerd	19	3	398	0	4	5	1	0	0	0	0
+armour-thyroid	9	hypothyroidism	251	3	40	0	5	5	1	0	1	0	0
+armour-thyroid	10	hypothyroidism	652	3	280	0	5	5	1	0	1	0	0
+synthroid	10	hashimoto's hypothyroidism	433	3	14	0	5	5	1	0	1	0	0
+augmentin	7	migraine in assoc /w upper resp infection	257	3	162	0	5	5	1	0	1	0	0
+spironolactone	6	acne and water retention	283	3	64	0	3	5	0	0	0	0	0
+elidel	7	skin rash	56	3	299	0	4	5	1	0	1	0	0
+metrogel	7	rosecea on the face	235	3	363	0	4	5	1	0	1	0	0
+cozaar	10	high blood pressure	260	3	10	0	5	5	1	0	1	0	0
+xanax	10	tension and anxiety	284	3	552	0	5	5	1	0	1	0	0
+cozaar	9	blood pressure	20	3	88	0	5	5	0	0	0	0	0
+alprazolam	10	panic disorder	172	3	1130	0	5	5	1	0	1	0	0
+nexium	8	acute peptic ulcer	148	3	231	0	4	5	1	0	1	0	0
+zovirax-topical	7	shingles	358	3	116	0	4	5	0	0	1	0	0
+aciphex	9	heart burn	76	3	344	0	4	5	1	0	1	0	0
+vagifem	9	vaginal dryness, menopausal symptoms	161	3	199	0	5	5	1	0	1	0	0
+nexium	8	acid reflux/chronic bronchitis	177	3	922	0	2	5	-1	0	-1	0	0
+valtrex	8	facial herpes simplex	474	3	702	0	4	5	1	0	1	0	0
+cytomel	8	hypothyroid - hashimoto's disease	117	3	1027	0	4	5	1	0	1	0	0
+synthroid	10	low thyroid production	410	3	45	0	5	5	1	0	1	0	0
+avita	9	skin aging/sun damage	360	3	1122	0	5	5	1	0	1	0	0
+propecia	10	male pattern baldness	219	3	561	0	5	5	1	0	1	0	0
+levitra	10	ed	49	3	33	0	5	5	1	0	1	0	0
+prevacid	7	severe heartburn	180	3	190	0	4	5	0	0	0	0	0
+tetracycline	9	rosacea	47	3	425	0	4	5	1	0	1	0	0
+levothroid	10	thyroid	513	3	18	0	5	5	1	0	1	0	0
+prozac	9	depression	289	3	44	0	4	5	1	0	1	0	0
+neurontin	10	difficulty sleeping because of nervous system prob	531	3	27	0	5	5	1	0	0	0	0
+differin	8	mild acne, white heads	395	3	106	0	4	5	0	0	0	0	0
+femring	10	hrt (hormone replacement therapy)	356	3	69	0	5	5	1	0	1	0	0
+augmentin	4	bacterial infection	274	3	50	0	2	5	0	0	0	0	0
+protonix	10	hiatal hernia and ileocecal valve syndrome	442	3	107	0	5	5	1	0	1	0	0
+nuvaring	10	birth control	32	3	387	0	5	5	1	0	1	0	0
+neurontin	10	bipolar disorder	258	3	313	0	5	5	1	0	1	0	0
+synthroid	3	papillary, follicular, tall-cell variant cancer	385	3	143	0	2	5	0	0	0	0	0
+metrogel	1	bacterial infection	169	3	295	0	1	5	-1	0	-1	0	0
+betamethasone	10	itchy, red, irritated skin	49	3	376	0	5	5	1	0	1	0	0
+pepcid	7	hives	301	3	36	0	4	5	1	0	1	0	0
+voltaren	3	primary dysmenorrhea	258	3	68	0	2	5	-1	0	-1	0	0
+prozac	10	depression	116	3	267	0	5	4	1	0	1	0	0
+zomig	10	migraine	197	3	193	0	5	5	1	0	1	0	0
+claripel-cream	9	melasma	307	3	250	0	5	4	1	0	0	0	0
+vesicare	9	urge incontinence and bladder spasm	280	3	52	0	5	5	1	0	1	0	0
+nasarel	10	rhinitis	409	3	161	0	5	5	1	0	1	0	0
+doxycycline	6	acne	54	3	241	0	3	5	0	0	0	0	0
+prilosec	9	severe indigestion diagnosed as possible ulcer	466	3	107	0	4	5	1	0	1	0	0
+synthroid	9	tiredness	70	3	56	0	4	5	1	0	1	0	0
+zyrtec	10	hives, itching, swelling due to allergies	84	3	385	0	5	5	1	0	1	0	0
+vyvanse	7	focus	2	2	1275	0	4	3	0	0	0	0	0
+prozac	2	depression	3	3	296	0	1	5	0	0	0	0	0
+skelaxin	1	neck and hip pain	3	3	302	0	1	5	0	0	0	0	0
+yasmin	10	birth control	261	3	1	0	5	5	1	0	0	0	0
+benzaclin	8	acne	3	3	3	0	5	4	0	0	0	0	0
